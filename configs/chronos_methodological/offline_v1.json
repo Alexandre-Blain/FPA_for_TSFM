@@ -1,0 +1,21 @@
+{
+  "version": "methodological-sprint-2026-12-03-v1",
+  "historical_run": "result/incremental_campaign_20261126T132759Z",
+  "seed": 2026120301,
+  "bootstrap_repeats": 999,
+  "offline_wall_seconds": 7200,
+  "model_inference_seconds": 0,
+  "ridge_alphas": [0.1, 1.0, 10.0, 100.0],
+  "training_z_bound": 5.0,
+  "task_event": "late_mean_downside",
+  "task_numeric_outcome": "mean_of_coordinates_24_through_31",
+  "h1_positions": [0, 4, 9],
+  "h2_anchor": 480,
+  "h2_replay_pool": "first_deviation_proportional",
+  "h2_replay_budget": "recorded_first_deviation_neyman_cost_480_seconds_including_pilot",
+  "h2_pilot_variance_shrink_to_quarter": 0.5,
+  "core_features": ["log_context_iqr", "seasonal_over_iqr", "iqr_over_seasonal", "historical_variability", "lag1", "mean_sd_iqr", "local_entropy", "sga"],
+  "capacity_control": "interval80_iqr",
+  "exploratory": true,
+  "interpretation": "Existing H1/H2 test results informed this sprint. No new confirmatory cohort, no significance claims, no new model draws. Whole-batch timing replays are retrospective, not guaranteed outcome-independent stopping."
+}

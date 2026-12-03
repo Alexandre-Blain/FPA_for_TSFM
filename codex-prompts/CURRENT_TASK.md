@@ -1,31 +1,40 @@
-# Latest task — bias and conclusion audit (CLOSED, RESEARCHER REVIEW)
+# Current task — methodological research sprint (COMPLETE, RESEARCHER REVIEW)
 
-Researcher request received2026-12-03: audit the previous implementation for
-bias and mistakes that might have led to wrong conclusions. This authorizes
-offline inspection, diagnostics and corrections, with no new model campaign.
+The researcher explicitly authorized the December3,2026 methodological sprint:
+implement and execute feasible offline M1/M2/M3/M6/M7 methods on saved H1/H2
+artifacts, investigate M4/M5 feasibility, report contradictory/negative results,
+and provide a scientific comparison and self-contained handout. This superseded
+the preceding audit-only gate for this task. Exact request is preserved in
+result/methodological_sprint_20261203/AUTHORIZED_REQUEST.txt.
 
-Audited clean branch `main`, HEAD `f34ccd4b5f0a34e62f83cdefba928aa1cd11901d`.
-Evidence: `result/bias_audit_20261203/`, including prior documents in
-`provenance/` and the previous task in `provenance/codex-prompts/CURRENT_TASK.md`.
-The original campaign request remains in
-`result/incremental_campaign_20261126T132759Z/AUTHORIZED_REQUEST.txt`.
+Offline target: at most two hours of actual computation, no new pretrained
+inference, model/dataset downloads or dependencies. Small statistical estimators
+were authorized. Phase2 additionally permitted a small CPU local-checkpoint
+smoke test with an external hard stop and180 cumulative model-process minutes.
 
-Findings: four-dataset primary tests cannot reject at5%; H2 failed cost matching
-and balanced truncation; log-loss risk probe differs from raw-loss estimand,
-extrapolates badly, and an omitted positive secondary result limits a broad
-negative interpretation. Fixed22 lacks the required full-suffix sensitivity.
-Unequal-N null, heterogeneous Task B budgets and partial costs need caveats.
-No new target leakage or probability-weighting/conditioning error found.
-Added CPU effective-seed collision guard; none in30 225 finalized objects.
-No historical outputs or frozen scientific algorithms changed.
+Completed:320 H1 and29 finalized H2 windows reanalyzed, same-N null/full-suffix
+corrections, probability/task/scalar-decomposition features, raw-loss/equal-count
+risk fits, proper-score E3 calibration, whole-recorded-batch B1 allocation and
+natural endpoint controls, pure aggregation-weight ablation and extra-MC controls.
+An eight-validation-window local-state probe made120 deterministic queries,
+zero new sampled trajectories, in66.790 s under a300 s process-tree limit.
+No downloads, dependency changes, TSFM training, cloud or GPU.
 
-Read the [audit](../docs/reference/FPA_BIAS_AND_CONCLUSION_AUDIT.md),
-[status](../docs/research/FPA_STATUS.md) and [handoff](../docs/research/FPA_HANDOFF.md).
-Offline tests, link checks and current handout are part of this audit's closure.
-The prior campaign remains closed: H1 complete320, H2 partial29/36, model-time
-ceiling exceeded by24.883s; resource failure is not waived by mathematical checks.
+The [new report](../docs/reference/FPA_METHODOLOGICAL_SPRINT.md) has five central
+findings, all-objective/per-dataset tables, uncertainty limitations, costs,
+reproduction commands and two weakly plausible B1 challengers. No robust
+practical A/B2 advantage, broad B1 advantage or novelty is established.
+The [status](../docs/research/FPA_STATUS.md) and
+[handoff](../docs/research/FPA_HANDOFF.md) point to manifests, tests and provenance.
+Final suite:346 offline tests pass. Historical scientific source modules and
+run outputs remain unchanged. The prior closed task/status/handoff were copied
+before refresh into the new root's provenance_before_document_refresh/.
 
-Only next proposed task: exploratory offline H2 cost-matching diagnosis using
-saved pools; proposed2h work/30min CPU/0s model, criteria in the handoff.
-Not executed or authorized by this audit. STOP for researcher review and
-approval before that task. Only the researcher performs Git writes.
+Only next recommendation: prospective paired E3 feasibility comparison,
+12 new IDs, P1/P2 proportional and natural MC, four repetitions, N2000 reference,
+proposed120 model-process minutes/0.5 GB. It remains UNAPPROVED and UNEXECUTED.
+Stop for researcher review; do not auto-launch it or a larger campaign.
+
+Branch main; pre-user-commit HEAD2688cb4894bc0c7d9b16cce5aa97a351c1bb56dd.
+The researcher committed the preceding audit during initial inspection.
+Only the researcher stages, commits, synchronizes or changes branches.

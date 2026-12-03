@@ -56,6 +56,16 @@ uniquely timed.
 
 ## API Contracts
 
+The December 3 methodological sprint adds `test_methodological.py`,
+`test_methodological_features.py` and `test_methodological_probe.py`. Exact
+enumeration verifies cross-block variance bias; literal examples protect raw
+versus log Ridge, recentering after training-only clipping, both AURC
+normalizations, empirical weighted CRPS, complete-batch budget accounting,
+strict full-suffix indexing, equal-N null inputs, pure fixed-partition
+probability weighting and target-free validation-cohort selection. All these
+tests are offline. The separate eight-window local-state probe is an actual
+bounded model process, never part of pytest; it samples no new trajectories.
+
 La campagne H1/H2 ajoute `test_incremental_math.py`, `test_incremental_sampling.py`,
 `test_incremental_protocol.py`, `test_incremental_risk.py` et
 `integration/test_incremental_analysis.py`. Ils vérifient la partition exhaustive,

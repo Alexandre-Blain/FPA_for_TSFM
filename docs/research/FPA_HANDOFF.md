@@ -1,60 +1,85 @@
-# Handoff — audit des biais terminé, 3 décembre 2026
+# Handoff — methodological sprint complete, 3 December 2026
 
-**STOP : aucune nouvelle campagne ou inférence autorisée.**
-Commencer par l'[audit des conclusions](../reference/FPA_BIAS_AND_CONCLUSION_AUDIT.md),
-puis le [rapport corrigé](../reference/FPA_INCREMENTAL_VALUE_AND_EVENT_SAMPLING.md).
-Le handout `docs/chatgpt-handout.zip` contient les documents et CSV/PDF de revue.
+**STOP for researcher review. No prospective campaign was launched.**
+Start with the [scientific report](../reference/FPA_METHODOLOGICAL_SPRINT.md).
+Its five findings distinguish actual results, hypotheses and limitations.
+The [previous audit](../reference/FPA_BIAS_AND_CONCLUSION_AUDIT.md) and
+[historical campaign](../reference/FPA_INCREMENTAL_VALUE_AND_EVENT_SAMPLING.md)
+are preserved.
 
-## Ce que l'audit change
+## What ran and what it establishes
 
-La conclusion doit porter sur le **classement log-Ridge figé**, pas sur une
-absence générale d'information FPA. Le test H1 interne à quatre datasets
-ne pouvait jamais rejeter à5% (minimum0,0625); H2 a la même limite statistique
-et surtout un appariement primaire manqué (MC/Neyman temps1,879).
-Le résultat secondaire favorable Weather MAE/IQR du sous-ensemble,
-delta NEAURC−0,11572 [−0,37456;−0,03539], était insuffisamment rapporté.
-Il ne remplace pas le résultat complet de signe opposé (+0,01926).
+SPRINT is result/methodological_sprint_20261203/; RUN remains
+result/incremental_campaign_20261126T132759Z/.
+New offline implementations investigate M1/M2/M3/M6/M7 and saved-position M4.
+H1:320 IDs,153 train/51 validation/52 internal test/64 Weather OOD.
+H2:29 complete windows,9/9/9/2 by London/Electricity/Weather/Traffic;
+11 windows have ten repetitions,18 one. Independent references remain N2000.
+Seven incomplete windows are preserved and excluded.
 
-Autres limites documentées : entraînement log/perte brute non alignés,
-extrapolations numériques extrêmes, full-suffix absent, null40/20 contre40/40,
-budgets Task B hétérogènes, overhead H2 commun non alloué4,26%.
-Pas de nouvelle fuite de cibles ni d'erreur de poids/conditionnement trouvée.
-Un contre-exemple avec historique variable valide les partitions à3,33×10⁻¹⁶.
+No robust practical A/B2 advantage is established. Equal-partition q50
+weighting improves internal MASE ranking versus uniform groups
+1.00047→0.71058, but raw natural SD already gives0.58010. The numerical task
+feature improves a learned internal baseline0.88266→0.77112, worsens Weather
+0.26844→0.34492, and its MASE subset scores lose against extra natural samples.
+Positive normalization-specific and Weather Brier findings are reported, not
+suppressed. Coefficient counts match in scalar ablations; effective df differs.
 
-## Preuves et état
+B1 E3 has tentative P1/P2 proportional RMSE ratios0.7746/0.8746 to their
+recorded natural endpoints; dataset results conflict and CIs include zero.
+All-four-event ratios remain unfavorable. New E3 adaptive replay ratio1.0663
+is negative evidence for that allocation. The historical primary cost failure
+is not replaced. E3 is late mean≤last context−0.5 context-IQR; B1 estimates
+q50 probability, whereas B2 scores observed futures. Their distinction matters:
+observed E3 counts are11/153 train,12/51 validation,23/52 internal,8/64 Weather.
 
-RUN : `result/incremental_campaign_20261126T132759Z/`.
-L'autorisation, méthodologie, allocations et sources gelées y sont préservées.
-H1 complet320 :153 train/51 validation/52 test interne/64 Weather OOD.
-H2 complet29/36 :9/9/9/2 sources,11 à dix répétitions, références N2000.
-Les7 autres fenêtres restent exclues. Temps historique57 624,883 s,
-dépassement24,883 s du plafond16 h : conformité en échec. Aucun nouveau modèle lancé.
-Le primaire H1 MASE donne−0,0510 interne et+0,0542 OOD, IC comprenant zéro.
-Les29 tables originales et les figures `analysis_v2/` restent inchangées.
+The local white-box probe selected eight validation IDs by dataset/hash only.
+It made120 deterministic post-token state queries, no new sampled trajectories,
+and passed conditioning/capture parity. Total model-process wall66.790 s,
+external ceiling300 s; the researcher's maximum was180 minutes. Choices equal
+numerical jump on7/8; overhead0.940 s/window. This establishes feasibility,
+not actual-runtime-matched selector utility or causal interpretability.
 
-AUDIT : `result/bias_audit_20261203/` contient scripts diagnostics, JSON/CSV,
-copie des documents avant correction, inventaire de préservation et tests.
-Garde ajoutée à `scripts/viz/audit_chronos_incremental.py` : rejeter les alias
-de seed CPU32 bits. Zéro collision dans les30 225 objets finalisés; les seeds
-et données n'ont pas changé. Le sampler et les modules scientifiques sont intacts.
-L'ancien audit complet et son manifeste n'ont pas été relancés/réécrits.
-**322 tests offline réussis en237,58 s**, dont deux nouvelles régressions RNG,
-dans `AUDIT/pytest.log` et `pytest.json`;62 Markdown/233 liens valides dans
-`canonical_links.json`. Les détails et limites figurent dans l'audit.
+Main offline benchmark916.474 s wall/107.031 s CPU; review154.140/17.563 s;
+weighting/control supplement140.099/20.234 s. No downloads, dependencies,
+TSFM training, cloud or GPU. **346 offline tests pass in101.98 s**.
+Historical log-Ridge predictions reproduce within8.51e−14; all128 new
+allocation replays reconstruct from raw samples and costs.
 
-## Reprise et Git
+## Evidence and limits
 
-**Unique suite proposée, non exécutée :** diagnostic offline des préfixes des
-pools MC existants, choisis uniquement sur leurs temps/frontières enregistrés.
-Plafond proposé2 h de travail/30 min CPU/0 s modèle. Échec si moins de80%
-d'appariements dans[0,8;1,25], ou pas de gain RMSE≥10% avec IC de delta MSE
-entièrement négatif. Données déjà vues : exploratoire. **Approbation chercheur
-après revue requise avant cette tâche.**
+Each completed subdirectory has a hash-bound complete.json:
+offline_v1/manifest.json; whitebox_v1/manifest.json plus parent plan/controller;
+review_v1/summary.json and independent_checks.json;
+weighting_v1/manifest.json; synthesis_v1/manifest.json.
+The synthesis table covers all objectives; the report supplies reproduction
+commands. Four inspected figures are in figures_v2/methodological_figures.pdf, with a
+separate figures_v2/manifest.json; numerical tables remain unchanged.
+Tests: pytest_final.log/json. Preservation/state: initial_state.json and
+closure.json. CHATGPT_RESEARCH_HANDOUT.md is self-contained; the regenerated
+ignored docs/chatgpt-handout.zip includes current documents and chosen tables.
 
-Branche `main`, HEAD audité/pré-commit chercheur
-`f34ccd4b5f0a34e62f83cdefba928aa1cd11901d`.
-Modifications non commitées : garde d'audit, deux tests RNG, documents de
-conclusions/navigation/transmission et ordre du handout. Aucun fichier supprimé.
-Statut exact, raisons et propositions de staging sélectif dans `AUDIT/GIT_HANDOFF.md`.
-Garder données, résultats, checkpoints, copies de provenance et handout hors Git.
-Aucun staging/commit/push Codex; prochain SHA inconnu jusqu'au commit chercheur.
+Limits: previously seen outcomes; only four internal/H2 datasets; correlated
+channels; fixed fitted-model/shared-pilot intervals; residual coarsening;
+finite references; timing-based retrospective endpoints; unequal raw CRPS
+budgets. No significance, equivalence, calibration or novelty claim is inferred.
+Historical modules, outputs and the prior model-time overrun remain unchanged.
+
+## Git and one next gate
+
+Branch main; pre-user-commit HEAD2688cb4894bc0c7d9b16cce5aa97a351c1bb56dd.
+The researcher committed the pre-existing audit after initial inspection at
+f34ccd4…; remote read-only lookup still returned f34ccd4….
+Codex made no Git writes. Exact git status, file reasons and proposed selective
+staging commands are in [SPRINT/GIT_HANDOFF.md](../../result/methodological_sprint_20261203/GIT_HANDOFF.md). New modules/scripts/tests and
+current documentation are worktree edits; no files are deleted. Keep result/,
+data/, weights, .venv, generated handout and ZIP untracked. A new sprint commit
+SHA is unknown until the researcher commits.
+
+**One proposed next experiment, unexecuted:**12 new original IDs, three per
+four datasets, fixed E3, P1/P2 proportional versus natural MC, four independent
+repetitions and2×N1000 references. Estimated83 min before overhead; hard cap
+120 model-process minutes and0.5 GB storage. Fail the practical promise if
+cost-tolerance coverage<80%, or neither partition obtains≥10% RMSE improvement
+with consistent direction in three datasets. Passing only motivates a larger
+separately approved validation. Researcher approval is required before this pilot.

@@ -4,6 +4,14 @@ Pour comprendre et reprendre le projet, lire **l'objectif, le statut puis le
 handoff**. Les six documents actifs ci-dessous font autorité pour le workflow
 courant. Les rapports et archives ne constituent pas des ordres d'exécution.
 
+**Dernière itération terminée —3 décembre2026 :**
+[sprint méthodologique](reference/FPA_METHODOLOGICAL_SPRINT.md),320 H1/29 H2
+réanalysés offline, corrections de mesure/cible/coût, et huit fenêtres de
+faisabilité white-box sans nouveau trajet. Pas d'avantage pratique robuste A
+ou B2; signal B1 limité à l'événement tardif E3 et aux partitions simples.
+346 tests passent. STOP pour revue chercheur; aucune campagne prospective
+lancée. L'audit précédent reste une référence historique distincte.
+
 ## Documentation active — docs/research/
 
 | Question | Source de vérité |
@@ -27,7 +35,8 @@ L'autorisation originale, ses plafonds et son arrêt sont conservés dans
 
 ## Documentation de référence — docs/reference/
 
-- **[Rapport courant : valeur incrémentale et estimation d'événements](reference/FPA_INCREMENTAL_VALUE_AND_EVENT_SAMPLING.md)**.
+- **[Rapport courant : sprint méthodologique et comparaison M1–M7](reference/FPA_METHODOLOGICAL_SPRINT.md)**.
+- **[Campagne précédente : valeur incrémentale et estimation d'événements](reference/FPA_INCREMENTAL_VALUE_AND_EVENT_SAMPLING.md)**.
 - **[Audit du3 décembre : biais, erreurs et portée des conclusions](reference/FPA_BIAS_AND_CONCLUSION_AUDIT.md)**.
 - [Itération exploratoire précédente, terminée](reference/FPA_EXPLORATORY_BENCHMARK_AND_FINDINGS.md).
 - [Lot précédent terminé : baselines directes et N60](reference/FPA_EXTENDED_BATCH_REPORT.md).

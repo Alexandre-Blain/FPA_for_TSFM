@@ -1,45 +1,69 @@
-# État du projet — 3 décembre 2026
+# Project status — 3 December 2026
 
-**Audit des conclusions terminé; campagne H1/H2 arrêtée au gate E.**
-Lire l'[audit des biais](../reference/FPA_BIAS_AND_CONCLUSION_AUDIT.md), puis le
-[rapport corrigé](../reference/FPA_INCREMENTAL_VALUE_AND_EVENT_SAMPLING.md)
-et le [handoff](FPA_HANDOFF.md).
+**Methodological sprint completed; STOP for researcher review.**
+Read the [new report](../reference/FPA_METHODOLOGICAL_SPRINT.md) and
+[handoff](FPA_HANDOFF.md). The [bias audit](../reference/FPA_BIAS_AND_CONCLUSION_AUDIT.md)
+and [original H1/H2 report](../reference/FPA_INCREMENTAL_VALUE_AND_EVENT_SAMPLING.md)
+remain unchanged historical evidence.
 
-**Observé : aucun gain primaire robuste dans le classement log-Ridge testé.**
-Cela ne démontre pas une absence d'information FPA. Les tests à quatre blocs
-dataset ne peuvent atteindre5% (p minimale0,0625). H2 ne répond pas à la
-question primaire à coût égal : le MC consomme1,879 fois le temps de Neyman.
-Le récit précédent était trop général. Résultat secondaire favorable omis,
-extrapolations de risque et absence de contrôle full-suffix sont désormais
-explicites; aucun primaire ni modèle n'a été remplacé après observation.
+New artifacts: result/methodological_sprint_20261203/.
+Offline analysis reads only atomically finalized original checkpoints:
+320 H1 windows (153 train/51 validation/52 internal test/64 Weather OOD),
+29 H2 windows (9 London/9 Electricity/9 Weather/2 Traffic), independent N2000
+references; seven incomplete H2 windows remain preserved and excluded.
+No historical trajectory, table or scientific source module was overwritten.
 
-Campagne : `result/incremental_campaign_20261126T132759Z/`, résultats `analysis_v2/`.
-H1 complet320/320 :153 train,51 validation,52 test interne,64 Weather OOD.
-H2 complet29/36 :9 London/9 Electricity/9 Weather/2 Traffic, références N2000;
-11 fenêtres à dix répétitions. Les7 autres fenêtres sont préservées et exclues.
-La réduction équilibrée prévue a échoué. Temps57 624,883 s, soit24,883 s
-au-delà de16 h : **conformité au temps en échec**, sans nouvelle inférence.
-Les29 tables et toutes les sorties scientifiques historiques restent inchangées.
+**Observed:** measurement corrections and raw-loss, equal-feature-count
+risk models do not establish robust practical A gains. Identical b0 groups
+with q50 versus uniform aggregation improve internal MASE NEAURC
+1.00047→0.71058, but not robustly Weather. Natural SD alone gives0.58010
+internally. The numerical task feature improves a learned internal baseline
+0.88266→0.77112, worsens Weather0.26844→0.34492, and loses the MASE point
+comparison against extra natural sampling on the fixed subset. Positive
+MAE/IQR and Weather Brier secondary results are retained in the full report.
 
-Audit du3 décembre : `result/bias_audit_20261203/`.
-Les valeurs primaires et poids/conditionnements se reproduisent; aucune nouvelle
-fuite de cibles test trouvée. L'énumération indépendante d'une loi avec mémoire
-valide les deux partitions à3,33×10⁻¹⁶ près. Une garde RNG insuffisante est
-corrigée : rejet des seeds CPU équivalents32 bits; **aucune collision parmi
-les30 225 objets finalisés**. Scopes distincts ne signifient pas indépendance prouvée.
-Suite offline : **322 tests réussis en237,58 s**;62 Markdown/233 liens locaux
-valides dans `canonical_links.json`. Le sampler et les modules scientifiques gelés n'ont
-pas changé; l'ancien audit brut n'a pas été réécrit.
+**Observed/suggested:** the retrospective H2 endpoint diagnostic attains
+high cost-tolerance coverage, without replacing the failed historical primary.
+All-four-event RMSE ratios remain unfavorable. E3 alone gives P1/P2
+proportional RMSE ratios0.7746/0.8746; intervals include zero and dataset
+results conflict. The new pilot-guided E3 replay has ratio1.0663. No broad
+B1 superiority or B2 calibration improvement is established. E3 prevalence
+is11/153 train versus23/52 internal test: chronology/domain shift matters.
 
-**Limites ouvertes :** cible log différente de la perte brute, sondes sensibles
-aux échelles hors entraînement, davantage de coefficients M3, un seul dataset OOD,
-canaux corrélés, exposition potentielle in-domain au préentraînement,
-IC conditionnels aux fits, null40/20 contre alternatives40/40, pilote H2 partagé,
-référence finie et coûts partiels. Voir l'audit pour les conséquences précises.
+M4 is simulated only at saved b0/4/9. M5 local-state feasibility passed on
+eight context/ID-selected validation windows:120 candidate/reference queries,
+zero new trajectories,66.790 s total model-process wall under an external
+300-second Windows Job Object limit. It agrees with the numerical-jump choice
+on7/8 windows and adds0.940 s/window; actual-budget-matched utility remains
+unvalidated. No model/data downloads, dependency additions, TSFM training or GPU.
 
-Une seule suite proposée, **non autorisée/non exécutée** : diagnostic offline
-d'appariement H2 sur les pools existants,2 h de travail/30 min CPU/0 s modèle,
-avec critère d'échec prédéfini. Revue chercheur avant exécution.
-Handout courant régénéré avec pièces scientifiques explicites, sans archives.
-Branche `main`, HEAD audité/pré-commit chercheur
-`f34ccd4b5f0a34e62f83cdefba928aa1cd11901d`; aucun Git write Codex.
+Execution evidence: offline_v1/manifest.json (916.474 s wall/107.031 s CPU),
+review_v1/manifest and summary (154.140 s/17.563 s CPU),
+weighting_v1/manifest.json (140.099 s/20.234 s CPU), synthesis_v1/,
+whitebox_v1_plan.json and whitebox_v1_controller.json, pytest_final.json.
+Historical predictions reproduce within8.51e−14;128 raw allocation replays
+reconstruct. **346 offline tests pass in101.98 s**, including24 new tests.
+Figures and all objective/dataset tables are finalized under the new root.
+
+**Limits:** previously examined test data; four internal/H2 dataset blocks;
+correlated channels; fixed fitted models/shared pilots; finite references;
+retrospective timing endpoints; residual coarsening; unequal effective degrees
+of freedom despite equal feature counts; raw-distribution CRPS budgets differ.
+No confirmatory p-value, equivalence or novelty claim. Strong passive controls
+and negative/contradictory results are reported.
+
+One next recommendation, **proposed and unexecuted**: paired B1 E3 pilot on12
+new original IDs, P1/P2 proportional and natural MC, four repetitions and N2000
+references. Proposed2 h hard model-process cap/0.5 GB; fail if cost tolerance
+coverage<80%, or no≥10% RMSE benefit with consistent direction in three datasets.
+Researcher approval is required before that prospective pilot.
+
+Branch main; pre-researcher-commit HEAD for the new work:
+2688cb4894bc0c7d9b16cce5aa97a351c1bb56dd. The researcher committed the prior
+local audit during initial inspection; no Git writes were performed by Codex.
+Exact changed paths, preservation and selective staging proposals are in the
+new root's GIT_HANDOFF.md and closure.json. No new sprint commit SHA exists
+until the researcher chooses to commit. Data/results/checkpoints/handout remain
+ignored local artifacts. The previous status/handoff/task are preserved in
+provenance_before_document_refresh/. Regenerate the disposable handout after
+canonical documentation changes.

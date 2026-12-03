@@ -22,6 +22,14 @@ généré**, conditionnellement à un préfixe greedy fixe. Les continuations so
 échantillonnées. Ce n'est ni une mesure directe de précision prédictive,
 ni une intervention causale sur le système réel.
 
+**Précision du sprint méthodologique du3 décembre2026 :** le préfixe greedy
+décrit les artefacts disponibles, pas une exigence définissant toute FPA.
+D'autres politiques de préfixe restent possibles; elles ne peuvent pas être
+évaluées comme si leurs trajectoires avaient déjà été collectées. Le sprint
+sépare fiabilité sur erreurs réelles (A), estimation sous la loi du modèle
+(B1) et calibration contre les futurs observés (B2). Voir le
+[rapport méthodologique](../reference/FPA_METHODOLOGICAL_SPRINT.md).
+
 Trois contributions sont candidates, sans résultat positif présupposé :
 
 - **C1 : mesure** correcte des lois conditionnelles, distances W1/ED et bruit

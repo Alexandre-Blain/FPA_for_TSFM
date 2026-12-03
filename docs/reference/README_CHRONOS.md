@@ -1,5 +1,15 @@
 # Chronos FPA - Guide Pratique
 
+Dernier travail terminé le3 décembre2026 :
+[sprint méthodologique](FPA_METHODOLOGICAL_SPRINT.md). Les commandes de
+reproduction offline y écrivent dans des destinations neuves :
+`benchmark_chronos_methodological.py`, `ablate_chronos_methodological_weights.py`
+et `review_chronos_methodological.py`. Les analyses historiques restent intactes.
+Le probe `probe_chronos_methodological_whitebox.py` a effectué des requêtes
+déterministes sur huit fenêtres de validation, sans sampling, en66,79 s sous
+un plafond externe de300 s. Ce smoke test est terminé; aucun nouveau pilote
+prospectif n'est lancé. Lire le handoff avant tout nouveau travail modèle.
+
 La campagne H1/H2 du26–27 novembre2026 est terminée, en revue chercheur :
 [rapport courant](FPA_INCREMENTAL_VALUE_AND_EVENT_SAMPLING.md),
 [autorisation et reprise](../research/FPA_HANDOFF.md).

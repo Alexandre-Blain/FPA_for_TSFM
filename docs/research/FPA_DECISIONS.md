@@ -246,3 +246,26 @@ susceptibles d'avoir conduit à de mauvaises conclusions. Revue offline et
 corrections de portée documentées dans l'[audit](../reference/FPA_BIAS_AND_CONCLUSION_AUDIT.md).
 Cette demande ne vaut pas approbation d'une nouvelle expérience ou campagne;
 le diagnostic H2 proposé reste à soumettre à la revue chercheur.
+
+## 2026-12-03 - methodological research sprint explicitly authorized
+
+The new researcher prompt supersedes the preceding audit-only stopping gate
+for this bounded sprint. Phase 1 must execute immediately on saved H1/H2
+trajectories: feasible M1/M2/M3/M6/M7 implementations, offline experiments,
+tests and a comparative report, targeting at most two hours of actual offline
+computation. No model or dataset downloads, dependency additions, or TSFM
+training. Small offline statistical estimators are authorized.
+
+Phase 2 may implement and test sparse/adaptive and white-box approaches. A
+small CPU smoke test using the pinned local Chronos checkpoint is explicitly
+authorized, with at most 180 cumulative minutes of additional model-process
+wall time, a fixed small cohort, recorded costs/provenance and an external hard
+stop. The implemented feasibility probe further restricts itself to eight
+validation windows, deterministic local-state queries, zero new sampled paths
+and a five-minute process-tree ceiling. This narrower implementation choice
+does not enlarge the researcher's authorization.
+
+Larger prospective validation remains **unapproved**. Preserve all prior
+artifacts, keep historical scientific definitions unchanged, and stop after
+the comparative report and handout. Exact request retained in
+`result/methodological_sprint_20261203/AUTHORIZED_REQUEST.txt`.
