@@ -1,71 +1,60 @@
-# Handoff — campagne H1/H2 terminée, revue chercheur, 27 novembre 2026
+# Handoff — audit des biais terminé, 3 décembre 2026
 
-**Gate E terminé. STOP : aucune nouvelle inférence ou campagne.**
-Lire le [rapport scientifique](../reference/FPA_INCREMENTAL_VALUE_AND_EVENT_SAMPLING.md),
-puis les figures et CSV dans `result/incremental_campaign_20261126T132759Z/analysis_v2/`.
-Le dossier `docs/chatgpt-handout.zip` rassemble les pièces courantes de revue.
+**STOP : aucune nouvelle campagne ou inférence autorisée.**
+Commencer par l'[audit des conclusions](../reference/FPA_BIAS_AND_CONCLUSION_AUDIT.md),
+puis le [rapport corrigé](../reference/FPA_INCREMENTAL_VALUE_AND_EVENT_SAMPLING.md).
+Le handout `docs/chatgpt-handout.zip` contient les documents et CSV/PDF de revue.
 
-## Conclusion
+## Ce que l'audit change
 
-**Narration C : résultats limités.** H1 n'établit pas d'information prédictive
-FPA robuste au-delà de SGA et des contrôles conventionnels. Le delta NEAURC
-MASE M3−M1 est−0,0510 [−0,4285;0,2058] sur52 tests internes, mais+0,0542
-[−0,0339;0,1462] sur64 Weather OOD. Les deux p ajustés Holm valent1.
-M3 coûte en moyenne50,08 s composées contre9,72 s pour M1.
-Les contrôles secondaires favorables ne remplacent pas le primaire.
+La conclusion doit porter sur le **classement log-Ridge figé**, pas sur une
+absence générale d'information FPA. Le test H1 interne à quatre datasets
+ne pouvait jamais rejeter à5% (minimum0,0625); H2 a la même limite statistique
+et surtout un appariement primaire manqué (MC/Neyman temps1,879).
+Le résultat secondaire favorable Weather MAE/IQR du sous-ensemble,
+delta NEAURC−0,11572 [−0,37456;−0,03539], était insuffisamment rapporté.
+Il ne remplace pas le résultat complet de signe opposé (+0,01926).
 
-H2 n'établit pas d'avantage à coût égal. Neyman480 a RMSE0,01638 en25,29 s;
-le MC prévu apparié a0,00974 en47,78 s : coût1,879 fois plus grand,
-aucune paire dans la tolérance. Ce défaut interdit la conclusion primaire
-à coût égal. Le MC N480 fixé, secondaire, atteint0,01191 en27,71 s.
-Les poids/estimateurs corrects ne suffisent pas à démontrer une utilité pratique.
+Autres limites documentées : entraînement log/perte brute non alignés,
+extrapolations numériques extrêmes, full-suffix absent, null40/20 contre40/40,
+budgets Task B hétérogènes, overhead H2 commun non alloué4,26%.
+Pas de nouvelle fuite de cibles ni d'erreur de poids/conditionnement trouvée.
+Un contre-exemple avec historique variable valide les partitions à3,33×10⁻¹⁶.
 
-## Exécution et preuves
+## Preuves et état
 
-Run : `result/incremental_campaign_20261126T132759Z/` (RUN).
-Autorisation originale `AUTHORIZED_REQUEST.txt`; protocole/configuration figés
-dans `methodology.json`, `allocation.json`, `frozen_config.json`, `frozen.json`.
-Cohorte et splits : `cohort_and_splits.csv`, une fenêtre par ID original.
+RUN : `result/incremental_campaign_20261126T132759Z/`.
+L'autorisation, méthodologie, allocations et sources gelées y sont préservées.
+H1 complet320 :153 train/51 validation/52 test interne/64 Weather OOD.
+H2 complet29/36 :9/9/9/2 sources,11 à dix répétitions, références N2000.
+Les7 autres fenêtres restent exclues. Temps historique57 624,883 s,
+dépassement24,883 s du plafond16 h : conformité en échec. Aucun nouveau modèle lancé.
+Le primaire H1 MASE donne−0,0510 interne et+0,0542 OOD, IC comprenant zéro.
+Les29 tables originales et les figures `analysis_v2/` restent inchangées.
 
-- Pilote5 fenêtres/7 620 chemins; H1 complet320, avec153 train/51 validation/
-  52 test interne/64 Weather OOD;160 contrôles avec736 chemins supplémentaires.
-- H2 complet29/36, références N2000;11 fenêtres à dix répétitions.
-  Répartition9 London/9 Electricity/9 Weather/2 Traffic : l'ordre groupé a
-  manqué le retrait équilibré prévu. Les7 autres sorties restent conservées.
-- Arrêt27 novembre07 h28 Luxembourg. Temps57 624,883 s, dépassement24,883 s
-  du plafond16 h : **conformité au temps en échec**, aucune inférence relancée.
-  Environ486 Mo nouveaux à la coupure, sous20 Gio.
-- Audit brut :30 225 flux distincts,833 164 trajectoires,2 026 cellules H2
-  recalculées. Conservation validée pour11 611 fichiers, index Git et `.gitignore`.
-- **320 tests réussis en217,35 s**, `gate_E_final_tests.*`.
-  Six pages PDF/PNG inspectées. Liens du handout vérifiés par le générateur.
+AUDIT : `result/bias_audit_20261203/` contient scripts diagnostics, JSON/CSV,
+copie des documents avant correction, inventaire de préservation et tests.
+Garde ajoutée à `scripts/viz/audit_chronos_incremental.py` : rejeter les alias
+de seed CPU32 bits. Zéro collision dans les30 225 objets finalisés; les seeds
+et données n'ont pas changé. Le sampler et les modules scientifiques sont intacts.
+L'ancien audit complet et son manifeste n'ont pas été relancés/réécrits.
+**322 tests offline réussis en237,58 s**, dont deux nouvelles régressions RNG,
+dans `AUDIT/pytest.log` et `pytest.json`;62 Markdown/233 liens valides dans
+`canonical_links.json`. Les détails et limites figurent dans l'audit.
 
-La première analyse a échoué après ses29 tableaux sur un arrondi Wilson
-négatif dans une figure. Source/gel/log préservés sous
-`analysis_v1_failed_plot_provenance/`; le finaliseur offline version2 corrige
-le tracé seul. Les29 fichiers numériques sont identiques par SHA256.
-`analysis_complete.json` et `analysis_v2_freeze.json` lient la version finale.
-Ne pas relancer l'ancien `main` contre un source différent de son gel.
-Les anciennes erreurs dans les logs sont de la provenance, pas l'état actuel.
-
-## Limites et reprise
-
-Un seul dataset OOD; dépendances physiques Weather inconnues; forte exposition
-potentielle des cibles in-domain au pré-entraînement TSFM. Les IC maintiennent
-les modèles ajustés fixes; quatre blocs dataset donnent des tests grossiers.
-H2 est partiel; répétitions conditionnelles à un même pilote; référence N2000
-finie. F6 peut inclure le saut forcé à b9, contrairement à W1/ED.
-Les contrôles secondaires ont été fixés avant les cibles, sans changer le primaire.
+## Reprise et Git
 
 **Unique suite proposée, non exécutée :** diagnostic offline des préfixes des
-pools MC existants, choisis par leurs temps seuls. Plafond proposé2 h de travail/
-30 min CPU offline/0 s modèle. Exiger≥80% d'appariements dans[0,8;1,25] et un
-gain RMSE≥10% avec IC de delta MSE négatif; sinon pas de gain démontré.
-Les données ont déjà été vues : analyse exploratoire. **Revue et approbation
-du chercheur requises avant cette nouvelle tâche**, selon le gate de l'autorisation.
+pools MC existants, choisis uniquement sur leurs temps/frontières enregistrés.
+Plafond proposé2 h de travail/30 min CPU/0 s modèle. Échec si moins de80%
+d'appariements dans[0,8;1,25], ou pas de gain RMSE≥10% avec IC de delta MSE
+entièrement négatif. Données déjà vues : exploratoire. **Approbation chercheur
+après revue requise avant cette tâche.**
 
-Branche `main`, HEAD avant commit chercheur
-`a5b6ef6743832f09bfa096078104b727dc84f373`; modifications locales non commitées.
-`RUN/GIT_HANDOFF.md` contient le statut complet, les chemins et propositions
-de staging sélectif. Données/résultats/checkpoints/handout restent hors Git.
-Aucun staging, commit ou push Codex; prochain SHA inconnu jusqu'au commit chercheur.
+Branche `main`, HEAD audité/pré-commit chercheur
+`f34ccd4b5f0a34e62f83cdefba928aa1cd11901d`.
+Modifications non commitées : garde d'audit, deux tests RNG, documents de
+conclusions/navigation/transmission et ordre du handout. Aucun fichier supprimé.
+Statut exact, raisons et propositions de staging sélectif dans `AUDIT/GIT_HANDOFF.md`.
+Garder données, résultats, checkpoints, copies de provenance et handout hors Git.
+Aucun staging/commit/push Codex; prochain SHA inconnu jusqu'au commit chercheur.

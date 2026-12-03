@@ -238,3 +238,11 @@ Le chercheur demande que les scripts continuent sans tour Codex actif et
 prévoit de relancer Codex après les calculs. H1, les tests offline et H2
 s'enchaînent dans le périmètre déjà autorisé; audit, analyse et rapport restent
 à reprendre à son retour. Plafonds, protocole et arrêt sur erreur inchangés.
+
+## 2026-12-03 - demande d'audit des biais et conclusions
+
+Le chercheur demande d'auditer l'implémentation pour les biais et erreurs
+susceptibles d'avoir conduit à de mauvaises conclusions. Revue offline et
+corrections de portée documentées dans l'[audit](../reference/FPA_BIAS_AND_CONCLUSION_AUDIT.md).
+Cette demande ne vaut pas approbation d'une nouvelle expérience ou campagne;
+le diagnostic H2 proposé reste à soumettre à la revue chercheur.

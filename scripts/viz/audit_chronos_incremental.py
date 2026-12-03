@@ -35,6 +35,19 @@ def stream_seed(root,label):
     return int(value[:16],16),value
 
 
+def register_cpu_seed(seed, effective_seeds):
+    """Reject CPU seed aliases, even when full SHA scopes/seeds differ.
+
+    The campaign's Torch CPU multinomial backend produces identical streams
+    for seeds separated by 2**32. Distinct scopes alone cannot rule this out.
+    This conservative check does not prove statistical independence.
+    """
+    effective = int(seed) & 0xFFFFFFFF
+    if effective in effective_seeds:
+        raise ValueError('Repeated effective CPU RNG seed (low 32-bit alias)')
+    effective_seeds.add(effective)
+
+
 def literal_events(a,context,greedy):
     """Separate literal oracle for the four fixed absolute H32 events."""
     a=np.asarray(a,float);last=float(context[-1]);iqr=float(np.percentile(context,75)-np.percentile(context,25))
@@ -237,7 +250,7 @@ def main(run,check_preservation=False,allow_partial=False):
         for left,right in [('train','validation'),('validation','test')]:
             if sets[left] and sets[right] and max(w['target_end_ns'] for w in sets[left])>=min(w['target_start_ns'] for w in sets[right]):
                 raise ValueError('Target calendar intervals overlap development partitions')
-    counts={};streams=set();seeds=set();rows=[];recomputed=0;max_mass_error=0.;frequency_rows=[]
+    counts={};streams=set();seeds=set();effective_seeds=set();rows=[];recomputed=0;max_mass_error=0.;frequency_rows=[]
     for phase in ('pilot','H1','H2'):
         selected=[w for w in windows if w['study']=={'pilot':'technical_pilot','H1':'H1','H2':'H2'}[phase]]
         planned_count=len(selected)
@@ -258,6 +271,7 @@ def main(run,check_preservation=False,allow_partial=False):
                 identity=m['identity'];rng=m['metadata']['rng'];expected_seed,expected_stream=stream_seed(config['root_seed'],task_id(identity))
                 if rng['seed']!=expected_seed or rng['stream_id']!=expected_stream:raise ValueError('RNG provenance mismatch')
                 if expected_seed in seeds or expected_stream in streams:raise ValueError('Repeated RNG stream across final experiment objects')
+                register_cpu_seed(expected_seed,effective_seeds)
                 seeds.add(expected_seed);streams.add(expected_stream)
                 if any(identity[k]!=w[k] for k in ('dataset_id','series_id','window_id','forecast_origin','context_sha256')):raise ValueError('Foreign source/window scope')
                 if identity['model_revision']!=config['model_revision'] or identity['phase']!=phase or identity['policy']!='q50_valid_mask_T1_topk50_ties_topp1':
@@ -288,7 +302,9 @@ def main(run,check_preservation=False,allow_partial=False):
     summary={'status':'passed' if resources['passed'] else 'raw integrity passed; resource ceiling FAILED',
         'mathematical_and_raw_integrity':'passed','resource_compliance':resources,
         'utc':datetime.now(timezone.utc).isoformat(),'phase_counts':counts,
-        'source_archives_verified':archive_counts,'independent_torch_streams':len(streams),
+        'source_archives_verified':archive_counts,'distinct_torch_stream_scopes':len(streams),
+        'distinct_torch_seed_values':len(seeds),'distinct_cpu_effective_seeds':len(effective_seeds),
+        'rng_scope_note':'Distinct scopes and CPU effective seeds exclude checked reuse/aliases, not all statistical dependence',
         'H2_recomputed_stratified_or_IS_cells':recomputed,'maximum_raw_float32_mass_error':max_mass_error,
         'historical_partial_pilot':partial,'model_subprocess_seconds':charged_seconds(run),
         'new_data_artifacts_bytes':new_bytes(run),'preservation':preserved,

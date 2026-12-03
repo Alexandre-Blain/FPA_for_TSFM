@@ -75,6 +75,12 @@ même si l'audit brut réussit. La régression graphique couvre les bornes Wilso
 un intervalle substantiellement incompatible avec son centre reste une erreur.
 Le finaliseur versionné vérifie aussi l'identité SHA256 des29 tables originales.
 
+L'audit du3 décembre ajoute `unit/test_incremental_rng_audit.py` : deux seeds
+64 bits distincts peuvent produire les mêmes tirages multinomiaux CPU quand
+leurs32 bits bas coïncident. La garde rejette ces alias; l'inventaire réel ne
+trouve aucune collision sur30 225 objets. Des scopes distincts ne prouvent pas
+l'indépendance statistique. Les résultats scientifiques gelés restent inchangés.
+
 L'itération exploratoire ajoute `test_discovery.py`,
 `test_discovery_validation.py`, `test_discovery_finalization.py` et
 `test_discovery_collections.py` : événements absolus, partition probabiliste,

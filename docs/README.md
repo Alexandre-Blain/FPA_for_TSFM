@@ -16,15 +16,19 @@ courant. Les rapports et archives ne constituent pas des ordres d'exécution.
 | Comment travailler entre chercheur, Codex et ChatGPT ? | [Workflow](research/README_WORKFLOW_V2.md) |
 
 La **campagne H1/H2 du26–27 novembre2026 est terminée** :320 H1 et29 H2 complets,
-audit et320 tests validés. Aucun avantage FPA robuste démontré; appariement
-primaire H2 manqué et dépassement de temps explicitement signalés. Le rapport
-courant contient résultats, figures et limites. Revue chercheur avant toute suite.
+audit et320 tests validés lors de la campagne. Aucun gain primaire robuste
+démontré par le classement log-Ridge testé; cela n'établit pas l'absence
+d'information FPA. L'[audit du3 décembre](reference/FPA_BIAS_AND_CONCLUSION_AUDIT.md)
+précise résultats secondaires favorables, limites des tests et erreurs de portée.
+Appariement primaire H2 manqué et dépassement de temps restent explicites.
+Revue chercheur avant toute suite.
 L'autorisation originale, ses plafonds et son arrêt sont conservés dans
 [la tâche courante](../codex-prompts/CURRENT_TASK.md).
 
 ## Documentation de référence — docs/reference/
 
 - **[Rapport courant : valeur incrémentale et estimation d'événements](reference/FPA_INCREMENTAL_VALUE_AND_EVENT_SAMPLING.md)**.
+- **[Audit du3 décembre : biais, erreurs et portée des conclusions](reference/FPA_BIAS_AND_CONCLUSION_AUDIT.md)**.
 - [Itération exploratoire précédente, terminée](reference/FPA_EXPLORATORY_BENCHMARK_AND_FINDINGS.md).
 - [Lot précédent terminé : baselines directes et N60](reference/FPA_EXTENDED_BATCH_REPORT.md).
 - [Analyse précédente : précision MC du pilote](reference/LOCAL_PILOT_OFFLINE_ANALYSIS.md).

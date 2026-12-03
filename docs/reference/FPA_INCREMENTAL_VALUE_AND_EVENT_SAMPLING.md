@@ -6,9 +6,14 @@ les29 tableaux numériques de la première analyse sont conservés à l'identiqu
 Le dépassement de temps de24,883 s et l'appariement H2 manqué restent des échecs
 explicites, distincts de l'intégrité mathématique validée.
 
+**Relecture du3 décembre2026 :** voir l'[audit des biais et conclusions](FPA_BIAS_AND_CONCLUSION_AUDIT.md).
+Les précisions ci-dessous corrigent l'interprétation; les résultats gelés du27 novembre restent inchangés.
+
 Run : `result/incremental_campaign_20261126T132759Z/` (RUN).
 Résultats courants : `RUN/analysis_v2/`. Preuves : `integrity_audit.json`,
 `analysis_freeze.json`, `analysis_v2_freeze.json`, `analysis_complete.json`.
+Configuration de lancement : [campaign_v1.json](../../configs/chronos_incremental/campaign_v1.json);
+les fichiers figés dans RUN restent l'autorité sur cette exécution.
 Branche `main`, HEAD avant commit chercheur
 `a5b6ef6743832f09bfa096078104b727dc84f373`; modifications locales non commitées.
 
@@ -23,13 +28,13 @@ pratique démontré pour estimer des probabilités à coût égal.
 2. **Estimation d'événements :** aucun avantage convaincant observé. Le contrôle
    MC prévu à coût apparié dépense environ1,88 fois le temps de Neyman;
    la comparaison primaire ne valide donc pas une conclusion à coût égal.
-3. **Valeur pratique :** les petits gains H1 ne compensent pas un coût composé
-   moyen M3 environ5,15 fois M1; la baseline à sampling naturel supplémentaire
-   reste compétitive.
+3. **Valeur pratique :** aucun gain primaire robuste ne justifie actuellement
+   le coût composé moyen M3 environ5,15 fois M1; aucun seuil d'utilité ne permet
+   de convertir ce ratio en bilan économique. Le sampling supplémentaire reste compétitif.
 4. **Robustesse :** résultats hétérogènes par dataset, normalisation et population.
    H2 est réduit à9/9/9/2 sources, avec un seul dataset Weather entièrement OOD.
 5. **Inexpliqué :** séparation entre faible signal décisionnel, bruit Monte Carlo,
-   représentation des features et coût du pilote. L'absence de résultat positif
+   représentation des features et coût du pilote. L'absence d'avantage primaire confirmé
    ne prouve ni équivalence ni impossibilité générale.
 
 Les conclusions portent sur Chronos-T5-mini original, C512/H32 et **q50**
@@ -60,6 +65,15 @@ SGA; M2 ajoute FPA à M0; M3 ajoute FPA à M1. Même Ridge sur log1p(perte),
 grille alpha0,1/1/10/100, standardisation train uniquement, choix validation,
 sans réentraînement sur validation ni accès test pour sélectionner les modèles.
 Les prédictions de pertes ne sont pas des probabilités de risque calibrées.
+Le Ridge vise l'espérance de **log1p(perte)**, pas celle de la perte brute;
+ces deux objectifs peuvent ordonner les risques différemment. La conclusion
+négative porte donc sur ce pipeline de classement figé, pas sur toute information FPA.
+Les métriques numériques secondaires divergent : sur Weather, MSE M1=8032,03
+contre M3=0,4173, dominée par `T001428` (MASE prédite718,18, réelle1,2145).
+Sans ce cas, descriptivement, MSE M1=0,1140 contre M3=0,1690; les contrôles
+M1_cheap/échelles obtiennent0,2094/0,3234 sur les64 cas. Ce n'est pas un gain robuste.
+Autre extrapolation : Electricity `T000155` a une échelle saisonnière à122,5 SD
+train et une prédiction log1p(MASE) M1=−9,124; la baseline est aussi mal calibrée.
 
 Les lags MASE sont fixés par fréquence :48 London,24 Electricity/Pedestrian/Traffic,
 1 Weather, selon les conventions [GluonTS](https://github.com/awslabs/gluonts/blob/dev/src/gluonts/time_feature/seasonality.py).
@@ -82,8 +96,10 @@ entre canaux et la variabilité de réentraînement ne sont pas modélisées.
 Sur MASE interne, AURC M1=0,6785 contre M3=0,6615 : réduction relative2,51%.
 Sur Weather,0,6901 contre0,7093 : dégradation2,77%. Les p unilatéraux primaires
 sont0,5 et0,8925, tous deux1 après Holm sur la famille de trois tests.
-Le test interne a seulement quatre blocs dataset : sa résolution est grossière,
-sans preuve d'équivalence. Weather n'est qu'un dataset; les64 IDs ne garantissent
+Les tests H1 interne et H2 ont quatre blocs dataset : leur p exact minimal
+est1/16=0,0625, **rendant impossible un rejet à5%**, même avant Holm.
+Le test Weather utilise64 IDs et n'a pas cette borne; leur indépendance reste
+incertaine. Aucun de ces résultats ne prouve l'équivalence. Les64 IDs ne garantissent
 pas64 stations indépendantes.
 
 Les différences internes changent par dataset : M3−M1 NEAURC vaut environ
@@ -96,6 +112,8 @@ fait varier le delta interne de−0,107 à+0,108 : le signe n'est pas stable.
 
 F1 W1 médian=0,0800 IQR, contre0,0533 pour le contrôle indépendant same-token.
 Ce niveau de bruit interdit d'interpréter chaque petite distance comme un effet.
+Les comparaisons utilisent40/40 tirages pour les alternatives et40/20 pour le
+null : ces médianes ne constituent pas une correction de bruit à effectifs égaux.
 Le composant entre tokens à produits croisés est négatif sur151/320 fenêtres;
 ces estimations non biaisées et bruitées sont conservées, sans troncature.
 Leurs médianes entre tokens et intra-token sont0,000376 et0,0518.
@@ -109,6 +127,8 @@ F1–F6 sont figées : moyenne W1/ED et null, pondérations q50/préfixe, quanti
 décomposition de variance, persistance et sensibilité aux quatre événements.
 W1/ED excluent la coordonnée forcée et utilisent22 pas post-fork. F2 ne somme
 pas des positions sparse comme des probabilités naturelles disjointes.
+Le contrôle sur le **suffixe restant complet**, demandé par AGENTS, manque :
+les conclusions ne couvrent pas les9/5 pas supplémentaires après b0/b4.
 **F6 à b9 peut inclure le saut forcé pour les excursions.** Le contrôle
 secondaire pré-cibles M3_cheap−M1_cheap ajoute les mêmes six statistiques
 bon marché aux deux modèles. Il améliore Weather MASE de−0,0378 NEAURC
@@ -127,7 +147,7 @@ Il ne remplace pas le résultat primaire défavorable.
 Les composants incluent génération naturelle, setup, replay d'entropies SGA,
 graphe, génération FPA et features. Ce sont des décompositions d'une collecte
 commune, **pas quatre benchmarks autonomes**. La table distingue coût composé,
-chargement complet par fenêtre et total physique des processus, avec startup,
+chargement amorti par fenêtre du lot et total physique des processus, avec startup,
 I/O et tentatives interrompues; ne pas sommer les coûts partagés entre méthodes.
 
 Sur les160 IDs de coût préfixés,736 trajectoires naturelles supplémentaires
@@ -137,6 +157,10 @@ M3−M1_extra_MC MASE : +0,0232 NEAURC interne [−0,3704;0,6256],
 −0,0773 Weather [−0,3239;0,0967]. Sur MAE/IQR : +0,0316 interne et−0,0544
 Weather, avec IC traversant zéro. Aucun avantage robuste face à plus de
 sampling naturel. SGA reste ici calculé sur les trois N20 initiaux.
+Un résultat secondaire favorable était omis du résumé : sur Weather MAE/IQR,
+M3−M1 du sous-ensemble donne−0,1157 NEAURC [−0,3746;−0,0354], N32.
+Les modèles sont réajustés sur80 exemples d'entraînement plutôt que153 : cette analyse diffère
+du test Weather complet N64 (+0,0193). Elle ne remplace ni le primaire ni le contrôle à coût égal.
 
 ## Part III — H2 : estimation de probabilités
 
@@ -203,6 +227,9 @@ Neyman240 n'est faisable que sur25 sources. Les figures annoncent les effectifs;
 ne pas comparer des moyennes sur des cohortes différentes comme si elles
 étaient appariées. Les pools MC réutilisés entre ancres/méthodes induisent
 de la covariance; ils ne sont pas des réplications supplémentaires.
+Les coûts par méthode n'allouent pas tous les frais communs :1 273,10 s,
+soit4,26% du temps des29 fenêtres H2 complètes, restent hors décomposition.
+Cela ne permet ni de répartir ces frais par méthode ni d'expliquer le ratio1,879.
 
 ### Références, événements rares et futurs réels
 
@@ -225,6 +252,9 @@ Brier moyen0,1561 : E1=0,0616, E2=0,2171, E3=0,1488, E4=0,1968.
 Ces29 issues par événement et les bins de fiabilité sont exploratoires;
 aucune amélioration de calibration du TSFM n'est établie.
 L'IS est projeté dans[0,1] uniquement pour Task B, avec indicateur explicite.
+Pour les estimateurs testés, Task B moyenne les répétitions disponibles : dix pour11
+sources, une pour18. Leur budget effectif varie; les Brier ne comparent donc
+pas partout une seule exécution de même coût.
 
 ### Illustrations positives et négatives
 
@@ -248,7 +278,7 @@ pas la sélection de ces images, définissent les résultats.
 
 **Constat1 — information incrémentale H1 non robuste (observé).**
 Le petit gain interne change de signe OOD et varie avec le retrait d'une source.
-Cela suggère une utilité limitée du modèle FPA actuel; faible puissance,
+Cela limite les gains démontrés par le classement log-Ridge actuel; faible puissance,
 features et décalage de domaine restent des explications concurrentes.
 L'hypothèse d'une information décisionnelle utile n'est pas réfutée en général.
 Aucune contribution de fiabilité TSFM n'est démontrée.
@@ -274,6 +304,8 @@ est adapté ici à H32/q50; ce n'est pas une reproduction de tous ses benchmarks
 **Constat4 — portée de généralisation limitée (observé).**
 Les fractions moyennes de coordonnées cibles potentiellement antérieures à
 la coupure de pré-entraînement sont89,8% London,84,8% Electricity,96,9% Pedestrian.
+Ces moyennes regroupent tous les splits H1. Sur le seul test interne, elles
+sont84,6%,25,0%,85,7% respectivement; le statut Traffic reste zero-shot.
 «Test intact» concerne le modèle de risque, pas une absence garantie
 d'exposition du TSFM. Traffic/Weather sont désignés zero-shot par la source.
 Weather peut regrouper des variables corrélées sans stations identifiées.
