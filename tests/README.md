@@ -1,3 +1,5 @@
+Latest completed prospective-replication validation:434 offline tests pass in139.43s. `test_replication.py`,`test_replication_review.py`,`test_replication_variance.py`,`test_replication_coverage.py` and `integration/test_replication_pipeline.py` cover full-target rare/missing strata,exact IPW variance,energy/coarsening marginal invariance,actual mixed-batch sampling-logit parity,resume,independent reference scopes,shared-reference bootstrap,coverage admission and saved-output regeneration. No pretrained model/network in pytest. [Report](../docs/reference/FPA_PROSPECTIVE_REPLICATION_20261206.md).
+
 # Test Layout
 
 The final bounded layer replay adds5 offline checks in

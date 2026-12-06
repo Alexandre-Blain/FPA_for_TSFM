@@ -1,86 +1,46 @@
-# Global handoff - all source work absent from GitHub,5 December2026
+# Prospective replication COMPLETE — STOP for researcher review,6 December2026
 
-**All pending work is uncommitted; there are no unpublished local commits.**
-Local/live main match **b279a89a577d913573ef6cbe9f4725da7c628ad3**.
-[Full global handoff](../reference/FPA_GLOBAL_UNPUSHED_HANDOFF_20261205.md)
-covers B1, temporal propagation, numerical information, saved-state topology,
-layer replay and framing, with every path, evidence dependency and review order.
+Resolution: **replicated_in_this_panel**. Full-target efficiency: **indeterminate**.
+[Full report](../reference/FPA_PROSPECTIVE_REPLICATION_20261206.md),[French brief](../reference/FPA_REPLICATION_MEETING_BRIEF_20261206.md).
+20 new original IDs/four datasets;16 benchmark IDs are reused,not extra sources.
+2xN64/positive-q50 token,b0,C512/H32,strict22;full31 suffix secondary. Eight actual
+repetitions per sampling plan; natural3 estimators share the same raw draws.
+Primary loss/T=4.076%,source95%[1.591%, 7.096%],
+conditional-MC95%[3.999%, 4.156%]. Candidate gain=-7.053%,
+interval[-58.9%, 11.98%];cost compliance100%.
+No efficiency contribution is supported: the candidate has7.05% higher observed
+RMSE and0/4 favorable datasets. The frozen conservative label remains indeterminate.
 
-## Git and portable packet
+R=`result/replication_prospective_20261206`. Protocol/source freeze,raw sample/case indexes,collection audit,
+measurement/analysis complete markers,reference/cost controls and reproduction
+verification live there. Scientific outcome assertions come from finalized saved
+outputs,not the protocol description. Added residual test is explicitly post-freeze
+outcome-blind secondary; primary gates/grid unchanged. Old studies are preserved.
+Benchmark collection includes a dated outcome-blind technical amendment to batch
+rounding; original pilots/seeds/gates are retained and failed/restart costs charged.
+The independent resolution references are unaffected. See the report for scope.
 
-Entry60 dirty paths; final61 because this task adds the global report:
-10 modified tracked/51 new, no deletions, empty staging index. Live GitHub main
-verified5 December18:44:12UTC /19:44:12 Luxembourg; branch list18:46:02UTC,
-only main locally/remotely. Cached upstream also agrees. No staging, commit,
-push, fetch/ref update, branch/config mutation or GitHub write occurred.
-Any new commit SHA is unknown until researcher commits.
+330,536 saved new paths including development;
+304,600 prospective. Model-process actual11217.682s,
+peak contained memory1.636GiB. Overall ceiling8h,model4h,offline90min,2GiB;
+start12:26:21UTC,deadline20:26:21UTC. Report assembly2026-12-06T17:21:52.702702+00:00,elapsed4.93h;
+final UTC/resource/export/preservation results are in R/complete.json and receipts.
+434 offline tests pass in139.43s; all failed/timeout attempts remain
+charged. Unpersisted historical microbenchmark in-flight paths have no exact count;
+finalized raw paths are not duplicated. No downloads,dependencies,training,cloud/GPU.
 
-NEW=`result/global_unpushed_handoff_20261205/`:
-`GLOBAL_UNPUSHED_HANDOFF.zip` contains all61 final source files, exact hashes,
-tracked patch, status, selected run manifests and refreshed ChatGPT review ZIP.
-`FILES_AND_STAGING.md` gives all paths/reasons and explicit selective staging
-suggestions; `pending_files.csv` is machine-readable. Entry backups and base-HEAD
-tracked bytes are preserved. `verification.json` and `complete.json` record
-actual tests/hash checks, bundle/export integrity, bytes, UTC and elapsed.
-The standard handout/ZIP is refreshed and remains ignored.
+Scope: one checkpoint,q50,one first fork,local deterministic panel;unknown sensor
+correlations;finite reference/bootstrap boundary uncertainty. B is energy-based
+token dependence;correct coarsening preserves the marginal forecast law. No real
+future forecast/calibration gain,intrinsic nonlinearity or new statistical theorem
+is established. Novelty clearance remains incomplete. Earlier common0/9,B1NO-GO
+and geometry negatives concern different targets and remain unchanged.
 
-## Six pending iterations and scientific position
+Branch `main`; pre-user-commit HEAD `2dfb05c6bde4ed7c3c86ed3be253b24241972765`. Exact git status --short, path reasons,
+untracked-artifact warnings and selective staging suggestions: R/GIT_HANDOFF.md.
+Only the researcher stages,commits,pushes;new SHA unknown until they commit.
 
-B1,3 December:29 complete H2 windows, recorded-cost mechanism fails the
-multi-dataset10% RMSE-benefit gate; prospective inference NO-GO. Favorable
-retrospective E3 value retained.0 new model seconds/paths.
-
-Temporal,3 December:320 H1 sources;107 selected ED rejections versus three
-numerical laws,102 W1,96 both.94/107 ED choices have q50<.01 and101/107 are
-deliberate extremes. Inspected-cohort characterization, not prospective prevalence.
-0 new paths; saved same-token null shared per prefix.
-
-Information,4 December:43,360 new paths/958 ensembles,13 distinct collected
-identities. Common-alternative pilot0/9, expansion stopped. Five adaptive
-full-q50 references reject four laws, but raw energy-dependence ratios are only
-.26-3.80%. Same-draw coarse/full comparisons expose resolution loss. Five-context
-coarse precision is favorable at measured comparable cost; two uncertainty
-ranges include no gain. Full-token efficiency unestablished. Model1,562.6678s.
-
-Saved-state topology,4 December:8 sources/24 five-candidate clouds/96 alternatives;
-H0=MST, no usable H1, no primary continuous improvement, fragile favorable
-retrieval preserved.0 model seconds.
-
-Layer replay,4 December:8 sources/120 deterministic queries, four blocks plus
-final norm,888 parity checks pass;15.8094 model seconds,0 sampled paths. Failed
-incremental gate/rare-extreme controls support decision C, stop this branch.
-
-Framing,5 December: title/abstract/claims/outline prepared; **suggested** empirical
-numerical token dependence and branch-resolution loss. Researcher adoption and
-novelty clearance remain pending. **Hypothesis:** transferable full-token benefit.
-**Refuted for specific claims:** common-token continuation gate passed, coarse
-ratio equals total information, or matched H0 adds information beyond MST.
-No universal geometry-null, intrinsic nonlinearity, forecasting/calibration or
-real-world causation established. No new scientific computations in the review.
-
-## Evidence, tests and limits
-
-Original reports/outputs are unchanged. Stage roots/manifests are indexed under
-NEW; B1 uses legacy `closure.json` plus finalized offline_v2/review_v2 markers,
-not a top-level complete.json. Partial/failed attempts remain preserved.
-
-Entry ignored inventory:109,778 files, including82,189 result files/2,469,853,493
-bytes and14 source-data files/867,704,608 bytes;26 old result roots. Raw arrays,
-datasets, model weights, environment/caches and credentials are excluded from
-the source packet. Pinned model cache can be outside this workspace. Git/source
-snapshots do not substitute for transferring scientific evidence separately.
-
-Historical suite progression358/374/392/403/408; latest full408 passed80.95s on
-4 December. Full scientific suite is not rerun here. Relevant handout-maintenance
-checks after priority changes have current receipts. No inference, new science,
-download, dependency change or cloud use. Known inherited DECISIONS.md:329
-trailing-space/line-ending notice remains; append-only decisions are preserved.
-
-## Exactly one next bounded recommendation - not run
-
-30-minute researcher review of the global source bundle and selective staging
-groups;0 model/new science. Falsifier: missing prerequisite, unexplained hash/
-status mismatch, unsupported scientific wording or private/raw artifact in the
-selected set; resolve before staging. Researcher chooses files/hunks and does
-all commit/push operations, then shares SHA for read-only verification.
-No automatic experiment or inference follows.
+Exactly one next bounded recommendation,NOT RUN:45min researcher/supervisor review,
+0 new compute/model. Falsifier: primary overlap or unsupported claim prevents a
+defensible empirical paper frame;revise before further work. Researcher approval
+defines any next writing/experiment. STOP;unused budget authorizes no expansion.

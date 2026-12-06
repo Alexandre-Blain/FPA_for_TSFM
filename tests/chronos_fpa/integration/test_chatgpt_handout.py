@@ -201,3 +201,29 @@ def test_explicit_scientific_assets_are_hashed_attached_and_refreshable(tmp_path
     handout.build_handout(tmp_path)
     assert not (folder / "review-assets/figures.pdf").exists()
     assert asset.exists()
+
+
+def test_explicit_plot_images_render_from_both_export_destinations(tmp_path, monkeypatch):
+    (tmp_path / 'docs/reference').mkdir(parents=True)
+    (tmp_path / 'result/current').mkdir(parents=True)
+    asset = tmp_path / 'result/current/plot.png'
+    asset.write_bytes(b'local scientific plot')
+    source = tmp_path / 'docs/reference/report.md'
+    original = ('# Report\n\n![Result](../../result/current/plot.png)\n'
+                '![Historical](../../result/old/plot.png)\n'
+                '`![Code example](missing.png)`\n')
+    source.write_text(original, encoding='utf-8')
+    monkeypatch.setattr(handout, 'collect_documents', lambda _: ['docs/reference/report.md'])
+    monkeypatch.setattr(handout, 'git', lambda *args: 'test-head\n')
+    handout.build_handout(tmp_path, [asset])
+    folder = tmp_path / 'docs/chatgpt-handout'
+    combined = (folder / 'CHATGPT_HANDOUT.md').read_text(encoding='utf-8')
+    copied = folder / 'repository/docs/reference/report.md'
+    assert '![Result](<review-assets/plot.png>)' in combined
+    assert '![Result](<../../../review-assets/plot.png>)' in copied.read_text(encoding='utf-8')
+    assert 'repository image: `result/old/plot.png`' in combined
+    assert '`![Code example](missing.png)`' in combined
+    for path in (folder / 'CHATGPT_HANDOUT.md', copied):
+        for image in handout.markdown_links(path.read_text(encoding='utf-8'), images=True):
+            assert (path.parent / image['target']).is_file()
+    assert source.read_text(encoding='utf-8') == original

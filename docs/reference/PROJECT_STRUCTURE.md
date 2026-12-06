@@ -1,3 +1,7 @@
+## 6 December prospective full-token replication
+
+New plain modules `analysis/chronos_replication.py` and `chronos_replication_uncertainty.py` implement full-target energy/rare-stratum/reference controls. `prepare_chronos_replication.py` freezes context-only selection;`freeze_chronos_replication.py` freezes protocol/source;`collect_chronos_replication.py` samples under `run_chronos_replication.py` Windows Job limits. The separately hashed `resume_chronos_replication.py` implements the dated minimum-coverage admission repair. Offline `measure_chronos_replication.py`,`analyze_chronos_replication.py`,`audit_chronos_replication.py` and the two synthetic validators consume/check saved data. Five new test files protect math,replay,resume,reference separation,coverage admission and regeneration. [Completed report](FPA_PROSPECTIVE_REPLICATION_20261206.md);script availability is not future inference authorization.
+
 # Project Structure
 
 ## December4 final bounded layer replay

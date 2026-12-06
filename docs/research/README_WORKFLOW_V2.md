@@ -1,6 +1,8 @@
+Current completed task:[6 December prospective replication](../reference/FPA_PROSPECTIVE_REPLICATION_20261206.md),[French meeting brief](../reference/FPA_REPLICATION_MEETING_BRIEF_20261206.md). The eight-hour mission ends with separate resolution/efficiency decisions,raw audit and handout. [Handoff](FPA_HANDOFF.md) records the researcher-review gate;no automatic expansion.
+
 # Workflow de recherche
 
-Current task: [global unpushed-work handoff complete,5 December2026](../reference/FPA_GLOBAL_UNPUSHED_HANDOFF_20261205.md).
+Earlier task: [global unpushed-work handoff complete,5 December2026](../reference/FPA_GLOBAL_UNPUSHED_HANDOFF_20261205.md).
 All six pending iterations/source changes and ignored-evidence dependencies are
 indexed. Read-only Git/live remote verification, source snapshots, manifest/hash
 checks and exports only. [Handoff](FPA_HANDOFF.md) records the researcher-only
@@ -17,7 +19,7 @@ Il distingue six documents actifs, les références et les archives.
    prévalent sur les résumés narratifs.
 2. **Autorisation.** Le chercheur définit la tâche, les cellules ou ressources
    permises et les critères d'arrêt. La tâche actuelle est
-   [la revue de cadrage terminé, STOP pour revue](../../codex-prompts/CURRENT_TASK.md); son état d'exécution
+   [la mission bornée et son état courant](../../codex-prompts/CURRENT_TASK.md); son état d'exécution
    est tenu dans le [statut](FPA_STATUS.md).
    Aucun ancien prompt archivé ne vaut autorisation.
 3. **Travail.** Codex implémente, teste et exécute seulement le périmètre autorisé.

@@ -391,3 +391,27 @@ dependencies. Researcher-only Git ownership and no-further-inference boundary
 remain. Exact invocation/entry backups/provenance:
 `result/global_unpushed_handoff_20261205/`. Earlier paper framing remains a
 recommendation rather than an invented researcher adoption.
+
+
+## 2026-12-06 ? prospective full-token replication explicitly authorized
+
+The researcher submitted FPA_prompt_codex_replication_prospective.md and changed
+only the overall time limit to8h. This authorizes new local pinned Chronos-T5-mini
+inference for the attached full-support resolution replication and same-target
+equal-time estimator benchmark. Retain the attachment sublimits:4h cumulative
+model processes,90min offline analysis,2GiB new results; overall deadline
+2026-12-06T20:26:21UTC from first verified start12:26:21UTC. No downloads,
+dependency changes, new checkpoints, cloud or training. Researcher-only Git
+ownership remains. Earlier campaign stops are unchanged outside this mission.
+
+Target20 unseen original IDs/four datasets, fallback12/four or an explicitly
+reduced pilot; freeze exclusions/context-only selection, grid and timing-based
+scope before prospective draws. Historical five exhaustive contexts are only
+development cases. Distinguish replication of resolution loss from full-target
+efficiency; the latter needs>=20% RMSE benefit against the best prespecified
+comparator at equal measured total cost, uncertainty excluding no gain and
+favorable majority of datasets. Null/indeterminate results must be reported.
+Exact attachment, eight-hour override, entry audit and new evidence root:
+`result/replication_prospective_20261206/`. Reversible implementation choices
+belong in its dated protocol/ledgers; they are not additional researcher decisions.
+Stop after results, French meeting report and handout, with no automatic expansion.

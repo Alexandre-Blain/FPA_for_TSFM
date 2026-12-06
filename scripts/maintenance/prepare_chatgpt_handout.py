@@ -46,7 +46,10 @@ def collect_documents(root: Path) -> list[str]:
     changed = git(root, "diff", "HEAD", "--name-only", "--diff-filter=ACMRT", "-z").split("\0")
     changed += git(root, "ls-files", "--others", "--exclude-standard", "-z").split("\0")
     priority = {name: i for i, name in enumerate((
-        "docs/research/FPA_HANDOFF.md", "docs/reference/FPA_GLOBAL_UNPUSHED_HANDOFF_20261205.md",
+        "docs/research/FPA_HANDOFF.md",
+        "docs/reference/FPA_PROSPECTIVE_REPLICATION_20261206.md",
+        "docs/reference/FPA_REPLICATION_MEETING_BRIEF_20261206.md",
+        "docs/reference/FPA_GLOBAL_UNPUSHED_HANDOFF_20261205.md",
         "docs/reference/FPA_PAPER_FRAMING_REVIEW_20261205.md",
         "docs/reference/FPA_PAPER_FRAMING_BRIEF_20261205.md", "docs/reference/FPA_LAYER_REPLAY_SPRINT.md",
         "docs/reference/FPA_LAYER_REPLAY_BRIEF_20261204.md", "docs/reference/FPA_WHITEBOX_TOPOLOGY_SPRINT.md",
@@ -81,6 +84,7 @@ def collect_documents(root: Path) -> list[str]:
 
 
 LINK = re.compile(r"(?<!!)\[([^\]\n]+)\]\((<[^>]+>|[^\s()]+(?:\([^)]*\)[^\s()]*)?)\)")
+IMAGE = re.compile(r"!\[([^\]\n]*)\]\((<[^>]+>|[^\s()]+(?:\([^)]*\)[^\s()]*)?)\)")
 FENCE = re.compile(r"^ {0,3}(`{3,}|~{3,})")
 HEADING = re.compile(r"^ {0,3}#{1,6}\s+(.+?)(?:\s+#+)?\s*$")
 
@@ -101,10 +105,10 @@ def prose_lines(markdown):
         offset += len(line)
 
 
-def markdown_links(markdown):
+def markdown_links(markdown, images=False):
     for offset, line in prose_lines(markdown):
         code = [m.span() for m in re.finditer(r"(`+).*?\1", line)]
-        for match in LINK.finditer(line):
+        for match in (IMAGE if images else LINK).finditer(line):
             if any(a <= match.start() < b for a, b in code):
                 continue
             yield {"start": offset + match.start(), "end": offset + match.end(),
@@ -142,7 +146,7 @@ def heading_ids(markdown):
             yield offset, title + (f"-{count}" if count else "")
 
 
-def render_document(markdown, source, sources, combined=False):
+def render_document(markdown, source, sources, combined=False, assets=None):
     edits = []
     for link in markdown_links(markdown):
         target = local_target(source, link["target"])
@@ -160,6 +164,19 @@ def render_document(markdown, source, sources, combined=False):
         else:
             suffix = "#" + fragment if fragment else ""
             replacement = f'{link["label"]} (repository reference: `{name}{suffix}`)'
+        edits.append((link["start"], link["end"], replacement))
+    for link in markdown_links(markdown, images=True):
+        target = local_target(source, link["target"])
+        if target is None:
+            continue
+        name, _ = target
+        if name in (assets or {}):
+            exported = assets[name]
+            relative = exported if combined else posixpath.relpath(
+                exported, posixpath.dirname("repository/" + source))
+            replacement = f'![{link["label"]}](<{relative}>)'
+        else:
+            replacement = f'{link["label"]} (repository image: `{name}`)'
         edits.append((link["start"], link["end"], replacement))
     if combined:
         edits += [(offset, offset, f'<a id="{section_id(source)}-{slug}"></a>\n\n')
@@ -277,9 +294,7 @@ def build_handout(root: Path, review_assets=()) -> dict:
     if validation["broken_links"]:
         raise ValueError(f'Canonical document links are invalid: {validation["broken_links"]}')
     source_names = set(sources)
-    contents = {"repository/" + name: (
-        render_document(data.decode("utf-8"), name, source_names).encode("utf-8")
-        if name.endswith(".md") else data) for name, data in source_contents.items()}
+    contents = {}
     asset_metadata = {}
     for requested in review_assets:
         path = Path(requested)
@@ -295,6 +310,10 @@ def build_handout(root: Path, review_assets=()) -> dict:
         contents[name] = data
         asset_metadata[name] = {"source": resolved.relative_to(root).as_posix(),
                                 "source_sha256": hashlib.sha256(data).hexdigest()}
+    asset_targets = {row["source"]: name for name, row in asset_metadata.items()}
+    contents.update({"repository/" + name: (
+        render_document(data.decode("utf-8"), name, source_names, assets=asset_targets).encode("utf-8")
+        if name.endswith(".md") else data) for name, data in source_contents.items()})
     utc = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     branch, head = git(root, "branch", "--show-current").strip(), git(root, "rev-parse", "HEAD").strip()
     intro = (
@@ -337,7 +356,8 @@ def build_handout(root: Path, review_assets=()) -> dict:
     for name in sources:
         if name.endswith(".md"):
             combined += [f'\n\n---\n\n<a id="{section_id(name)}"></a>\n\nSource: `{name}`\n\n',
-                         render_document(source_contents[name].decode("utf-8"), name, source_names, combined=True)]
+                         render_document(source_contents[name].decode("utf-8"), name, source_names,
+                                         combined=True, assets=asset_targets)]
     contents["CHATGPT_HANDOUT.md"] = "".join(combined).encode("utf-8")
     generated = {name: hashlib.sha256(data).hexdigest() for name, data in contents.items()}
     manifest = {"schema": SCHEMA, "created_utc": utc, "branch": branch, "pre_user_commit_head": head,

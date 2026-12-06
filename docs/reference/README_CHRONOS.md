@@ -1,3 +1,5 @@
+Latest completed bounded mission:[6 December prospective replication](FPA_PROSPECTIVE_REPLICATION_20261206.md),[French brief](FPA_REPLICATION_MEETING_BRIEF_20261206.md). Reference20/benchmark16 frozen before outcomes;actual counts and separate decisions in report. No further inference is authorized after this mission. [Handoff](../research/FPA_HANDOFF.md).
+
 # Chronos FPA - Guide Pratique
 
 Global source/evidence handoff: [5 December all unpushed work](FPA_GLOBAL_UNPUSHED_HANDOFF_20261205.md).

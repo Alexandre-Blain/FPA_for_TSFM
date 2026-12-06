@@ -1,3 +1,7 @@
+## Dated variant — completed prospective replication,6 December2026
+
+The researcher explicitly authorized the separately bounded full-token replication:all positive-q50 first-token strata,2xN64 references,20 context-only new IDs;16-source/eight-repetition same-B_full benchmark after outcome-blind cost sizing. C512/H32,b0,strict22,J separate;full31 suffix secondary. This dated variant supersedes the older selected-token/N20 cap only for this completed mission. Exact frozen statistical definitions,independent pilots/references,time/cost conventions and deviations:[report](../reference/FPA_PROSPECTIVE_REPLICATION_20261206.md),`result/replication_prospective_20261206/protocol.json`. It does not authorize new runs or change historical estimands. Generic/historical definitions below are preserved.
+
 # Définitions expérimentales — Chronos H32
 
 **Variante autorisée le26 novembre 2026 :** la campagne H1/H2 emploie les

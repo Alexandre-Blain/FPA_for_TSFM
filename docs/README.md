@@ -1,6 +1,8 @@
+**Latest completed task —6 December2026:** [prospective resolution replication](reference/FPA_PROSPECTIVE_REPLICATION_20261206.md),[French meeting brief](reference/FPA_REPLICATION_MEETING_BRIEF_20261206.md). Resolution:replicated_in_this_panel;full-target efficiency:indeterminate. 20 new IDs,16 reused for benchmark;434 offline tests. [Executive handoff](research/FPA_HANDOFF.md). STOP for researcher review;earlier reports remain provenance.
+
 # Documentation FPA / Chronos
 
-**Current global handoff -5 December2026:** [all work absent from GitHub](reference/FPA_GLOBAL_UNPUSHED_HANDOFF_20261205.md).
+**Earlier global handoff -5 December2026:** [all work absent from GitHub](reference/FPA_GLOBAL_UNPUSHED_HANDOFF_20261205.md).
 All six pending research iterations,61 final dirty paths, exact status/remote SHA,
 source snapshots/patches, test history, ignored-evidence inventory and selective
 researcher-only staging guidance. No Git writes or new scientific computation.
