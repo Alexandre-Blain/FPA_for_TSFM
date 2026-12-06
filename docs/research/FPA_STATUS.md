@@ -1,69 +1,233 @@
-# Project status — 3 December 2026
+# Project status - 5 December 2026
 
-**Methodological sprint completed; STOP for researcher review.**
-Read the [new report](../reference/FPA_METHODOLOGICAL_SPRINT.md) and
-[handoff](FPA_HANDOFF.md). The [bias audit](../reference/FPA_BIAS_AND_CONCLUSION_AUDIT.md)
-and [original H1/H2 report](../reference/FPA_INCREMENTAL_VALUE_AND_EVENT_SAMPLING.md)
-remain unchanged historical evidence.
+## Current task - global unpushed-work handoff complete
 
-New artifacts: result/methodological_sprint_20261203/.
-Offline analysis reads only atomically finalized original checkpoints:
-320 H1 windows (153 train/51 validation/52 internal test/64 Weather OOD),
-29 H2 windows (9 London/9 Electricity/9 Weather/2 Traffic), independent N2000
-references; seven incomplete H2 windows remain preserved and excluded.
-No historical trajectory, table or scientific source module was overwritten.
+[Global handoff](../reference/FPA_GLOBAL_UNPUSHED_HANDOFF_20261205.md) covers every
+pending source change across B1, temporal propagation, numerical information,
+saved-state topology, layer replay and framing. Entry60 dirty paths become61
+because this handoff adds one canonical report:10 modified tracked files,
+51 new files, no deletions, empty staging index. The global source ZIP includes
+all61 final file contents and hashes, a tracked-file patch, exact status, selected
+scientific manifests and the refreshed ChatGPT review ZIP. Exact location/index:
+`result/global_unpushed_handoff_20261205/`.
 
-**Observed:** measurement corrections and raw-loss, equal-feature-count
-risk models do not establish robust practical A gains. Identical b0 groups
-with q50 versus uniform aggregation improve internal MASE NEAURC
-1.00047→0.71058, but not robustly Weather. Natural SD alone gives0.58010
-internally. The numerical task feature improves a learned internal baseline
-0.88266→0.77112, worsens Weather0.26844→0.34492, and loses the MASE point
-comparison against extra natural sampling on the fixed subset. Positive
-MAE/IQR and Weather Brier secondary results are retained in the full report.
+Observed Git state: local main, cached origin/main and live GitHub main all at
+b279a89a577d913573ef6cbe9f4725da7c628ad3; live GET18:44:12UTC and branch-list
+GET18:46:02UTC on5 December2026. Only main exists locally/remotely; no local
+commits outside remote-tracking refs. All pending work is uncommitted. No Git
+write, remote-tracking update, inference, scientific recomputation, download or
+dependency change was performed. Researcher adoption of the proposed paper frame
+remains pending; no earlier experimental gate is reopened.
 
-**Observed/suggested:** the retrospective H2 endpoint diagnostic attains
-high cost-tolerance coverage, without replacing the failed historical primary.
-All-four-event RMSE ratios remain unfavorable. E3 alone gives P1/P2
-proportional RMSE ratios0.7746/0.8746; intervals include zero and dataset
-results conflict. The new pilot-guided E3 replay has ratio1.0663. No broad
-B1 superiority or B2 calibration improvement is established. E3 prevalence
-is11/153 train versus23/52 internal test: chronology/domain shift matters.
+Entry inventory:109,778 ignored files, including82,189 result files/2,469,853,493
+bytes and14 source-data files/867,704,608 bytes. All26 old result roots are indexed;
+raw arrays/datasets/model weights remain outside the source bundle. Historical
+scientific artifacts/source reports are preserved; generated handout copies are
+refreshed. Pinned model cache can reside outside this workspace and needs separate
+availability checks on a destination machine. A source commit is not a data backup.
 
-M4 is simulated only at saved b0/4/9. M5 local-state feasibility passed on
-eight context/ID-selected validation windows:120 candidate/reference queries,
-zero new trajectories,66.790 s total model-process wall under an external
-300-second Windows Job Object limit. It agrees with the numerical-jump choice
-on7/8 windows and adds0.940 s/window; actual-budget-matched utility remains
-unvalidated. No model/data downloads, dependency additions, TSFM training or GPU.
+Historical validation remains408 full-suite passes on4 December and11 framing
+export tests on5 December. This handoff reruns only relevant export-maintenance
+checks after priority maintenance; actual receipt/hash/source ZIP results are in
+the new verification/complete markers. Known inherited DECISIONS.md:329 trailing
+space and line-ending notice are retained to preserve append-only provenance.
 
-Execution evidence: offline_v1/manifest.json (916.474 s wall/107.031 s CPU),
-review_v1/manifest and summary (154.140 s/17.563 s CPU),
-weighting_v1/manifest.json (140.099 s/20.234 s CPU), synthesis_v1/,
-whitebox_v1_plan.json and whitebox_v1_controller.json, pytest_final.json.
-Historical predictions reproduce within8.51e−14;128 raw allocation replays
-reconstruct. **346 offline tests pass in101.98 s**, including24 new tests.
-Figures and all objective/dataset tables are finalized under the new root.
+One next bounded recommendation, NOT RUN:30-minute researcher review of the
+global source snapshot and selective staging groups, zero model/new science.
+Falsifier: missing prerequisite, unexplained hash/status mismatch, unsupported
+scientific statement or private/raw file in the chosen set; resolve before
+staging. Researcher selects hunks/files and performs all commit/push operations.
+New commit SHA unknown until they commit. Exact path reasons/selective commands:
+NEW/FILES_AND_STAGING.md. No experiment or inference is authorized.
 
-**Limits:** previously examined test data; four internal/H2 dataset blocks;
-correlated channels; fixed fitted models/shared pilots; finite references;
-retrospective timing endpoints; residual coarsening; unequal effective degrees
-of freedom despite equal feature counts; raw-distribution CRPS budgets differ.
-No confirmatory p-value, equivalence or novelty claim. Strong passive controls
-and negative/contradictory results are reported.
+## Earlier completed task - paper framing review,5 December2026
 
-One next recommendation, **proposed and unexecuted**: paired B1 E3 pilot on12
-new original IDs, P1/P2 proportional and natural MC, four repetitions and N2000
-references. Proposed2 h hard model-process cap/0.5 GB; fail if cost tolerance
-coverage<80%, or no≥10% RMSE benefit with consistent direction in three datasets.
-Researcher approval is required before that prospective pilot.
+**Recommended framing: empirical measurement of numerical token dependence and
+information lost under branch coarsening in Chronos-T5-mini.**
+[Framing review](../reference/FPA_PAPER_FRAMING_REVIEW_20261205.md),
+[French meeting brief](../reference/FPA_PAPER_FRAMING_BRIEF_20261205.md),
+[current handoff](FPA_HANDOFF.md). This is a Codex recommendation; no researcher
+adoption or supervisor agreement is invented. Exact review evidence/closure:
+`result/paper_framing_review_20261205/`.
 
-Branch main; pre-researcher-commit HEAD for the new work:
-2688cb4894bc0c7d9b16cce5aa97a351c1bb56dd. The researcher committed the prior
-local audit during initial inspection; no Git writes were performed by Codex.
-Exact changed paths, preservation and selective staging proposals are in the
-new root's GIT_HANDOFF.md and closure.json. No new sprint commit SHA exists
-until the researcher chooses to commit. Data/results/checkpoints/handout remain
-ignored local artifacts. The previous status/handoff/task are preserved in
-provenance_before_document_refresh/. Regenerate the disposable handout after
-canonical documentation changes.
+The researcher authorized the previous30-minute review recommendation. No model
+calls, new paths, fitted models, metrics, permutations, resampling or other new
+scientific computations were run. Existing finalized tables/reports were read,
+and primary-source novelty was checked. Required document/hash/export maintenance
+is recorded separately. All58 entry-dirty paths were backed up; historical reports
+and sealed evidence roots remain unchanged. No Git writes.
+
+Observed evidence retained: same-draw coarse/full comparisons in five adaptive
+references; full raw dependence only0.26-3.80% of energy dispersion. Coarse
+information precision is favorable in five fixed contexts at comparable measured
+cost, but two descriptive intervals include no gain; full-token efficiency is
+unestablished. Common-token0/9 and the failed geometry gate remain visible.
+The recommended central contribution is an empirical resolution finding, not a
+new distance, kernel sensitivity index, causal mechanism or forecast improvement.
+The primary-source review adds established kernel distributional-sensitivity
+prior art (Da Veiga2021); one close OpenReview submission remains inaccessible.
+Novelty is not cleared and no first-method claim is supported.
+
+The full408-test suite is a historical layer-replay result, not rerun here.
+11 handout maintenance tests pass in4.71s after report-priority maintenance;
+actual receipts are in the new closure record. No inference budget is reopened.
+Exactly one next bounded recommendation, NOT RUN:60-minute writing-only draft of
+introduction and measurement section using this scoped framing and existing
+sources;0 model/paths/new scientific computations. Falsifier: primary-source overlap
+or unsupported generality leaves no defensible empirical distinction; revise the
+claim first. Gate: researcher adopts or revises the framing before that task.
+
+## Earlier completed phase - final layer replay, 4 December 2026
+
+**Decision C: stop geometry/topology as a central contribution for now.**
+[Full report](../reference/FPA_LAYER_REPLAY_SPRINT.md),
+[French brief](../reference/FPA_LAYER_REPLAY_BRIEF_20261204.md),
+[current handoff](FPA_HANDOFF.md). New root: `result/whitebox_layer_replay_20261204/`.
+The final supplied sections7-15 explicitly authorize300 cumulative model seconds,
+600 additional offline seconds and zero new paths, same8 sources only.
+**No further model inference is authorized after this replay.**
+
+Actual:8 previously inspected sources/four datasets, b0/4/9,120 original candidate
+queries,96 labeled alternatives. All four decoder blocks and separate final norm
+captured after the forced token, width384;888 parity checks pass with exact q50
+support and combined atol/rtol3e-5. One shared encoder/source and full-prefix/KV
+conditioning verified. Model process15.809s/300s;0 new paths. No downloads,
+dependencies, training, cloud/GPU, new datasets/cohort or Git writes.
+
+Observed: no G2 achieves10% continuous RMSE gain versus strong numeric+simple
+geometry in3/4 held-out datasets. Block0 has favorable full-pool dataset D RMSE
+.272441 versus.280244 and regret.019041 versus.087095. After excluding the rare
+influential token, both worsen (.261453 versus.256605; .022108 versus.020378).
+Without all24 deliberate extremes, Numeric RMSE=.036197 versus multilayer.042642.
+H0=MST predictions exactly; no positive H1 in120 normalized layer-clouds/pool.
+Small favorable secondary source/AR1 exceptions remain in the report. Suggested
+explanations are numerical ordering, rare extremes and limited label coverage;
+no causal mechanism or universal geometry-null is established. All ranking is
+within-prefix, then source-balanced; independent N20 blocks are noisy (median D
+rank agreement.4). Only45/96 alternatives have q50>=.05. Importance stays separate.
+
+408 offline tests pass in80.95s, five new hook/source-balance checks; export tests
+and hash/preservation audits have separate receipts. All failures and storage/
+interruption closure addenda are retained. The same cumulative600s applies to
+remaining offline closure, with model allowance0; exact costs,150s conservative
+maintenance reserve and final bytes/UTC are in the new ledger/complete marker.
+Prior sealed runs/reports and50 inherited dirty paths are preserved.
+
+The earlier suggested numerical-information/coarsening paper framing remains
+unconfirmed on transferable full-token efficiency. Exactly one next recommendation:
+30-minute researcher/supervisor review of both reports, zero compute/model/paths.
+Falsifier for method/efficiency framing: no defensible novelty or full-token gain
+at matched total cost in completed evidence; then use measurement/characterization.
+Researcher decides framing/next task; no automatic expansion. Branch main,
+pre-user-commit HEAD b279a89a577d913573ef6cbe9f4725da7c628ad3, empty index;
+58 dirty paths,50 inherited. Exact status/selective suggestions: NEW/GIT_HANDOFF.md.
+
+## Earlier completed iterations
+
+## Latest completed iteration - 4 December2026
+
+**Suggested central contribution: numerical information and branch resolution. STOP for researcher review.** See [full report](../reference/FPA_CENTRAL_CONTRIBUTION_SPRINT.md), [French brief](../reference/FPA_CONTRIBUTION_SUPERVISOR_BRIEF_20261204.md), and current [handoff](FPA_HANDOFF.md).
+
+Actual work:33 context-only deterministic queries;9 new-source common-alternative cases;4 fixed historical contexts with fresh paths;5 of the9 contexts reused for eight-repetition precision and full-support reference.958 new ensembles,43,360 stochastic paths,13 distinct collected original-series identities. Local pinned Chronos-T5-mini,1,562.67 model-process seconds.392 offline tests pass in117.94s. No download, dependency change, training, cloud/GPU or Git mutation.
+
+Observed: prospective common-alternative ED IUT/Holm10 gives0/9; its continuation gate fails and no expansion ran. Historical full-coarse four-law IUT/Holm320 gives17/320 atb0 (b4:11,b9:10; separate families). Full-support adaptive references force all50 q50 tokens2xN32 at each of five fixed contexts:5/5 four-law Holm5 rejections, raw information/dispersion0.26-3.80%. Coarse partitions miss substantial residual dependence; historical2.284% is only a lower endpoint. Coarse G/A/residual estimation has lower observed variance than natural poststratification in5/5 fixed contexts at comparable measured cost; descriptive variance-ratio intervals still include no gain in2/5. This does not establish full-token or real-forecast utility. All4 named old cases reject four laws with fresh draws, including the former non-rejected Weather persistence control; rare reversal remains uncertain in its held-out late block. Descriptor augmentation transfers inconsistently.
+
+The full-token extension was an explicit adaptive measurement-completeness check under the broad research authorization, not a separately invented approval or a restart of the failed common-token arm. Its exact grid, additional1200s model/600s offline ceiling and stopping gate are in `result/contribution_sprint_20261204/full_token_reference_addendum.json`. Original primary gates and all negative findings remain.
+
+Preservation audit:78,685 old artifact size/mtime entries unchanged, scientific-source and dataset hashes unchanged; all958 raw token dequantizations/conditioning checks exact; no new-new or new-historical H1 effective32 RNG alias. All failed attempts, source snapshots, raw manifests and costs are retained in the new result root. See `preservation.json`, `sample_manifest_index.csv`, `raw_collection_receipts.json`, `computation_ledger.json`, `complete.json`. No logits or activations captured, no observed-future values used. Generated handout copies are disposable and ignored.
+
+The strongest current paper narrative is **suggested**, not a generic turning-point, nonlinear mechanism or forecasting/calibration claim. The B1 event-estimation NO-GO is unchanged. Exactly one proposed follow-up:12 fresh IDs, full-support FPA versus strong natural estimators at matched measured cost, <=90min local model/45min offline/0.2GiB, with the frozen falsifier in the report. Not run; researcher approval required. No scientific blocker prevents review; full-cohort/full-estimand utility and publication novelty remain unresolved.
+
+## Earlier status and execution history
+
+
+**Temporal propagation sprint completed; STOP for researcher review.**
+Read the [four-finding report](../reference/FPA_TEMPORAL_PROPAGATION_SPRINT.md),
+[French supervisor brief](../reference/FPA_TEMPORAL_SUPERVISOR_BRIEF_20261203.md)
+and [handoff](FPA_HANDOFF.md). The preceding
+[B1 NO-GO](../reference/FPA_DECISIVE_B1_SPRINT.md) and earlier scientific reports
+remain unchanged. The16 entry worktree changes are backed up under
+`result/temporal_propagation_20261203/before_worktree/`.
+
+New evidence: `result/temporal_propagation_20261203/`. Verified320 finalized H1
+windows, distinct original-series identities within datasets: London64,
+Electricity64, Weather64, Pedestrian32, Traffic96. Audited13,600 ensembles,
+386,560 saved H32 paths, manifest hashes/prefixes/forced values/RNG identities.
+Effective32-bit seeds unique within these objects; uniqueness does not prove
+independence. G0/G1 and A0/A1 each N20; **one** N20 null/position remains shared.
+Natural and extra-MC groups remain separate. No observed-future target used.
+Historical candidates are greedy + three probability-ranked alternatives +
+one deliberately distant numeric token within q50 support, not top5 by probability.
+
+Primary plan frozen before H1 outcomes: one alternative/source selected on
+block0 max min3 ED, strict22 steps after the forced token; block1 direct
+whole-path law tests versus unchanged G, persistent G+J, and context AR1.
+19,999 permutations, ED IUT max-p/Holm320; W1 separate secondary family.
+**Observed:**107/320 ED rejections,102 W1,96 both. Dataset ED counts31/64,
+33/64,9/64,6/32,28/96. This is sampling-block separation on an already
+inspected cohort, not prospective confirmation or a prevalence estimate.
+
+**Observed qualification:**94/107 ED-positive choices have q50<.01;
+106/107<.05. Median q50=.001207, |J|/IQR=.728, joint greedy-prefix/token
+probability5.80e−7. Only16 positives use upper-edge4095. Large conditional
+effects need not matter naturally. Five discovery maxima are shown including
+two validation failures. Simple-compatible and near-null controls retained.
+The post-primary source-design audit finds101/107 ED positives among deliberate
+extremes (262 such primary choices), six among probability-ranked choices
+(58 selected). Late ED splits22/2. This does not test all2,880 probability-ranked
+candidates or establish broad effects among common decisions.
+Electricity T000292/b0 is the sole q50≥.05 primary positive: J/IQR=−.1501,
+ED/W1 Holm p=.016, larger negative mean response then recovery in both blocks.
+Its added plot is explicitly post-hoc. Late ED passes while late W1 does not.
+
+**Observed:** explicit post-primary exploratory late15…22 tests retain24 ED/
+20 W1 rejections, all24 ED inside the original107; no reselection. Raw W1 grows
+in2,017/3,840 alternatives per block and630/960 distinct shared-null controls
+in block1. One reversal diagnostic passes Holm with pointwise bootstrap
+intervals in both blocks, but remains rare/exploratory; no general mean-null
+FWER, phase classification or amplification claim. Centered/variance,
+null-subtracted and probability-weighted scores remain descriptive.
+
+**Observed:** source-balanced leave-dataset-out OLS using J/position/context
+versus adding q50/entropy/prefix/binwidth improves in2/5 datasets for IQR
+targets and1/5 for std. No transferable selector, new representation,
+forecasting/calibration or efficiency gain established. **Suggested:**
+Direction3, targeted common-branch dynamics, not a ready methodological Paper1.
+
+Historical parity:4,864 old distance values/705 profiles within3e−16;
+2,560 existing H1 feature values within5.94e−15. Old estimands/conclusions kept;
+N40-vs-N20 feature parity-only. New primary distances match N20.
+`h1_v1/`, `review_v3/`, `late8/`, `figures/`, `simple_case/` have complete
+markers/checksums. Finalized window tests in `review_v1.pending/windows/`
+are preserved/reused. Two failed summary attempts/source versions remain;
+SciPy helper/read-only weights fixed without installing anything.
+**374 offline tests pass in116.94 s**, including16 new mathematical checks.
+
+**0 new pretrained-model seconds/paths**, no download, dependency, cloud/GPU
+or training. Science/tests before first export total1,234.56 seconds, subsequent
+policy audit41.48 s, plus300-second conservative inspection reserve, within
+7,200 s. Export and supplementary plotting also charged. Exact supervised
+costs and conservative new bytes including backups/failed attempts/exports:
+`computation_ledger.json`, `handout_verification.json`; ceiling0.1 GiB.
+`preservation.json` checks historical artifacts and pre-existing scientific
+files. No remaining authorization to spend unused budget or launch inference.
+
+Exactly one next bounded recommendation, **proposed and unexecuted**:10 new
+IDs/two per dataset, context-only selection, b0 highest-q50 non-greedy token
+with q50≥.05; G/A/N each2×N50,3,000 paths, fixed22 ED/IUT/Holm10. Proposed
+cost≤30 min total local model process/30 min offline/0.1 GiB. Freeze a
+continuation gate≥3/10 primary rejections across≥2 datasets; otherwise stop
+this common-branch extension without claiming equality. Explicit researcher
+approval required; report details power/eligibility and stopping limits.
+
+Branch main, pre-user-commit HEAD
+`b279a89a577d913573ef6cbe9f4725da7c628ad3`, same verified GitHub main. Worktree
+already dirty at entry; this sprint and B1 remain uncommitted. New SHA unknown
+until researcher commit. Only the researcher operates Git writes.
+Exact status/path reasons/selective staging: NEW/`GIT_HANDOFF.md`.
+Data/results/checkpoints/handout/ZIP remain ignored/local.
+
+
+### Active2026-12-04 contribution sprint
+
+Researcher now authorizes7?8h experiments. Frozen plan/pool/source copies: `result/contribution_sprint_20261204/`.33 new-ID context candidates (8/8/8/1/8); no model calls yet at freeze. First context-only pool attempt failed because pedestrian supply is one; failed runtime retained/charged. Pre-outcome feasibility revision retains the shortage and original Holm10 family. Deadline17:10UTC, <=2h cumulative local pinned-model work, <=3h offline, <=0.1GiB. Code/test/scientific results pending; prior completed reports remain evidence.

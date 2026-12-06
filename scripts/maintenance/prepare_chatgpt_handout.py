@@ -46,7 +46,14 @@ def collect_documents(root: Path) -> list[str]:
     changed = git(root, "diff", "HEAD", "--name-only", "--diff-filter=ACMRT", "-z").split("\0")
     changed += git(root, "ls-files", "--others", "--exclude-standard", "-z").split("\0")
     priority = {name: i for i, name in enumerate((
-        "docs/research/FPA_HANDOFF.md", "docs/reference/FPA_METHODOLOGICAL_SPRINT.md",
+        "docs/research/FPA_HANDOFF.md", "docs/reference/FPA_GLOBAL_UNPUSHED_HANDOFF_20261205.md",
+        "docs/reference/FPA_PAPER_FRAMING_REVIEW_20261205.md",
+        "docs/reference/FPA_PAPER_FRAMING_BRIEF_20261205.md", "docs/reference/FPA_LAYER_REPLAY_SPRINT.md",
+        "docs/reference/FPA_LAYER_REPLAY_BRIEF_20261204.md", "docs/reference/FPA_WHITEBOX_TOPOLOGY_SPRINT.md",
+        "docs/reference/FPA_WHITEBOX_TOPOLOGY_BRIEF_20261204.md", "docs/reference/FPA_CENTRAL_CONTRIBUTION_SPRINT.md",
+        "docs/reference/FPA_CONTRIBUTION_SUPERVISOR_BRIEF_20261204.md", "docs/reference/FPA_TEMPORAL_PROPAGATION_SPRINT.md",
+        "docs/reference/FPA_TEMPORAL_SUPERVISOR_BRIEF_20261203.md", "docs/reference/FPA_DECISIVE_B1_SPRINT.md",
+        "docs/reference/FPA_SUPERVISOR_BRIEF_20261203.md", "docs/reference/FPA_METHODOLOGICAL_SPRINT.md",
         "docs/reference/FPA_BIAS_AND_CONCLUSION_AUDIT.md",
         "docs/reference/FPA_INCREMENTAL_VALUE_AND_EVENT_SAMPLING.md",
         "docs/research/FPA_STATUS.md", "docs/research/FPA_DECISIONS.md",

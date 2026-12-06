@@ -1,6 +1,48 @@
 # Chronos FPA - Guide Pratique
 
-Dernier travail terminé le3 décembre2026 :
+Global source/evidence handoff: [5 December all unpushed work](FPA_GLOBAL_UNPUSHED_HANDOFF_20261205.md).
+All six pending iterations, source packet, manifest inventory, exact Git status
+and selective researcher-only staging guidance. Local/live main match; pending
+work is uncommitted. No new science or inference. [Handoff](../research/FPA_HANDOFF.md).
+
+
+Latest review: [5 December paper framing](FPA_PAPER_FRAMING_REVIEW_20261205.md).
+Empirical numerical dependence/branch-resolution loss is recommended for writing;
+researcher adoption and novelty clearance remain pending. No new scientific
+computations or model work. [Handoff](../research/FPA_HANDOFF.md). Earlier
+experimental reports below remain historical evidence and do not authorize runs.
+
+
+Earlier completed bounded phase: [4 December final layer replay](FPA_LAYER_REPLAY_SPRINT.md).
+Same8 sources/120 deterministic queries, all four decoder blocks and final norm;
+888 parity checks,15.809 model seconds,0 new paths,408 offline tests. Decision C:
+stop this geometry/topology branch for now. Numerical/rare-extreme controls defeat
+incremental claims; favorable exceptions remain documented. **No further inference
+authorized.** [Handoff](../research/FPA_HANDOFF.md). The preceding
+[saved-state report](FPA_WHITEBOX_TOPOLOGY_SPRINT.md) remains unchanged.
+
+Earlier completed sprint,4 December2026: [numerical information and branch resolution](FPA_CENTRAL_CONTRIBUTION_SPRINT.md), [French supervisor brief](FPA_CONTRIBUTION_SUPERVISOR_BRIEF_20261204.md).43,360 new paths;392 offline tests;26.04min cumulative local model process. The common-alternative continuation gate failed; an explicitly adaptive five-context full-support reference diagnoses coarsening loss. No forecasting/calibration claim. STOP for researcher review; current task controls authorization.
+
+
+Etape precedente, terminee le3 decembre2026 :
+[propagation temporelle C2/C3](FPA_TEMPORAL_PROPAGATION_SPRINT.md),
+[note superviseur](FPA_TEMPORAL_SUPERVISOR_BRIEF_20261203.md).
+320 H1 vérifiés,107/320 rejets ED des trois lois sur bloc tenu à part;
+94/107 ont q50<1%. Zéro nouvelle inférence,374 tests passent. STOP pour revue.
+Module `analysis/chronos_temporal_propagation.py`; scripts offline
+`analyze_chronos_temporal_propagation.py`, `review_chronos_temporal_propagation.py`,
+`plot_chronos_temporal_propagation.py`, sous contrôleur de budget
+`run_chronos_temporal_offline.py`. Commandes et limites dans le rapport courant.
+
+Travail précédent terminé le3 décembre2026 :
+[sprint décisif B1](FPA_DECISIVE_B1_SPRINT.md), gate offline **NO-GO**,
+zéro nouvelle inférence,358 tests passent. Les scripts
+`diagnose_chronos_b1.py` et `review_chronos_b1.py` lisent les checkpoints H2
+complets et écrivent dans des destinations neuves; commandes dans le rapport.
+La [note superviseur](FPA_SUPERVISOR_BRIEF_20261203.md) résume les résultats.
+STOP pour revue chercheur; le pilote prospectif conditionnel n'a pas été lancé.
+
+Itération précédente terminée le3 décembre2026 :
 [sprint méthodologique](FPA_METHODOLOGICAL_SPRINT.md). Les commandes de
 reproduction offline y écrivent dans des destinations neuves :
 `benchmark_chronos_methodological.py`, `ablate_chronos_methodological_weights.py`

@@ -1,5 +1,14 @@
 # Workflow de recherche
 
+Current task: [global unpushed-work handoff complete,5 December2026](../reference/FPA_GLOBAL_UNPUSHED_HANDOFF_20261205.md).
+All six pending iterations/source changes and ignored-evidence dependencies are
+indexed. Read-only Git/live remote verification, source snapshots, manifest/hash
+checks and exports only. [Handoff](FPA_HANDOFF.md) records the researcher-only
+selective staging review gate. No inference or new scientific work authorized.
+
+Latest completed iteration: [4 December numerical-information and branch-resolution sprint](../reference/FPA_CENTRAL_CONTRIBUTION_SPRINT.md). The [current handoff](FPA_HANDOFF.md) records actual gates, preserved source/runtime evidence and the next approval boundary. Earlier reports remain provenance; launcher availability never authorizes inference.
+
+
 L'index documentaire unique est [docs/README.md](../README.md).
 Il distingue six documents actifs, les références et les archives.
 
@@ -8,7 +17,7 @@ Il distingue six documents actifs, les références et les archives.
    prévalent sur les résumés narratifs.
 2. **Autorisation.** Le chercheur définit la tâche, les cellules ou ressources
    permises et les critères d'arrêt. La tâche actuelle est
-   [le sprint méthodologique et son gate de revue](../../codex-prompts/CURRENT_TASK.md); son état d'exécution
+   [la revue de cadrage terminé, STOP pour revue](../../codex-prompts/CURRENT_TASK.md); son état d'exécution
    est tenu dans le [statut](FPA_STATUS.md).
    Aucun ancien prompt archivé ne vaut autorisation.
 3. **Travail.** Codex implémente, teste et exécute seulement le périmètre autorisé.

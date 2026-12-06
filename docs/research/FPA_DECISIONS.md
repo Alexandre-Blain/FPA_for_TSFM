@@ -269,3 +269,125 @@ Larger prospective validation remains **unapproved**. Preserve all prior
 artifacts, keep historical scientific definitions unchanged, and stop after
 the comparative report and handout. Exact request retained in
 `result/methodological_sprint_20261203/AUTHORIZED_REQUEST.txt`.
+
+## 2026-12-03 — decisive B1 sprint explicitly authorized
+
+The researcher requests a mandatory offline mechanism/cost diagnostic before
+any further pretrained inference. Primary: existing P1 proportional versus
+natural MC for fixed q50 E3. Preserve P2/all-four-event diagnostics, unfavorable
+cases, original reports and raw outputs. Predeclare a practical target of at
+least10% relative RMSE benefit at comparable measured cost, with credible
+potential across multiple datasets. Do not spend model time if that gate fails.
+
+Only conditional on a justified GO, the prompt permits a prospective local
+CPU float32 pinned Chronos-T5-mini C512/H32 q50 pilot: target16 new original IDs,
+four per historical H2 dataset, three production repetitions and independent
+2×N2000 references, optional P2 if feasible. Selection uses identity/context/QC,
+not futures or desired E3 results. Timing-only preflight and deterministic
+outcome-independent scope reductions precede production outcomes. Required
+runtime tolerance[.8,1.25] on≥80% of source averages, full relevant method costs,
+alternating order, persistent cumulative ledger, external process-tree hard
+stop with margin **before10,800 total model-process seconds**, all probes,
+retries/references/production included; target≤1 GiB new artifacts.
+
+No new model/dataset download, training, cloud/GPU expenditure or broad
+A/B2/white-box campaign. No dependency change unless essential. Produce at
+most three central findings, a French meeting brief, handout and explicit
+research-direction recommendation. Stop after the bounded iteration. Exact
+request: `result/decisive_b1_20261203/AUTHORIZED_REQUEST.txt`.
+The execution outcome is recorded in the [status](FPA_STATUS.md) and
+[new report](../reference/FPA_DECISIVE_B1_SPRINT.md); recommendations there
+are not researcher approvals. Researcher-only Git ownership remains mandatory.
+
+## 2026-12-03 — Temporal propagation sprint authorized, offline only
+
+The researcher explicitly authorized the attached Temporal Propagation and
+Consequential Decisions Research Sprint. This supersedes the preceding STOP
+gate only for the bounded H1 analysis described in
+`result/temporal_propagation_20261203/AUTHORIZED_REQUEST.txt`.
+Use the 320 finalized original-series IDs, saved b0/4/9 conditional branches,
+two independent N20 blocks for each explicit alternative/reference, and the
+single N20 same-token null per position. Reproduce earlier calculations;
+compare strict post-fork fixed22 numerical laws with unchanged greedy,
+persistent-J and historical-context AR(1) predictions; separate discovery
+block0 from held-out block1. Characterize temporal responses and conventional
+controls, preserve negative findings and the already-inspected-cohort limit.
+
+Hard ceilings: **0 new pretrained-model seconds**, **7,200 seconds offline
+analysis computation**, **0.1 GiB new analysis artifacts**. No downloads,
+cloud/GPU, training, new models or unnecessary dependencies. Preserve all
+historical data/reports and existing uncommitted B1 work. Deliver three to five
+findings, tables/plots, novelty audit, French supervisor brief, research-direction
+recommendation and refreshed handout, then STOP. A prospective follow-up is a
+proposal only; this authorization does not permit running it. Only the
+researcher stages, commits, synchronizes or changes Git branches.
+
+
+## 2026-12-04 - Researcher-authorized contribution sprint
+
+The researcher asks to continue pertinent scientific experiments for7-8h to identify the central paper contribution. This supersedes the December3 STOP for this invocation. Exact request and frozen grid: `result/contribution_sprint_20261204/AUTHORIZED_REQUEST.txt`, `sprint_plan.json`. Implementation chooses the conservative bounds: absolute deadline2026-12-04 17:10UTC, <=7,200 cumulative local pinned-model process seconds, <=10,800 offline seconds, <=0.1GiB outputs, no downloads/training/new models/dependencies/cloud/Git writes. These allocation details are implementation choices, not a separately invented researcher decision. Before model queries, finite local ID supply reduces the candidate pool to33 (8/8/8/1/8); unfilled slots stay p=1 in Holm10. Existing NO-GO findings remain.
+ 
+## 2026-12-04 — white-box geometry/topology request received in parts
+
+The researcher requests a bounded methodological pilot comparing gray-box,
+simple/richer hidden geometry and candidate-cloud H0/H1 against downstream
+strict22 FPA consequences, with separate probability-weighted importance,
+MST controls, independent blocks, leakage/noise/quantization/scale controls,
+and defensible layer-trajectory objects. Negative findings must be retained.
+Exact received text: `result/whitebox_topology_20261204/AUTHORIZED_REQUEST.txt`
+and `AUTHORIZED_REMAINDER_1.txt` in the same root.
+
+Both received portions end mid-sentence before a complete execution-budget
+section. The remaining scope/runtime ceiling was requested asynchronously.
+The implemented saved-state phase reuses the eight already captured sources
+and launches zero model work. Its1,800s offline/0.1GiB/17:10UTC limits are
+implementation choices, not researcher approvals. No fresh cohort, model
+replay, dependency or larger topology campaign is inferred from this entry.
+The preceding completed information/temporal/B1 runs remain preserved.
+
+
+## 2026-12-04 - Final eight-source layer replay explicitly authorized
+
+The researcher supplied final sections7-15, superseding the truncated sections.
+Exact text: `result/whitebox_layer_replay_20261204/AUTHORIZED_REQUEST.txt`.
+Explicit scope: same eight previously captured sources, pinned local Chronos-T5-mini,
+same candidates/labels, 300 cumulative model-process seconds including loading,
+parity, retries and failures;600 additional offline seconds;zero new sampled paths.
+Compare frozen architectural layers/normalization against gray, numerical, simple
+geometry and MST/H0 controls, source-separated fits and independent saved blocks.
+Report per-source, rare-extreme exclusion, costs and negative findings; choose A/B/C/D.
+No downloads, training, cloud, new datasets/cohort or full FPA campaign.
+**No further model inference is authorized after this replay.** Researcher-only
+Git writes remain mandatory. The later user continue resumes closure of this same
+bounded task, not a new experiment or a larger time allocation. Scientific outcome
+and implementation-only storage/deadline addenda are recorded in the new report
+and manifests; they are not separately invented researcher decisions.
+
+
+## 2026-12-05 - Researcher authorizes the next bounded review recommendation
+
+User instruction: do the next recommendation. This invokes the immediately
+preceding30-minute researcher/supervisor-review recommendation for the completed
+layer-replay and information/coarsening reports: choose a defensible paper claim,
+with zero model work, zero new paths and no new automated scientific analysis.
+Codex may read completed evidence, check primary-source novelty and prepare a
+concrete framing recommendation and required documentation/export handoff.
+This does not authorize a new experiment or inference, and does not mean that
+a supervisor was contacted or that the researcher has adopted the resulting
+framing. Exact scope and preservation evidence:
+`result/paper_framing_review_20261205/`. The prior no-further-inference boundary
+and researcher-only Git ownership remain. Scientific recommendations belong in
+the new framing report/status, not as invented researcher decisions here.
+
+
+## 2026-12-05 - Researcher requests a global handoff of all unpushed work
+
+User instruction: do a global handoff of all that is not pushed on git.
+Scope: cumulative source/docs/test/evidence inventory, read-only local Git and
+live GitHub verification, source snapshots/review bundles, refreshed global
+handoff and required documentation/export maintenance. This is not authorization
+to stage, commit, push, fetch/update remote refs, run an experiment or change
+dependencies. Researcher-only Git ownership and no-further-inference boundary
+remain. Exact invocation/entry backups/provenance:
+`result/global_unpushed_handoff_20261205/`. Earlier paper framing remains a
+recommendation rather than an invented researcher adoption.

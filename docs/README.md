@@ -1,16 +1,52 @@
 # Documentation FPA / Chronos
 
+**Current global handoff -5 December2026:** [all work absent from GitHub](reference/FPA_GLOBAL_UNPUSHED_HANDOFF_20261205.md).
+All six pending research iterations,61 final dirty paths, exact status/remote SHA,
+source snapshots/patches, test history, ignored-evidence inventory and selective
+researcher-only staging guidance. No Git writes or new scientific computation.
+Source bundle: `result/global_unpushed_handoff_20261205/GLOBAL_UNPUSHED_HANDOFF.zip`.
+[Executive handoff](research/FPA_HANDOFF.md). Large raw artifacts remain local.
+
+
+**Earlier completed framing review -5 December2026:** [paper framing review](reference/FPA_PAPER_FRAMING_REVIEW_20261205.md),
+[French meeting brief](reference/FPA_PAPER_FRAMING_BRIEF_20261205.md).
+Recommended direction: empirical numerical token dependence and branch-resolution
+loss in Chronos-T5-mini. Concrete title, abstract, contribution/evidence matrix
+and paper outline are ready for researcher review. No new scientific computations
+or inference; full-token efficiency and novelty remain unresolved. Prior reports
+are unchanged. [Current handoff](research/FPA_HANDOFF.md). STOP before any new task.
+
+
+**Earlier completed bounded phase -4 December2026:** [final eight-source layer replay](reference/FPA_LAYER_REPLAY_SPRINT.md),
+[French supervisor brief](reference/FPA_LAYER_REPLAY_BRIEF_20261204.md).
+Decision C; stop geometry/topology as a central contribution for now.120 candidate
+queries, four decoder blocks plus final norm,888 parity checks,15.809 model seconds,
+zero new paths;408 offline tests pass. The incremental gate fails and favorable
+early-layer retrieval does not survive the influential-candidate control. H0=MST,
+no usable H1. No further inference authorized. [Current handoff](research/FPA_HANDOFF.md).
+The [preceding saved-state report](reference/FPA_WHITEBOX_TOPOLOGY_SPRINT.md) is
+preserved unchanged; its pending replay is now resolved by this separate report.
+
+**Iteration precedente terminee -4 decembre2026 :** [information numerique et resolution des branches](reference/FPA_CENTRAL_CONTRIBUTION_SPRINT.md), [note superviseur](reference/FPA_CONTRIBUTION_SUPERVISOR_BRIEF_20261204.md).43 360 nouveaux chemins;392 tests. Pilote courant0/9 (extension arretee); reference complete adaptative5/5, avec information modeste et limites de regroupement. Precision prometteuse pour la cible grossiere, sans gain de prevision etabli. STOP pour revue chercheur. Les rapports precedents sont preserves.
+
+
 Pour comprendre et reprendre le projet, lire **l'objectif, le statut puis le
 handoff**. Les six documents actifs ci-dessous font autorité pour le workflow
 courant. Les rapports et archives ne constituent pas des ordres d'exécution.
 
-**Dernière itération terminée —3 décembre2026 :**
-[sprint méthodologique](reference/FPA_METHODOLOGICAL_SPRINT.md),320 H1/29 H2
-réanalysés offline, corrections de mesure/cible/coût, et huit fenêtres de
-faisabilité white-box sans nouveau trajet. Pas d'avantage pratique robuste A
-ou B2; signal B1 limité à l'événement tardif E3 et aux partitions simples.
-346 tests passent. STOP pour revue chercheur; aucune campagne prospective
-lancée. L'audit précédent reste une référence historique distincte.
+**Iteration precedente -3 decembre2026 :**
+[propagation temporelle C2/C3](reference/FPA_TEMPORAL_PROPAGATION_SPRINT.md) et
+[note française pour le superviseur](reference/FPA_TEMPORAL_SUPERVISOR_BRIEF_20261203.md).
+320 sources H1,386 560 chemins sauvegardés vérifiés;107/320 choix rejettent
+trois lois numériques simples sur bloc tenu à part, mais94/107 ont q50<1%.
+101/107 viennent du token numériquement extrême délibérément inclus dans H1;
+six des alternatives classées par probabilité. Pas de généralisation aux tokens courants.
+L'extension tardive exploratoire conserve24 rejets ED. Direction3 suggérée,
+zéro nouvelle inférence;374 tests passent. STOP pour revue chercheur.
+Le [sprint B1 précédent](reference/FPA_DECISIVE_B1_SPRINT.md) reste **NO-GO**;
+sa [note française](reference/FPA_SUPERVISOR_BRIEF_20261203.md) est préservée.
+Le [sprint méthodologique précédent](reference/FPA_METHODOLOGICAL_SPRINT.md)
+et les audits restent des références distinctes et préservées.
 
 ## Documentation active — docs/research/
 
@@ -35,7 +71,11 @@ L'autorisation originale, ses plafonds et son arrêt sont conservés dans
 
 ## Documentation de référence — docs/reference/
 
-- **[Rapport courant : sprint méthodologique et comparaison M1–M7](reference/FPA_METHODOLOGICAL_SPRINT.md)**.
+- **[Rapport historique : propagation temporelle, masse et limites](reference/FPA_TEMPORAL_PROPAGATION_SPRINT.md)**.
+- **[Note historique pour la réunion du7–11 décembre](reference/FPA_TEMPORAL_SUPERVISOR_BRIEF_20261203.md)**.
+- [Sprint B1 précédent : mécanisme et gate NO-GO](reference/FPA_DECISIVE_B1_SPRINT.md),
+  [note française préservée](reference/FPA_SUPERVISOR_BRIEF_20261203.md).
+- [Sprint précédent : comparaison méthodologique M1–M7](reference/FPA_METHODOLOGICAL_SPRINT.md).
 - **[Campagne précédente : valeur incrémentale et estimation d'événements](reference/FPA_INCREMENTAL_VALUE_AND_EVENT_SAMPLING.md)**.
 - **[Audit du3 décembre : biais, erreurs et portée des conclusions](reference/FPA_BIAS_AND_CONCLUSION_AUDIT.md)**.
 - [Itération exploratoire précédente, terminée](reference/FPA_EXPLORATORY_BENCHMARK_AND_FINDINGS.md).

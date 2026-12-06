@@ -1,5 +1,34 @@
 # Test Layout
 
+The final bounded layer replay adds5 offline checks in
+`chronos_fpa/unit/test_layer_geometry.py`: observational hooks on a tiny random
+T5, full-sequence shape/parity, cleanup on failure, source-weight invariance,
+full-pool ridge parity, training-only scaling and rejection of parity failures.
+No pretrained checkpoint is loaded. **408 tests pass in80.95s** in the existing
+environment. Handout-specific tests are rerun after export-priority maintenance.
+Actual receipts and limits: [current report](../docs/reference/FPA_LAYER_REPLAY_SPRINT.md).
+
+The saved-state geometry/topology phase adds11 mathematical checks in
+`chronos_fpa/unit/test_whitebox_topology.py`: known square/line barcodes,
+GF(2)/Kruskal parity, tied/duplicate points, invariances, bounded cloud size,
+q50 cutoff ties, degenerate numeric output bins, training-only probes and a
+layer-product metric invariant to independent layer coordinate changes.
+All are offline; no pretrained checkpoint is loaded. Final suite receipt
+and actual test counts are in the [current report](../docs/reference/FPA_WHITEBOX_TOPOLOGY_SPRINT.md).
+
+The completed4 December numerical-information sprint adds18 mathematical checks in `test_consequence_information.py`, `test_contribution_precision.py`, and `test_full_token_information.py`: independent-block energy identities, literal whole-path relabeling, negative estimates, exact HT/poststratified unbiasedness including missing strata, kernel anchors, full/coarse mixtures and mixed-token jumps. **392 tests pass in117.94s**, offline in the existing environment; one expected Windows replacement-retry warning. No SciPy dependency added. [Report](../docs/reference/FPA_CENTRAL_CONTRIBUTION_SPRINT.md). The December3 count below is historical.
+
+
+The December3 temporal-propagation sprint adds16 checks in
+`chronos_fpa/unit/test_temporal_propagation.py`: strict post-fork supports,
+signed dequantized jump, persistence/AR1 indexing and negative phi, matched
+N20 groups, shared-reference bootstrap cancellation, null/reversal/delayed
+synthetic cases, cached whole-path permutation parity, rescaling, block0-only
+selection and IUT/Holm families. The completed suite passes **374 tests**
+in116.94 seconds, offline with the existing environment. No SciPy installation
+is needed; rank correlations use average ranks followed by Pearson correlation.
+See [the report](../docs/reference/FPA_TEMPORAL_PROPAGATION_SPRINT.md).
+
 `pytest.ini` limits default discovery to `tests/chronos_fpa`, the offline tests
 for the active Chronos research workflow.
 
@@ -55,6 +84,13 @@ scalar shift magnitudes or forking scores; nearly equal but distinct peaks remai
 uniquely timed.
 
 ## API Contracts
+
+The decisive B1 sprint adds `test_b1_mechanism.py`:12 tests cover exact binomial
+enumeration of unbiased within/between/total variance, signed negative estimates,
+equal-cost/overhead examples, Cauchy optimal allocation, shared-reference error
+covariance and literal/inverted exact binomial boundary intervals. No SciPy or
+new dependency is needed. The completed final suite passes358 tests; the B1
+scientific diagnostic itself is offline and separate from pytest.
 
 The December 3 methodological sprint adds `test_methodological.py`,
 `test_methodological_features.py` and `test_methodological_probe.py`. Exact

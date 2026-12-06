@@ -1,5 +1,36 @@
 # Project Structure
 
+## December4 final bounded layer replay
+
+`analysis/chronos_layer_geometry.py` supplies observational full-block hooks,
+combined-tolerance parity and source-balanced fixed ridge probes.
+`scripts/viz/prepare_chronos_layer_replay.py` validates finalized inputs;
+`scripts/runs/replay_chronos_layers.py` performs deterministic full-history
+capture; `scripts/viz/analyze_chronos_layer_replay.py` and
+`review_chronos_layer_replay.py` compare the frozen layers/pools and publish
+new atomic outputs. The existing native-Job controller enforces the replay
+budget; recorded offline-only closure copies cannot authorize model work.
+The replay is complete, decision C; **no further inference authorized**.
+[Report](FPA_LAYER_REPLAY_SPRINT.md), [handoff](../research/FPA_HANDOFF.md).
+
+## December4 saved-state topology phase
+
+`analysis/chronos_whitebox_topology.py` supplies bounded exact small-cloud
+GF(2) Rips H0/H1, independent MST, normalization, numeric-logit controls,
+fixed train-only ridge and a within-layer product metric. Offline scripts
+`analyze_chronos_whitebox_topology.py`, `review_chronos_whitebox_topology.py`,
+`diagnose_chronos_whitebox_controls.py`, `plot_chronos_whitebox_topology.py`
+read completed saved-state/path snapshots and publish new completed outputs.
+They neither load pretrained weights nor sample. The existing bounded
+`run_chronos_contribution.py` controller is reused with a new result root and
+zero model budget. [Report](FPA_WHITEBOX_TOPOLOGY_SPRINT.md); current
+[handoff](../research/FPA_HANDOFF.md). No installable research package added.
+
+## December4 numerical-information iteration
+
+New flat analysis modules: `analysis/chronos_consequence_information.py`, `chronos_contribution_precision.py`, `chronos_full_token_information.py`. Bounded controller `scripts/runs/run_chronos_contribution.py` contains local workers in native Windows Jobs; collection workers reuse the existing decoder/store. Offline scripts `analyze_chronos_contribution.py`, `characterize_chronos_contribution.py`, `review_chronos_contribution.py`, `diagnose_chronos_coarsening.py`, `review_chronos_full_token_reference.py`, `characterize_chronos_partition_resolution.py` and `plot_chronos_contribution.py` consume finalized checkpoints. They never authorize a new run by their availability. [Report](FPA_CENTRAL_CONTRIBUTION_SPRINT.md), [current handoff](../research/FPA_HANDOFF.md). New artifacts stay ignored in `result/contribution_sprint_20261204/`.
+
+
 This repository is organized as a research workspace, not as a dedicated
 installable Python package.
 
@@ -42,6 +73,24 @@ tests/chronos_fpa/       Offline unit, integration and regression tests.
 ```
 
 ## Current Chronos Commands
+
+Le sprint [propagation temporelle](FPA_TEMPORAL_PROPAGATION_SPRINT.md) utilise
+`analysis/chronos_temporal_propagation.py` : supports strictement post-fork,
+lois numériques, géométrie des permutations, IUT/Holm et bootstrap partagé.
+`scripts/viz/analyze_chronos_temporal_propagation.py` réduit les H1 finalisés;
+`review_chronos_temporal_propagation.py` valide les choix bloc0 sur bloc1 et
+caractérise les contrôles; `plot_chronos_temporal_propagation.py` exporte les
+profils. `run_chronos_temporal_offline.py` contient les processus offline dans
+un Job Windows avec plafond cumulatif temps/artefacts. Aucun appel de modèle.
+Les outils historiques de propagation restent inchangés. Résultats neufs :
+`result/temporal_propagation_20261203/`,374 tests offline passent.
+
+Le diagnostic B1 du3 décembre utilise `analysis/chronos_b1_mechanism.py`
+(décomposition binaire corrigée, coût/oracle, covariance de référence, intervalles
+binomiaux exacts) et `scripts/viz/diagnose_chronos_b1.py` puis
+`review_chronos_b1.py`. Ces scripts offline n'importent aucun modèle préentraîné,
+ne lisent pas les futurs observés et publient dans des destinations neuves.
+Le [rapport B1](FPA_DECISIVE_B1_SPRINT.md) documente le gate NO-GO terminé.
 
 La campagne H1/H2 utilise `scripts/data/prepare_chronos_incremental.py`,
 `scripts/runs/run_chronos_incremental.py` et le gel d'allocation
