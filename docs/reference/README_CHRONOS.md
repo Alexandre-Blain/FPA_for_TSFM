@@ -1,3 +1,5 @@
+Latest completed night sprint:[numerical-token specialization](FPA_NIGHT_SPECIALIZATION_20261206.md),[French brief](FPA_SPECIALIZATION_MEETING_BRIEF_20261206.md). Frozen12-source reference/actual-cost comparison;earlier gates unchanged.
+
 Latest completed bounded mission:[6 December prospective replication](FPA_PROSPECTIVE_REPLICATION_20261206.md),[French brief](FPA_REPLICATION_MEETING_BRIEF_20261206.md). Reference20/benchmark16 frozen before outcomes;actual counts and separate decisions in report. No further inference is authorized after this mission. [Handoff](../research/FPA_HANDOFF.md).
 
 # Chronos FPA - Guide Pratique

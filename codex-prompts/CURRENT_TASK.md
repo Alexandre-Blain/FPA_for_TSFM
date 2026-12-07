@@ -1,3 +1,11 @@
+<!-- NIGHT_SPECIALIZATION_START -->
+# Night specialization COMPLETE — STOP for researcher review,7 December2026
+
+[Full report](../docs/reference/FPA_NIGHT_SPECIALIZATION_20261206.md),[French brief](../docs/reference/FPA_SPECIALIZATION_MEETING_BRIEF_20261206.md).
+Prospective resolution:reproduite dans ce panel.12 new original IDs,four datasets;benchmark12 same sources,8reps/5methods,2xN32/token references38400paths. K9 quantiles retention87.78 % vs top22.61 %;paired delta B/T1.726pp,source95%[0.927;2.663]pp,12/12 positive. Same-B_G RMSE gain-26.80 %, intervalle descriptif conditionnel [-188.47 % ; 53.84 %], fraction bootstrap définie 70.19 %, contre natural_ht_centered;full-target quantile is a biased proxy,12.62 %, intervalle descriptif conditionnel [-99.58 % ; 56.98 %], fraction bootstrap définie 79.74 %, contre natural_ht_centered. No forecast/calibration claim.
+503 final offline tests pass. Fractional-label guard fixed,old R/C metrics unchanged. All raw objects,failed attempts,source/cost freezes,full token matrices and reproduction remain in `result/specialization_night_20261206T181706Z`. Actual final UTC/resources/Git status/ZIP hashes in its complete/delivery receipts. Historical gates unchanged. No Git writes;source commit is not raw backup. Exactly one next bounded recommendation in report,not run;researcher review/approval gates any next stage.
+<!-- NIGHT_SPECIALIZATION_END -->
+
 # Prospective replication COMPLETE — STOP for researcher review,6 December2026
 
 Resolution: **replicated_in_this_panel**. Full-target efficiency: **indeterminate**.

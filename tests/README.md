@@ -1,3 +1,7 @@
+One subsequently added standalone boundary-export regression also passes;this is reported separately from the503-test full-suite run.
+
+Latest night-specialization validation:503 offline tests pass in201.34s. Exact numerical/energy DP,coarsening factors,U-stratum covariance,shared-reference correction,mixture/partial-batch/resume and safe matrix export are covered. [Report](../docs/reference/FPA_NIGHT_SPECIALIZATION_20261206.md). Earlier counts below are historical.
+
 Latest completed prospective-replication validation:434 offline tests pass in139.43s. `test_replication.py`,`test_replication_review.py`,`test_replication_variance.py`,`test_replication_coverage.py` and `integration/test_replication_pipeline.py` cover full-target rare/missing strata,exact IPW variance,energy/coarsening marginal invariance,actual mixed-batch sampling-logit parity,resume,independent reference scopes,shared-reference bootstrap,coverage admission and saved-output regeneration. No pretrained model/network in pytest. [Report](../docs/reference/FPA_PROSPECTIVE_REPLICATION_20261206.md).
 
 # Test Layout

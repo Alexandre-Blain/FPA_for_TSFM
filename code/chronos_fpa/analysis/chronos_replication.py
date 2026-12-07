@@ -36,8 +36,9 @@ def kernel(left, right, pilot=None):
 
 
 def validate_labels(labels, count, k):
-    labels = np.asarray(labels, int)
-    if labels.shape != (count,) or np.any(labels < 0) or np.any(labels >= k):
+    labels = np.asarray(labels)
+    if (labels.shape != (count,) or not np.issubdtype(labels.dtype,np.integer)
+            or np.any(labels < 0) or np.any(labels >= k)):
         raise ValueError('Every natural token needs its full-support label')
     return labels
 

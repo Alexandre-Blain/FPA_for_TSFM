@@ -415,3 +415,40 @@ Exact attachment, eight-hour override, entry audit and new evidence root:
 `result/replication_prospective_20261206/`. Reversible implementation choices
 belong in its dated protocol/ledgers; they are not additional researcher decisions.
 Stop after results, French meeting report and handout, with no automatic expansion.
+
+
+## 2026-12-06 — night specialization explicitly authorized
+
+The researcher explicitly says to execute `FPA_prompt_codex_night_specialization.md`
+in full as the mission specification, authorizes its developments, confirmed
+bug fixes/regression tests, statistical analyses and conditional new local inference,
+within8h, and requests autonomous reversible decisions without intermediate
+validation while unavailable. Attachment ceilings:18000s cumulative model process,
+9000s scientific offline/development/test jobs,2GiB new scientific artifacts;
+final30min closure. No downloads,dependencies,new checkpoints/training/cloud or
+Git writes. Priority:P0 integrity,P1 actual continuation-law partition quality,
+P2 at most one implementable candidate and fresh balanced source validation/cost,
+P3 outcome/regime characterization,P4 bounded offline allocation oracle.
+No broad E3/topology/CPD/white-box/forecasting campaign or next phase is authorized.
+Old gates/negative findings remain. Implementation choices and outcomes are
+recorded in the [new report](../reference/FPA_NIGHT_SPECIALIZATION_20261206.md),
+`result/specialization_night_20261206T181706Z/` plans/ledgers;these are not separately
+invented researcher approvals. Stop after scientific report,French brief and handout.
+
+
+## 2026-12-06T20:24:15.356322+00:00 — researcher requests agent pause, scripts left running
+
+The researcher asks to stop active agent work, leave the scripts running,
+and relaunch tomorrow. The current bounded supervised benchmark is left
+running. No automatic next stage, restart or extension of the original
+deadline/budgets is inferred. This is a pause, not scientific completion.
+
+
+## 2026-12-07T08:19:30.326970+00:00 — researcher resumes specialization mission
+
+The researcher explicitly says “reprends la mission de spécialisation”.
+The agent resumes saved-output audits, analyses and delivery after the requested
+pause. The existing collection completed before the original deadline. A bounded
+45-minute closure window with zero new model draws is an operational interpretation
+of this resumption, not a researcher-approved new experiment. Original time records
+and cumulative scientific budgets are retained; overnight pause is reported separately.

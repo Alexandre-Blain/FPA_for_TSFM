@@ -1,4 +1,6 @@
-**Latest completed task —6 December2026:** [prospective resolution replication](reference/FPA_PROSPECTIVE_REPLICATION_20261206.md),[French meeting brief](reference/FPA_REPLICATION_MEETING_BRIEF_20261206.md). Resolution:replicated_in_this_panel;full-target efficiency:indeterminate. 20 new IDs,16 reused for benchmark;434 offline tests. [Executive handoff](research/FPA_HANDOFF.md). STOP for researcher review;earlier reports remain provenance.
+**Latest completed task —7 December2026:** [numerical-token specialization](reference/FPA_NIGHT_SPECIALIZATION_20261206.md),[French meeting brief](reference/FPA_SPECIALIZATION_MEETING_BRIEF_20261206.md).12-source prospective validation,full matrices and actual-cost boundary. [Handoff](research/FPA_HANDOFF.md). STOP for researcher review.
+
+**Previous completed task —6 December2026:** [prospective resolution replication](reference/FPA_PROSPECTIVE_REPLICATION_20261206.md),[French meeting brief](reference/FPA_REPLICATION_MEETING_BRIEF_20261206.md). Resolution:replicated_in_this_panel;full-target efficiency:indeterminate. 20 new IDs,16 reused for benchmark;434 offline tests. [Executive handoff](research/FPA_HANDOFF.md). STOP for researcher review;earlier reports remain provenance.
 
 # Documentation FPA / Chronos
 

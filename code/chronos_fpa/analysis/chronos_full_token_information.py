@@ -4,14 +4,18 @@ from chronos_consequence_information import weights,rms
 
 
 def coarsen_matrix(matrix,probabilities,labels):
-    q=weights(probabilities,len(probabilities));labels=np.asarray(labels,int);m=np.asarray(matrix,float)
-    if m.shape!=(len(q),len(q)) or labels.shape!=q.shape or not np.array_equal(np.unique(labels),np.arange(labels.max()+1)):raise ValueError('Complete dense coarse labels and matrix required')
+    q=weights(probabilities,len(probabilities));labels=np.asarray(labels);m=np.asarray(matrix,float)
+    if (not len(q) or m.shape!=(len(q),len(q)) or not np.isfinite(m).all()
+        or labels.shape!=q.shape or not np.issubdtype(labels.dtype,np.integer)
+        or np.any(labels<0) or not np.array_equal(np.unique(labels),np.arange(labels.max()+1))):
+        raise ValueError('Finite matrix and complete dense integer coarse labels required')
     w=np.bincount(labels,weights=q);assignment=(np.arange(len(w))[:,None]==labels[None,:])*q[None,:]/w[:,None]
     return assignment@m@assignment.T,w
 
 
 def between(matrix,q):
     q=weights(q,len(q));m=np.asarray(matrix,float)
+    if m.shape!=(len(q),len(q)) or not np.isfinite(m).all():raise ValueError('Finite aligned energy matrix required')
     return float(q@m@q-q@np.diag(m))
 
 

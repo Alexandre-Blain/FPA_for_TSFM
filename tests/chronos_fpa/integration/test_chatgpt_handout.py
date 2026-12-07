@@ -227,3 +227,20 @@ def test_explicit_plot_images_render_from_both_export_destinations(tmp_path, mon
         for image in handout.markdown_links(path.read_text(encoding='utf-8'), images=True):
             assert (path.parent / image['target']).is_file()
     assert source.read_text(encoding='utf-8') == original
+
+
+def test_compact_matrix_archive_checks_coverage_hashes_and_rejects_raw_data(tmp_path):
+    import hashlib,json,zipfile
+    path=tmp_path/'compact_token_matrices.zip';files={'MATRIX_FORMAT.md':b'format','R_case/strict22_U0.npz':b'compact matrix'}
+    def write(entries):
+        with zipfile.ZipFile(path,'w') as archive:
+            for name,data in entries.items():archive.writestr(name,data)
+            archive.writestr('compact_matrix_manifest.json',json.dumps({'files':{name:hashlib.sha256(data).hexdigest() for name,data in entries.items()}}))
+    write(files);handout.validate_matrix_archive(path)
+    write(files|{'R_case/arrays.npz':b'raw trajectories'})
+    with pytest.raises(ValueError,match='raw'):handout.validate_matrix_archive(path)
+    write(files|{'../escape.json':b'bad'})
+    with pytest.raises(ValueError,match='Unsafe'):handout.validate_matrix_archive(path)
+    write(files)
+    with zipfile.ZipFile(path,'a') as archive:archive.writestr('unindexed.csv','unsealed')
+    with pytest.raises(ValueError,match='coverage'):handout.validate_matrix_archive(path)

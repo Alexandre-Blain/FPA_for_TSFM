@@ -47,6 +47,8 @@ def collect_documents(root: Path) -> list[str]:
     changed += git(root, "ls-files", "--others", "--exclude-standard", "-z").split("\0")
     priority = {name: i for i, name in enumerate((
         "docs/research/FPA_HANDOFF.md",
+        "docs/reference/FPA_NIGHT_SPECIALIZATION_20261206.md",
+        "docs/reference/FPA_SPECIALIZATION_MEETING_BRIEF_20261206.md",
         "docs/reference/FPA_PROSPECTIVE_REPLICATION_20261206.md",
         "docs/reference/FPA_REPLICATION_MEETING_BRIEF_20261206.md",
         "docs/reference/FPA_GLOBAL_UNPUSHED_HANDOFF_20261205.md",
@@ -273,6 +275,28 @@ def rename_directory(source: Path, destination: Path) -> None:
             time.sleep(min(.025 * 2**attempt, .2))
 
 
+def validate_matrix_archive(path: Path) -> None:
+    """Only a bounded review packet; no trajectories, weights or arbitrary ZIPs."""
+    if path.name!='compact_token_matrices.zip' or path.stat().st_size>64*2**20:
+        raise ValueError('Only compact_token_matrices.zip up to64MiB is a matrix review asset')
+    with zipfile.ZipFile(path) as archive:
+        names=archive.namelist();total=0
+        if len(set(names))!=len(names) or len(names)>2000 or 'MATRIX_FORMAT.md' not in names or 'compact_matrix_manifest.json' not in names:
+            raise ValueError('Matrix ZIP requires distinct bounded entries, format and manifest')
+        manifest=json.loads(archive.read('compact_matrix_manifest.json'))
+        expected=manifest.get('files',{})
+        if set(expected)!=set(names)-{'compact_matrix_manifest.json'}:raise ValueError('Matrix ZIP manifest coverage mismatch')
+        for item in archive.infolist():
+            name=PurePosixPath(item.filename);total+=item.file_size
+            if (name.is_absolute() or '..' in name.parts or '\\' in item.filename or ':' in item.filename
+                or name.suffix not in {'.npz','.json','.md','.csv'} or item.file_size>16*2**20
+                or total>128*2**20 or name.name in {'arrays.npz','contexts.npz','query.npz'} or ((item.external_attr>>16)&0o170000)==0o120000):
+                raise ValueError('Unsafe or raw matrix ZIP entry')
+            if item.filename!='compact_matrix_manifest.json' and hashlib.sha256(archive.read(item)).hexdigest()!=expected[item.filename]:
+                raise ValueError('Matrix ZIP entry checksum mismatch')
+        if total>128*2**20:raise ValueError('Matrix ZIP expanded size exceeds128MiB')
+
+
 def build_handout(root: Path, review_assets=()) -> dict:
     root = root.resolve()
     docs = root / "docs"
@@ -301,8 +325,12 @@ def build_handout(root: Path, review_assets=()) -> dict:
         path = path if path.is_absolute() else root / path
         resolved = path.resolve()
         if (path.is_symlink() or not resolved.is_relative_to((root / "result").resolve())
-                or resolved.suffix.lower() not in {".pdf", ".png", ".csv"} or not resolved.is_file()):
-            raise ValueError("Review assets must be explicit PDF/PNG/CSV files under result/")
+                or resolved.suffix.lower() not in {".pdf", ".png", ".csv", ".json", ".zip"} or not resolved.is_file()):
+            raise ValueError("Review assets must be explicit scientific PDF/PNG/CSV/summary/matrix files under result/")
+        if resolved.suffix.lower()=='.json' and resolved.name not in {'specialization_result_summary.json','compact_matrix_manifest.json'}:
+            raise ValueError('JSON review assets must be a named compact scientific summary or matrix manifest')
+        if resolved.suffix.lower()=='.zip':
+            validate_matrix_archive(resolved)
         name = "review-assets/" + resolved.name
         if name in contents:
             raise ValueError("Review asset names must be distinct")
@@ -406,7 +434,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check-links", action="store_true", help="Read-only audit of all canonical Markdown file/heading links")
     parser.add_argument("--review-assets", nargs="*", type=Path, default=[],
-                        help="Explicit current PDF/PNG/CSV artifacts under result/ to attach; no archive scanning")
+                        help="Explicit current PDF/PNG/CSV, named summary JSON or validated compact token-matrix ZIP under result/; no archive scanning")
     args = parser.parse_args()
     root = Path(__file__).resolve().parents[2]
     if args.check_links:

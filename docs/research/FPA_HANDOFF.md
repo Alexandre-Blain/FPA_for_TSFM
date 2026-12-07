@@ -1,46 +1,22 @@
-# Prospective replication COMPLETE — STOP for researcher review,6 December2026
+# Night specialization complete —7 December2026
 
-Resolution: **replicated_in_this_panel**. Full-target efficiency: **indeterminate**.
-[Full report](../reference/FPA_PROSPECTIVE_REPLICATION_20261206.md),[French brief](../reference/FPA_REPLICATION_MEETING_BRIEF_20261206.md).
-20 new original IDs/four datasets;16 benchmark IDs are reused,not extra sources.
-2xN64/positive-q50 token,b0,C512/H32,strict22;full31 suffix secondary. Eight actual
-repetitions per sampling plan; natural3 estimators share the same raw draws.
-Primary loss/T=4.076%,source95%[1.591%, 7.096%],
-conditional-MC95%[3.999%, 4.156%]. Candidate gain=-7.053%,
-interval[-58.9%, 11.98%];cost compliance100%.
-No efficiency contribution is supported: the candidate has7.05% higher observed
-RMSE and0/4 favorable datasets. The frozen conservative label remains indeterminate.
+[Full scientific report](../reference/FPA_NIGHT_SPECIALIZATION_20261206.md),[French brief](../reference/FPA_SPECIALIZATION_MEETING_BRIEF_20261206.md). Researcher authorized8h,18000s local model,9000s scientific offline/development/test jobs,2GiB,final30min closure. UTC ledger start2026-12-06T18:17:06.189853+00:00,deadline2026-12-07T02:17:06.189853+00:00;actual final UTC and resource/export receipts in `result/specialization_night_20261206T181706Z/complete.json`. The researcher requested an overnight agent pause and explicitly resumed7December;calendar time exceeds the original8h ceiling,which is not claimed met. Allmodelcollection ended before its originaldeadline;resumedclosure is45min,savedoutputs only,zero new Chronos draws.
 
-R=`result/replication_prospective_20261206`. Protocol/source freeze,raw sample/case indexes,collection audit,
-measurement/analysis complete markers,reference/cost controls and reproduction
-verification live there. Scientific outcome assertions come from finalized saved
-outputs,not the protocol description. Added residual test is explicitly post-freeze
-outcome-blind secondary; primary gates/grid unchanged. Old studies are preserved.
-Benchmark collection includes a dated outcome-blind technical amendment to batch
-rounding; original pilots/seeds/gates are retained and failed/restart costs charged.
-The independent resolution references are unaffected. See the report for scope.
+Resolution:reproduite dans ce panel.12 previously unused original IDs,three/fixed dataset;one window each,C512/H32,b0,q50.2xN32/positive token,38400 reference paths. Benchmark uses the SAME12 sources,eight repetitions/five plans;natural estimators share raw draws. Actual new saved paths272360,prospective262824;no repeated-source inflation.
 
-330,536 saved new paths including development;
-304,600 prospective. Model-process actual11217.682s,
-peak contained memory1.636GiB. Overall ceiling8h,model4h,offline90min,2GiB;
-start12:26:21UTC,deadline20:26:21UTC. Report assembly2026-12-06T17:21:52.702702+00:00,elapsed4.93h;
-final UTC/resource/export/preservation results are in R/complete.json and receipts.
-434 offline tests pass in139.43s; all failed/timeout attempts remain
-charged. Unpersisted historical microbenchmark in-flight paths have no exact count;
-finalized raw paths are not duplicated. No downloads,dependencies,training,cloud/GPU.
+K9 quantile retention87.78 % vs top22.61 %;full dependence only2.65 % of T. Paired delta1.726pp,source95%[0.927;2.663]pp,12/12 positive. Matched independent-U oracle94.33 %. Same-B_G gain-26.80 %, intervalle descriptif conditionnel [-188.47 % ; 53.84 %], fraction bootstrap définie 70.19 %, contre natural_ht_centered. Full-B proxy gain12.62 %, intervalle descriptif conditionnel [-99.58 % ; 56.98 %], fraction bootstrap définie 79.74 %, contre natural_ht_centered,explicit coarsening bias. No forecasting/calibration,ShannonMI,causal,global-optimum or first-method claim;novelty not cleared.
 
-Scope: one checkpoint,q50,one first fork,local deterministic panel;unknown sensor
-correlations;finite reference/bootstrap boundary uncertainty. B is energy-based
-token dependence;correct coarsening preserves the marginal forecast law. No real
-future forecast/calibration gain,intrinsic nonlinearity or new statistical theorem
-is established. Novelty clearance remains incomplete. Earlier common0/9,B1NO-GO
-and geometry negatives concern different targets and remain unchanged.
+Reproduction:52 CSV byte-identical across all12 P sources/supports/K,matched U,allocation and boundary controls. Full eight-pipeline regeneration not attempted in the bounded resumption.
 
-Branch `main`; pre-user-commit HEAD `2dfb05c6bde4ed7c3c86ed3be253b24241972765`. Exact git status --short, path reasons,
-untracked-artifact warnings and selective staging suggestions: R/GIT_HANDOFF.md.
-Only the researcher stages,commits,pushes;new SHA unknown until they commit.
+P1 all25 C/R exploratory references,matrix replay byte-identical;C one/source/dataset intervals suppressed. P3 all18 outcomes,context-only numerical controls,near-ties,all20 R and post-selected Traffic cases retained. P4 eight-context finite-pool oracle does not clearly beat q-proportional;no allocation-only model campaign. H1 supplementary outcomes not reconstructed from coarse labels.
 
-Exactly one next bounded recommendation,NOT RUN:45min researcher/supervisor review,
-0 new compute/model. Falsifier: primary overlap or unsupported claim prevents a
-defensible empirical paper frame;revise before further work. Researcher approval
-defines any next writing/experiment. STOP;unused budget authorizes no expansion.
+503 full offline tests pass in201.34s;one subsequently added boundary-export test also passes separately. Confirmed inherited fractional-label truncation fixed with pre-fix reproducer;integer historical outputs unchanged. Mixed/partial batches/full-prefix real-checkpoint parity,exact group law,RNG/raw/integrity,cost and reproduction receipts archived. Technical failures/timeouts charged and preserved;per-target natural deployment costs corrected before benchmark with unchanged scientific grid.
+
+Model8841.112s,offline supervised2551.859s,plus conservative interactive development ledger;model-tree peak1.642GiB. No downloads,dependencies,training,cloud/GPU or Git writes. Entry/exit inventory,preservation,source snapshots,raw index,matrices,assignments,per-source/per-K/support/policy/outcome/repetition CSVs,figures,French brief,summary and handout verified in the root. FinalZIP path/size/hash:delivery_verification.json. Generated results/data/checkpoints/ZIP/caches stay ignored;source commit is not raw backup.
+
+Branchmain;pre-user-commit HEADdc00da3120d2193d11cd7acbdb8e6063405ec151. Entry clean;exact exit `git status --short`,changed/new paths/reasons,inherited-edit separation and SELECTIVE researcher-only `git add`/commit proposal in GIT_HANDOFF.md. Codex never stages/commits/pushes;new SHA unknown until researcher commits.
+
+One next bounded recommendation,NOT RUN:Une revue de cadrage scientifique de 45 minutes, zéro nouveau tirage modèle et zéro nouvelle expérience : construire un argument de papier centré sur la résolution numérique des lois conditionnelles, avec la frontière coût/précision et les contre-exemples au premier plan. Falsificateur : si le gain de résolution n'est pas robuste aux sources influentes ou recouvre entièrement une antériorité proche, ne pas promouvoir cette contribution. Le chercheur examine ce rapport et approuve explicitement toute prochaine expérience.
+
+
+Final integrity scope: Final whole-run byte rehash exceeded its120s ceiling and is not claimed complete. All1524raw objects/arrays were independently checksum-audited;all444compact matrices and final handout hashes/CRC/links were verified. Exit inventory records file stats and references those validated manifests instead of rehashing every payload again.
