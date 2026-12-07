@@ -1,3 +1,15 @@
+## 7 December result audit
+
+Plain analysis/chronos_gaussian_audit.py computes deterministic Gaussian RMS expectations and exact calibration risk. scripts/viz/audit_chronos_results.py independently checks saved energy/power rows and recomputes real matrices with the corrected kernel. Unit test_gaussian_audit.py and two added translation-shape regressions remain offline. [Full audit](FPA_RESULTS_AUDIT_20261207.md).
+
+## 7 December offline power-sizing follow-up
+
+Plain `analysis/chronos_shape_power.py` reuses the existing centered-U kernel, generates known-law alternatives, and implements finite-MC rank decisions and binomial quantile precision. `size_chronos_shape_power.py` freezes profiles and atomic simulation cells; `review_chronos_shape_power.py` exports power/calibration uncertainty and regenerates seed subsets. Unit/integration files `test_shape_power.py` and `test_shape_power_pipeline.py` remain offline. [Full report](FPA_SHAPE_POWER_SIZING_20261207.md), [global handoff](FPA_GLOBAL_UNPUSHED_HANDOFF_20261207.md).
+
+## 7 December offline translation/shape
+
+Plain module `analysis/chronos_translation_shape.py` implements signed U energy, exact q50 mixing, disjoint-block transforms, fixed outside-series ridge translation and simulated nulls. Six `scripts/viz/*chronos_translation_shape.py` launchers plus `audit_chronos_translation_sga.py` cover analysis, review, diagnostics, plots, exports, reproduction and exact-ID overlap. New unit/integration tests remain offline. No installable research package or dependency change. [Report](FPA_TRANSLATION_SHAPE_20261207.md).
+
 ## 6 December prospective full-token replication
 
 New plain modules `analysis/chronos_replication.py` and `chronos_replication_uncertainty.py` implement full-target energy/rare-stratum/reference controls. `prepare_chronos_replication.py` freezes context-only selection;`freeze_chronos_replication.py` freezes protocol/source;`collect_chronos_replication.py` samples under `run_chronos_replication.py` Windows Job limits. The separately hashed `resume_chronos_replication.py` implements the dated minimum-coverage admission repair. Offline `measure_chronos_replication.py`,`analyze_chronos_replication.py`,`audit_chronos_replication.py` and the two synthetic validators consume/check saved data. Five new test files protect math,replay,resume,reference separation,coverage admission and regeneration. [Completed report](FPA_PROSPECTIVE_REPLICATION_20261206.md);script availability is not future inference authorization.

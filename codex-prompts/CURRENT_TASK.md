@@ -1,3 +1,68 @@
+<!-- RESULTS_AUDIT_START -->
+# Authorized45min results audit COMPLETE -7 December2026
+
+[Full audit](../docs/reference/FPA_RESULTS_AUDIT_20261207.md),
+[GLOBAL current handoff](../docs/reference/FPA_GLOBAL_AUDITED_HANDOFF_20261207.md).
+User-authorized45min,start15:37:39UTC,deadline16:22:39UTC. Gram precision
+fix confirmed;640 real matrices recomputed,max2.88410e-9;334 decisions
+against historical fixed thresholds unchanged.545 offline tests pass156.33s,
+13 handout tests3.92s. Historical-source replay2312 pass; corrected-source
+31 strict divergences/2312,max3.393e-10,documented; power1152 pass.
+Full historical-null recalibration NOT run. Learned-centering term56-146x
+population covariance energy atN128 in the specified Gaussian alternatives.
+P12 shape indeterminate; known strong-dispersion niche retained. No Chronos
+inference,new Monte Carlo campaign,dependency or Git write. Evidence:
+result/results_audit_20261207T153739Z/,active_audit.json,REPRODUCE.md,
+failed attempts,final receipts,global ZIP. Exactly one next recommendation:
+30min abstract/outline,zero experiments,explicit researcher approval;
+falsifier requiring absence-of-shape or real transfer from Gaussian success.
+STOP. Older recommendations below are dated provenance, not run orders.
+<!-- RESULTS_AUDIT_END -->
+
+<!-- SHAPE_POWER_START -->
+# COMPLETE - authorized offline power sizing and GLOBAL handoff, 7 December 2026
+
+User-authorized 90-minute follow-up: start14:56:28UTC, hard stop16:26:28UTC.
+Six cells complete (two manifest-order contexts x N32/64/128), 5352 known-model
+experiments, zero new Chronos draws. Energy below 80% target at N128 in all
+12 fixed alternatives/context combinations; strong-scale dispersion niche
+retained. Real P12 shape remains indeterminate; no absence or real-law claim.
+538 offline tests pass; 7 export-targeted and 13 handout tests pass separately.
+1152 seeded numerical checks pass. No dependencies or Git writes.
+Root: result/shape_power_sizing_20261207T145628Z/; finalized cell manifests,
+power_protocol.json, review/, reproduction/, time_ledger.json, complete.json,
+GIT_HANDOFF.md and global source/review ZIP are the actual evidence.
+[Full report](../docs/reference/FPA_SHAPE_POWER_SIZING_20261207.md),
+[GLOBAL pending changes](../docs/reference/FPA_GLOBAL_UNPUSHED_HANDOFF_20261207.md).
+The former proposed 90-minute follow-up is fulfilled, not a standing run order.
+Exactly one next recommendation:45min scientific review/writing,0 experiments,
+explicit researcher approval required. STOP; no automatic next stage.
+<!-- SHAPE_POWER_END -->
+
+<!-- TRANSLATION_SHAPE_START -->
+# Offline translation/shape sprint — COMPLETE, 7 December2026
+
+Explicit user authorization: execute `FPA_prompt_codex_translation_forme_5h.md`.
+Start10:23:37UTC; initial hard stop15:23:37UTC. Researcher excludes Codex
+usage-limit downtime; 8571.037376 idle seconds excluded across two pauses,
+including a conservative 120-second inspection margin on the second pause.
+Background jobs remain charged; adjusted stop 17:46:28.037376 UTC, final
+30min closure reserve. Both pause receipts and original plans are preserved.
+Saved P12/R20 paths only, no Chronos inference/dependency or Git writes.
+P12 residual verdict:indeterminate under both empirical nulls, low power;
+not evidence of no appreciable shape. Raw numerical resolution retained.
+531 offline tests pass;2312 numerical reproduction checks. No Chronos draws.
+Frozen methods, exact input inventory, independent block splits, timing and
+atomic checkpoints: `result/translation_shape_20261207T102337Z/`.
+H1 deferred; SGA closed0/37 exact overlap. [Full report](../docs/reference/FPA_TRANSLATION_SHAPE_20261207.md),
+[French brief](../docs/reference/FPA_TRANSLATION_SHAPE_BRIEF_20261207.md),
+[handoff](../docs/research/FPA_HANDOFF.md). Active review_v2 corrects residual
+group-noise eligibility, v1 retained; old scores unchanged.
+Exactly one proposed next experiment:90min offline power sizing,0 model,
+researcher approval required. STOP; no automatic next stage. Earlier tasks
+below remain provenance, not current execution instructions.
+<!-- TRANSLATION_SHAPE_END -->
+
 <!-- NIGHT_SPECIALIZATION_START -->
 # Night specialization COMPLETE — STOP for researcher review,7 December2026
 

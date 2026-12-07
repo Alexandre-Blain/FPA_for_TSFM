@@ -1,4 +1,29 @@
-Latest completed night sprint:[numerical-token specialization](FPA_NIGHT_SPECIALIZATION_20261206.md),[French brief](FPA_SPECIALIZATION_MEETING_BRIEF_20261206.md). Frozen12-source reference/actual-cost comparison;earlier gates unchanged.
+<!-- RESULTS_AUDIT_START -->
+# Current results audit -7 December2026
+
+[Full audit](FPA_RESULTS_AUDIT_20261207.md),
+[GLOBAL current handoff](FPA_GLOBAL_AUDITED_HANDOFF_20261207.md).
+User-authorized45min,start15:37:39UTC,deadline16:22:39UTC. Gram precision
+fix confirmed;640 real matrices recomputed,max2.88410e-9;334 decisions
+against historical fixed thresholds unchanged.545 offline tests pass156.33s,
+13 handout tests3.92s. Historical-source replay2312 pass; corrected-source
+31 strict divergences/2312,max3.393e-10,documented; power1152 pass.
+Full historical-null recalibration NOT run. Learned-centering term56-146x
+population covariance energy atN128 in the specified Gaussian alternatives.
+P12 shape indeterminate; known strong-dispersion niche retained. No Chronos
+inference,new Monte Carlo campaign,dependency or Git write. Evidence:
+result/results_audit_20261207T153739Z/,active_audit.json,REPRODUCE.md,
+failed attempts,final receipts,global ZIP. Exactly one next recommendation:
+30min abstract/outline,zero experiments,explicit researcher approval;
+falsifier requiring absence-of-shape or real transfer from Gaussian success.
+STOP. Older recommendations below are dated provenance, not run orders.
+<!-- RESULTS_AUDIT_END -->
+
+Latest completed follow-up: [offline power sizing](FPA_SHAPE_POWER_SIZING_20261207.md), [French brief](FPA_SHAPE_POWER_BRIEF_20261207.md), [GLOBAL pending changes](FPA_GLOBAL_UNPUSHED_HANDOFF_20261207.md). Six fixed cells,5352 known-model experiments; energy insufficient at N128, strong-scale variance specialization retained. Zero new Chronos paths or Git writes.
+
+Previous completed offline sprint: [translation and shape](FPA_TRANSLATION_SHAPE_20261207.md), [French brief](FPA_TRANSLATION_SHAPE_BRIEF_20261207.md). P12/R20 saved paths, cross-fitted U statistics, full-q50 null calibration and power. Zero inference. [Handoff](../research/FPA_HANDOFF.md).
+
+Previous completed night sprint:[numerical-token specialization](FPA_NIGHT_SPECIALIZATION_20261206.md),[French brief](FPA_SPECIALIZATION_MEETING_BRIEF_20261206.md). Frozen12-source reference/actual-cost comparison;earlier gates unchanged.
 
 Latest completed bounded mission:[6 December prospective replication](FPA_PROSPECTIVE_REPLICATION_20261206.md),[French brief](FPA_REPLICATION_MEETING_BRIEF_20261206.md). Reference20/benchmark16 frozen before outcomes;actual counts and separate decisions in report. No further inference is authorized after this mission. [Handoff](../research/FPA_HANDOFF.md).
 

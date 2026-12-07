@@ -1,4 +1,29 @@
-**Latest completed task —7 December2026:** [numerical-token specialization](reference/FPA_NIGHT_SPECIALIZATION_20261206.md),[French meeting brief](reference/FPA_SPECIALIZATION_MEETING_BRIEF_20261206.md).12-source prospective validation,full matrices and actual-cost boundary. [Handoff](research/FPA_HANDOFF.md). STOP for researcher review.
+<!-- RESULTS_AUDIT_START -->
+# Current audited global handoff -7 December2026
+
+[Full audit](reference/FPA_RESULTS_AUDIT_20261207.md),
+[GLOBAL current handoff](reference/FPA_GLOBAL_AUDITED_HANDOFF_20261207.md).
+User-authorized45min,start15:37:39UTC,deadline16:22:39UTC. Gram precision
+fix confirmed;640 real matrices recomputed,max2.88410e-9;334 decisions
+against historical fixed thresholds unchanged.545 offline tests pass156.33s,
+13 handout tests3.92s. Historical-source replay2312 pass; corrected-source
+31 strict divergences/2312,max3.393e-10,documented; power1152 pass.
+Full historical-null recalibration NOT run. Learned-centering term56-146x
+population covariance energy atN128 in the specified Gaussian alternatives.
+P12 shape indeterminate; known strong-dispersion niche retained. No Chronos
+inference,new Monte Carlo campaign,dependency or Git write. Evidence:
+result/results_audit_20261207T153739Z/,active_audit.json,REPRODUCE.md,
+failed attempts,final receipts,global ZIP. Exactly one next recommendation:
+30min abstract/outline,zero experiments,explicit researcher approval;
+falsifier requiring absence-of-shape or real transfer from Gaussian success.
+STOP. Older recommendations below are dated provenance, not run orders.
+<!-- RESULTS_AUDIT_END -->
+
+**Latest global handoff - 7 December 2026:** [ALL pending changes](reference/FPA_GLOBAL_UNPUSHED_HANDOFF_20261207.md), [power sizing](reference/FPA_SHAPE_POWER_SIZING_20261207.md), [French brief](reference/FPA_SHAPE_POWER_BRIEF_20261207.md). Both translation/shape and its authorized follow-up; no inference or Git writes. [Executive handoff](research/FPA_HANDOFF.md). Stop for researcher review.
+
+**Previous completed task - 7 December 2026:** [offline translation/shape](reference/FPA_TRANSLATION_SHAPE_20261207.md), [French one-page brief](reference/FPA_TRANSLATION_SHAPE_BRIEF_20261207.md). P12 residual indeterminate under empirical centering-noise controls; low power documented. No new Chronos paths. [Handoff](research/FPA_HANDOFF.md). STOP for researcher review.
+
+**Previous completed task —7 December2026:** [numerical-token specialization](reference/FPA_NIGHT_SPECIALIZATION_20261206.md),[French meeting brief](reference/FPA_SPECIALIZATION_MEETING_BRIEF_20261206.md).12-source prospective validation,full matrices and actual-cost boundary. [Handoff](research/FPA_HANDOFF.md). STOP for researcher review.
 
 **Previous completed task —6 December2026:** [prospective resolution replication](reference/FPA_PROSPECTIVE_REPLICATION_20261206.md),[French meeting brief](reference/FPA_REPLICATION_MEETING_BRIEF_20261206.md). Resolution:replicated_in_this_panel;full-target efficiency:indeterminate. 20 new IDs,16 reused for benchmark;434 offline tests. [Executive handoff](research/FPA_HANDOFF.md). STOP for researcher review;earlier reports remain provenance.
 

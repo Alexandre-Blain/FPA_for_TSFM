@@ -1,3 +1,16 @@
+## Result audit validation -7 December2026
+
+545 offline tests passed156.33s,no warnings. New Gaussian math checks and
+Gram cancellation regressions cover duplicates/large offsets.29 targeted
+kernel/math passed2.06s;13 handout tests passed3.92s (overlapping suites).
+Historical-source replay2312 pass; corrected-source31/2312 strict divergences
+retained; power1152 pass. No full-null recalibration claimed.
+[Audit](../docs/reference/FPA_RESULTS_AUDIT_20261207.md).
+
+Latest power-sizing validation: **538 offline tests pass in 194.97s**, without warnings. Six new mathematical checks and one integration check cover known covariance/margins, t5 moments, exact crossfit parity, seed separation, finite-MC rank/Bonferroni boundaries, quantile uncertainty and complete-only replay. After secondary-table export, **7 targeted tests pass in 7.59s**; after handout-priority maintenance, **13 handout tests pass in 4.79s**. The full suite precedes the secondary-table-only extension; repeated runs are not additional independent tests. [Report](../docs/reference/FPA_SHAPE_POWER_SIZING_20261207.md).
+
+Latest translation/shape validation: **531 offline tests pass in 82.56s**, without warnings. `chronos_fpa/unit/test_translation_shape.py` and `chronos_fpa/integration/test_translation_shape_pipeline.py` cover literal U/cross estimators, self-pairs, transforms, exact mixtures, train/evaluation separation, out-of-series prediction, known-law controls, degenerate inputs, raw-weight precision and residual full/group noise eligibility. No model download or inference. After documentation-priority maintenance, **13 handout tests pass separately in 6.30s**; receipts in the [report](../docs/reference/FPA_TRANSLATION_SHAPE_20261207.md). Earlier counts below remain historical.
+
 One subsequently added standalone boundary-export regression also passes;this is reported separately from the503-test full-suite run.
 
 Latest night-specialization validation:503 offline tests pass in201.34s. Exact numerical/energy DP,coarsening factors,U-stratum covariance,shared-reference correction,mixture/partial-batch/resume and safe matrix export are covered. [Report](../docs/reference/FPA_NIGHT_SPECIALIZATION_20261206.md). Earlier counts below are historical.

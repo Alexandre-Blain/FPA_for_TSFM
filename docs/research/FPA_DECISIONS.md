@@ -452,3 +452,74 @@ pause. The existing collection completed before the original deadline. A bounded
 45-minute closure window with zero new model draws is an operational interpretation
 of this resumption, not a researcher-approved new experiment. Original time records
 and cumulative scientific budgets are retained; overnight pause is reported separately.
+
+
+## 2026-12-07 — offline translation/shape sprint explicitly authorized
+
+The researcher submits `FPA_prompt_codex_translation_forme_5h.md` and says
+“go execute this prompt”. This authorizes its autonomous saved-path reanalysis,
+implementation, confirmed-bug corrections and regression tests, simulations,
+scientific report, French one-page brief and handout, within **five wall hours**.
+First verified start10:23:37UTC, deadline15:23:37UTC; the final30 minutes are
+reserved for validation/delivery. SGA is secondary, at most30 minutes.
+Priority: P12 full-q50 b0 translation and centering-noise calibration, then R20,
+shape/partition diagnostics; H1 optional. No Chronos inference, new collection,
+dependency changes or Git writes. Existing raw paths, partial outputs and
+historical reports remain preserved. New evidence and exact attachment:
+`result/translation_shape_20261207T102337Z/`. Numerical controls, block splits,
+implementation choices and results belong in its frozen protocol/receipts and
+the new report; these are not additional researcher decisions or adoption of
+a scientific conclusion. Earlier gates remain historical, not instructions to
+launch another campaign. Stop after the bounded delivery.
+
+
+## 2026-12-07 — researcher excludes Codex usage-limit downtime
+
+During the translation/shape mission, the researcher says “continue and don t
+take into acocunt in your time limit the down time due to codex usage limits”.
+This changes accounting for that mission's interruption; it does not authorize
+new inference, a new grid or another experiment. The conservative operational
+receipt `result/translation_shape_20261207T102337Z/usage_limit_pause_adjustment.json`
+continues charging all background computations through11:57:37.260118UTC and
+excludes only the subsequent verified idle interval until13:24:08UTC,
+5190.739882 seconds. The five-hour charged ceiling is unchanged; adjusted hard
+deadline16:50:07.739882UTC, final30min closure reserve retained. The original
+plan/deadline is preserved separately. Earlier completed scientific checkpoints
+are neither modified nor rerun merely because of this accounting adjustment.
+
+## 2026-12-07 — second user request to exclude usage-limit inactivity
+
+The researcher repeats the same instruction on continuation. The second
+operational receipt `result/translation_shape_20261207T102337Z/usage_limit_pause_adjustment_2.json`
+excludes 3380.297494 seconds, from 13:43:51.702506 to 14:40:12 UTC. Its start
+is the last written artifact plus a conservative 120-second inspection margin;
+no background jobs ran in that interval. Cumulative exclusion is 8571.037376
+seconds, adjusted deadline 17:46:28.037376 UTC. The five-hour charged ceiling,
+zero-model scope and stopping gate are unchanged. This records the user's
+accounting instruction, not adoption of a scientific conclusion or approval
+of a future experiment.
+
+## 2026-12-07 — researcher authorizes the 90-minute power-sizing follow-up
+
+The researcher says “lance la suite de 90min et fait un handout global a la
+fin des changements pas push”. This authorizes the previously recommended
+offline sizing experiment: two contexts selected by existing manifest order,
+N32/64/128, the already fixed graded alternatives, independent simulation
+nulls, energy and moment diagnostics. Start 14:56:28 UTC, hard stop 16:26:28
+UTC; operational final 20-minute reserve for validation/report/global handout.
+No new Chronos inference, model collection, dependency changes or Git writes.
+The existing worktree changes are inherited evidence and remain preserved.
+Output root: `result/shape_power_sizing_20261207T145628Z/`. No collection is
+authorized by a favorable power result; stop after delivery for researcher review.
+
+## 2026-12-07 — researcher authorizes a bounded 45-minute results audit
+
+The researcher says “parfait fait 45 min d'audit des resultats”. Start
+15:37:39 UTC, hard stop 16:22:39 UTC; operational final ten-minute delivery
+reserve. This authorizes review of the saved results, implementation and
+scientific claims, deterministic recomputation and relevant checks, an audit
+report and refreshed global handout. No new Chronos inference, Monte Carlo
+campaign, dependency change or Git write. Finalized roots and the 31 inherited
+pending paths are preserved. Any explanatory calculations are post-result
+audit evidence, not a prospectively validated new experiment or approval of
+the previous scientific conclusions. Root: `result/results_audit_20261207T153739Z/`.

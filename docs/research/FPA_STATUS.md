@@ -1,3 +1,84 @@
+<!-- RESULTS_AUDIT_START -->
+# Results audit COMPLETE -7 December2026
+
+[Full audit](../reference/FPA_RESULTS_AUDIT_20261207.md),
+[GLOBAL current handoff](../reference/FPA_GLOBAL_AUDITED_HANDOFF_20261207.md).
+User-authorized45min,start15:37:39UTC,deadline16:22:39UTC. Gram precision
+fix confirmed;640 real matrices recomputed,max2.88410e-9;334 decisions
+against historical fixed thresholds unchanged.545 offline tests pass156.33s,
+13 handout tests3.92s. Historical-source replay2312 pass; corrected-source
+31 strict divergences/2312,max3.393e-10,documented; power1152 pass.
+Full historical-null recalibration NOT run. Learned-centering term56-146x
+population covariance energy atN128 in the specified Gaussian alternatives.
+P12 shape indeterminate; known strong-dispersion niche retained. No Chronos
+inference,new Monte Carlo campaign,dependency or Git write. Evidence:
+result/results_audit_20261207T153739Z/,active_audit.json,REPRODUCE.md,
+failed attempts,final receipts,global ZIP. Exactly one next recommendation:
+30min abstract/outline,zero experiments,explicit researcher approval;
+falsifier requiring absence-of-shape or real transfer from Gaussian success.
+STOP. Older recommendations below are dated provenance, not run orders.
+<!-- RESULTS_AUDIT_END -->
+
+<!-- SHAPE_POWER_START -->
+# Dimensionnement de puissance — terminé, 7 décembre 2026
+
+Suite de 90 minutes explicitement autorisée par le chercheur. Départ
+14:56:28 UTC, plafond 16:26:28 UTC, réserve finale 20 minutes. Nouveau dossier
+`result/shape_power_sizing_20261207T145628Z/`; anciens résultats préservés.
+Deux premiers contextes du manifeste P12, N32/64/128, alternatives graduées
+déjà fixées. 199 nuls de calibration et 99 répétitions par scénario/cellule,
+soit **5352 expériences simulées terminées dans les six cellules**.
+À N128, puissance énergétique maximale 48,48 % et 24,24 %; aucune des douze
+alternatives/contexte n'atteint 80 %. La variance sous échelle 0,50 atteint
+100/96,97 % à N64 : spécialisation synthétique forte dispersion conservée.
+Covariance/t5 restent difficiles, pas de preuve d'absence de forme réelle.
+London N32 nul : 6/99 rejets; incertitude de calibration explicite, aucune
+garantie conditionnelle de 2,5 % revendiquée pour chaque seuil réalisé.
+538 tests offline passent; 7 tests ciblés et 13 du handout passent séparément.
+1152 contrôles numériques passent, écart maximal 9,95e-17. Zéro Chronos/Git/dépendance.
+[Rapport complet](../reference/FPA_SHAPE_POWER_SIZING_20261207.md),
+[note de réunion](../reference/FPA_SHAPE_POWER_BRIEF_20261207.md),
+[handoff GLOBAL](../reference/FPA_GLOBAL_UNPUSHED_HANDOFF_20261207.md).
+Le handout global couvre les 22 chemins hérités et toute cette suite; sources,
+snapshots, statuts exacts, commandes, coûts, préservation et ZIP vérifiés dans
+les reçus de clôture de la racine. Ancien ZIP conservé avant rafraîchissement.
+Seule recommandation non lancée : revue/rédaction 45min, zéro expérience;
+approbation explicite requise. Pas de nouvelle campagne autorisée.
+<!-- SHAPE_POWER_END -->
+
+<!-- TRANSLATION_SHAPE_START -->
+# Translation et forme — terminé,7 décembre2026; arrêt pour revue
+
+[Rapport complet](../reference/FPA_TRANSLATION_SHAPE_20261207.md),
+[note d'une page](../reference/FPA_TRANSLATION_SHAPE_BRIEF_20261207.md).
+P12 rétrospectif : B recentré/T brut1,948 %, sous les quantiles97,5 % des deux
+nuls empiriques2,173/2,235 %.0/12 séries passent les deux contrôles; faible
+puissance simulée documentée, pas de preuve d'absence de forme. R20 suggère
+un résidu sous seul nul poolé,4/20; pas une réplication prospective.
+AR sans gain global; famille flexible R20→P12 défavorable globalement mais
+7/12 améliorations ponctuelles et trois datasets favorables en moyenne;
+échec dominé par l'extrapolation d'un token londonien rare. Aucun réajustement
+du candidat après observation. London T000624/token2078 reste dans l'analyse.
+
+Résolution brute U K9 :21,64/86,45/94,81 % pour top/quantiles/DP; références
+croisées historiques préservées. Rétention de forme P12 suspendue au bruit.
+SGA :0/37 fenêtres communes,974 CSV vérifiés; aucun classement substitué.
+32 sources,166400 chemins réutilisés,24493 expériences simulées complètes,
+2312 contrôles de reproduction.531 tests offline passent en82,56s.
+Défaut du nouvel affichage de rétention corrigé en review_v2, v1 conservée;
+scores/verdict P12 inchangés. Aucun bug scientifique hérité confirmé.
+
+Racine `result/translation_shape_20261207T102337Z/`; `active_review.json` désigne
+la v2, protocole/splits/raw checksums/nuls/matrices/diagnostics et journaux
+reproductibles conservés.0 inférence Chronos, dépendance ou écriture Git.
+Plafond 5h, deux interruptions Codex excluent 8571,037376s d'inactivité;
+calculs de fond comptés, échéance ajustée 17:46:28,037376 UTC. Deux reçus de
+pause et plans précédents préservés. UTC/coûts/empreintes et préservation :
+`complete.json`, `delivery_verification.json`, `GIT_HANDOFF.md`.
+Une seule recommandation non lancée :90min de dimensionnement de puissance
+offline N32/64/128,0 modèle; gate d'approbation chercheur avant toute suite.
+<!-- TRANSLATION_SHAPE_END -->
+
 <!-- NIGHT_SPECIALIZATION_START -->
 # Night specialization COMPLETE — STOP for researcher review,7 December2026
 

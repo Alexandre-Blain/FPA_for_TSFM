@@ -1,3 +1,18 @@
+## Dated result-audit clarification -7 December2026
+
+Confirmed Gram cancellation repaired by direct differences for ambiguous
+pairs; signed U remains signed. Historical outputs not rewritten. Old-source
+parity, corrected-source sensitivity and full null recalibration are distinct;
+only first two completed here. For independent Gaussian centers learned onN,
+off-diagonal mean distance inflates bysqrt(1+1/N), within-token unchanged.
+Positive centering term is part of finite-N estimand, not a bug. Fixed-null
+known-law power is not uniform composite-null or real Chronos power.
+[Derivation and actual limits](../reference/FPA_RESULTS_AUDIT_20261207.md).
+
+## Dated offline variant - completed 7 December 2026
+
+The translation/shape reanalysis uses U diagonals without self-pairs, cross-fitted centers learned on independent blocks, exact token-before-group q50 mixtures and fitted whole-vector nulls. The authorized 90-minute follow-up sizes the same centered-U statistic and fixed moments under known Gaussian/scale/covariance/t5 laws, two manifest-order profiles, N32/64/128, independent calibration/evaluation seed scopes. Its finite-MC rank tests, conditional Wilson intervals and separate calibration quantile precision are not population inference or real-law validity guarantees. Historical V/cross definitions below remain unchanged. [Translation report](../reference/FPA_TRANSLATION_SHAPE_20261207.md), [power-sizing report](../reference/FPA_SHAPE_POWER_SIZING_20261207.md). Both tasks complete; no new run is authorized by this protocol.
+
 Dated variant — completed6 December2026 night specialization:exact numerical-token groups K3/5/9/17,primaryK9 strict22,2xN32 exhaustive prospective references12original IDs,q50,C512/H32,b0;exact group-mixture forcing and same-target/full-proxy cost estimates. Scope,pre-outcome freezes and technical cost amendment:[report](../reference/FPA_NIGHT_SPECIALIZATION_20261206.md). This authorizes no further run and changes no historical definition.
 
 ## Dated variant — completed prospective replication,6 December2026
