@@ -1,73 +1,70 @@
-# Global audited handoff - 7 December2026; STOP for review
+# Handoff — completed SGA / real-risk sprint, 7 December 2026
 
-[All pending changes](../reference/FPA_GLOBAL_AUDITED_HANDOFF_20261207.md),
-[full audit](../reference/FPA_RESULTS_AUDIT_20261207.md),
-[French brief](../reference/FPA_RESULTS_AUDIT_BRIEF_20261207.md),
-[power](../reference/FPA_SHAPE_POWER_SIZING_20261207.md),
-[translation/shape](../reference/FPA_TRANSLATION_SHAPE_20261207.md).
+[Full scientific report](../reference/FPA_SGA_RISK_NIGHT_20261207.md) and
+[French supervisor note](../reference/FPA_SGA_RISK_BRIEF_20261207.md).
 
-User authorized45min audit. Start15:37:39UTC, deadline16:22:39UTC, final10min
-reserve. Zero Chronos inference, new Monte Carlo campaign, dependencies or
-Git writes. Seed replays reuse previously executed draws. Historical reports
-and finalized outputs preserved; entry sources/previous ZIP saved separately.
+**Observed:** 64 new original-source IDs, four datasets ×16, zero technical
+exclusions; development80 train/32 validation, fixed N60 forecast shared by
+all methods, Chronos-T5-mini/q50/C512/H32/b0. Model/protocol and predictions
+hash-locked before observed prospective futures. FPA r_q alone AURC0.896540
+vs SGA0.977178: secondary predefined gain8.25%, conditional ICΔ
+[−0.16621;−0.00222],3/4 datasets favorable, without simultaneous multiplicity
+control. SGA reinforced35 graphs0.970231. Primary combo0.861999 versus
+validation-selected passive0.935994: gain7.91%, CI[−0.16285;+0.01172],2/4
+favorable: incremental benefit **not established**. SD alone0.856106;
+conventional baseline0.861254, neither selected anew after test. Matched
+FPA7/passive7 Δ−0.000986, CI[−0.005666;+0.002578]: intervention attribution
+not established. No equal-time end-to-end control: efficiency not established.
+Negative controls retained; no universal impossibility claim. Context niches
+remain suggested/hypotheses, not validated specialization.
 
-**Observed: confirmed numerical defect fixed.** Gram cancellation loses
-small distances for near vectors far from the origin. Ambiguous pairs now
-use bounded direct differences; two regressions added. All640 real matrices
-recomputed: maximum change2.88410e-9, maximum source raw B/T change5.623e-13.
-All334 decisions against fixed historical thresholds unchanged. Published
-conclusions stable at displayed precision. No Chronos decoder bug established.
+Model processes9008.918s (2.50h);230400 new trajectories. Test joint acquisition
+3054.743s,64 windows, until atomic finalization. Per-method measured-component
+reconstructions: SGA3.220s/60 paths, FPA17.926s/700, combo47.631s/1340,
+passive plugin2.039s/60; these are not independently timed deployments.
+Equal cost was not required for predictive success.
 
-**Observed: estimand and calibration limits.** AtN128, learned-centering term
-is56-146x population energy of the Gaussian covariance alternatives tested.
-Crossfit does not provide exact population centers; this is not another bug.
-Known-law power concerns two specified models, not uniform composite-null or
-real Chronos power. With199 calibration draws, conditional individual-null
-risk follows Beta(5,195), mean2.5%, central95% range[0.82;5.07]%. London6/99
-does not automatically contradict the rank theorem. No threshold retuning
-or real Chronos null-validity guarantee.
+Confirmed scalar cancellation defect fixed in new estimator and historical
+variance_components; regression added.320 historical windows/960 positions
+audited, B change≤1.10e−14, historical AURC unchanged. Old outputs preserved.
+Development acquisition v1 sources preserved; authoritative stable review v2
+and stronger passive HT/CV amendment frozen before calibration/test. No
+sampling-law or decoder-conditioning defect confirmed. First240s preparation
+timeout and600s legacy audit timeout retained; later checkpointed audit passes.
 
-**Previous results retained:** P12 centered/rawT1.948% below empirical
-2.173/2.235% thresholds, shape **indeterminate**, not absent. Raw U K9
-retention top/quantile/DP21.64/86.45/94.81%. Power sizing5352 known-model
-experiments, six cells N32/64/128; N128 energy at most48.48/24.24% across
-two contexts. **Observed specialization:** scale0.50 variance100/96.97% atN64.
-Real transfer remains **hypothesis**. Covariance/tail avenues remain open.
-No forecast or equal-cost efficiency improvement demonstrated.
+**Validation:**567 offline tests pass273.73s,5 Windows publication-retry warnings.
+13 overlapping handout tests pass3.50s after priority maintenance.14 historical
+metric checks and4 author SGA fixtures reproduce;456 compact reproduction
+checks,16 numerical refits, independent metrics/eight paired-bootstrap CIs,
+max error1.06e−16. One failed test command used wrong path (zero tests), corrected.
 
-**Validation:545 offline tests pass156.33s**, no warnings.29 targeted
-kernel/math tests2.06s;13 handout tests3.92s, overlapping executions.
-Historical-source replay2312 pass,max1.78e-15. Corrected-source replay
-31/2312 exceed unchanged strict tolerance,max3.39e-10, preserved as
-divergences. Corrected power replay1152 pass,max9.95e-17. All historical
-null draws have NOT been recalibrated.
+Root result/sga_risk_night_20261207T182651Z/ contains authorized_prompt.md,
+manifest.json and original versions, execution_versions.json, source snapshots,
+inventory_receipt.json, cohorts/seed audit, finalized calibration/locked_predictions/
+evaluation/compact_exports/reproduction, raw acquisitions locally, review_assets,
+attempts, REPRODUCE.md, preservation_exit.json and time_ledger.json. Start
+2026-12-07T18:26:51UTC; model5h/active2h30/charged-wall8h/closure30min/2GiB
+ceilings respected per final ledger. User usage-limit instruction excludes only
+1360.945s verified fully idle; all background work charged. Final closure
+timestamp/units/bytes are in complete.json and delivery_verification.json.
+Historical99772-file size/ns-mtime audit and checkpoint SHA checks preserved;
+not a whole-byte rehash of all historical4GB. One checkpoint/policy/horizon,
+fixed calendar anchor, correlated-channel risk and unknown pretraining exposure;
+bootstrap conditions on fixed learned models/selection and fixed datasets.
 
-Root: result/results_audit_20261207T153739Z/.
+**Git:** main, pre-user-commit HEAD
+`e80c95655a51ba2646056ca51bbc0b43c8454f83`; clean entry/index. Codex edits only
+the worktree, never stages/commits/pushes. Exact `git status --short`, every
+changed/new path and reason, selective proposed staging commands and commit
+message are in [GIT_HANDOFF](../../result/sga_risk_night_20261207T182651Z/GIT_HANDOFF.md).
+New commit SHA unknown until researcher commits. Keep result/, raw datasets,
+checkpoints, docs/chatgpt-handout/ and ZIPs ignored; review private material.
+[Global reproducible ZIP](../../result/sga_risk_night_20261207T182651Z/GLOBAL_SGA_RISK_HANDOFF_20261207.zip),
+[official handout ZIP](../chatgpt-handout.zip); hashes/CRC/source checks in
+global_package_receipt.json and delivery_verification.json.
 
-- Active: active_audit.json, saved_result_checks_v3/, gaussian_expectations/,
-  calibration_risk/;640 matrices,80 literal subsets,320 scores,378 power rows.
-- Replays: historical_kernel_replay/,translation_seed_replay/,power_seed_replay/;
-  failed attempts and strict divergences preserved, not labeled passing.
-- Reproduction/resources: REPRODUCE.md,attempts/,sprint_plan.json,
-  time_ledger.json,preservation_exit_receipt.json,delivery_verification.json,
-  complete.json record actual final UTC, counts, costs and limits.
-- Global: GIT_HANDOFF.md,pending_files.csv,patch,source_delivery/,
-  GLOBAL_UNPUSHED_HANDOFF.zip. Official docs/chatgpt-handout.zip includes
-  all three iterations and704 previous matrices, no raw trajectories/models.
-
-Document freeze16:03UTC, about25.4min elapsed; actual closure in final receipts.
-No usage-limit downtime this audit.98977 historical files checked by size/ns
-mtime; entry sources by SHA256, not a whole-byte rehash of all raw data.
-
-Git **main**, pre-user-commit HEAD
-**5612efb6812bdd9ccceeb375cd356e75d828f05e**. Entry31 inherited dirty paths;
-exit37 paths,11 tracked modifications/26 new files,no deletions. Exact status,
-every reason/provenance and selective staging proposals in GIT_HANDOFF.md.
-Index unchanged; no Git writes. New SHA unknown until researcher commits.
-Keep results,datasets,checkpoints,environments,ZIPs and generated handout
-copies ignored. A source commit is not a scientific data backup.
-
-**Exactly one unlaunched recommendation:**30min abstract/Paper1 outline,
-zero models/experiments. Falsifier:central argument requires absence of shape
-or real-law validation from Gaussian-only success. Explicit researcher
-approval before this step; no collection or next campaign auto-launched.
+**Exactly one next bounded recommendation, NOT launched:**90min offline on
+historical80/32 only, zero inference, compact FPA residual correction with
+source crossfit and matched passive capacity. Falsifier: validation AURC gain
+<5% or unfavorable majority of predefined source folds. Explicit new researcher
+authorization required. STOP at delivery; no next campaign automatically.

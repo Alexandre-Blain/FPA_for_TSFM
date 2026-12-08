@@ -523,3 +523,30 @@ campaign, dependency change or Git write. Finalized roots and the 31 inherited
 pending paths are preserved. Any explanatory calculations are post-result
 audit evidence, not a prospectively validated new experiment or approval of
 the previous scientific conclusions. Root: `result/results_audit_20261207T153739Z/`.
+
+
+## 2026-12-07 - researcher authorizes performance-first SGA/real-risk sprint
+
+The researcher explicitly authorizes full execution of
+FPA_prompt_codex_SGA_risk_night_performance_first.md, including new pinned
+local Chronos inference, development, confirmed bug fixes, small raw-loss
+risk calibrators and tests, without intermediate validation. Start18:26:51UTC,
+strict wall ceiling8h (2026-12-08T02:26:51UTC), cumulative model ceiling5h,
+active development/analysis/tests2h30, final30min closure, new artifacts2GiB.
+No dependencies/downloads/cloud/new model/training or Git writes. Predictive
+performance is primary without equal-cost success condition; intervention
+attribution and efficiency remain separate verdicts. Historic data/reports
+preserved. One bounded campaign only; no automatic follow-up. Root:
+result/sga_risk_night_20261207T182651Z/. Implementation/protocol choices are
+logged there, not invented researcher approvals of scientific conclusions.
+
+## 2026-12-07 — researcher excludes Codex usage-limit downtime
+
+The researcher explicitly says “continue sans tenir compte du downtime à cause
+de la limite d'usage Codex.” This changes only the charged wall accounting:
+background inference/analysis remains charged and original model/active/size
+ceilings remain. Resume clock21:40:54UTC; completed scientific pipeline
+21:16:13UTC plus conservative120s boundary gives1360.945s verified idle
+excluded. Original and amended sprint plans, timestamp evidence and receipt
+are retained in result/sga_risk_night_20261207T182651Z/. No approval of a
+scientific conclusion or additional campaign is inferred from this instruction.

@@ -1,3 +1,13 @@
+## Dated authorized sprint -7 December2026
+
+For the bounded SGA/real-risk mission, the researcher explicitly prioritizes
+predictive potential BEFORE equal-cost optimization. A robust gain at higher
+cost can support incremental prediction while intervention attribution and
+efficiency remain independent unproven claims. Strict8h/model5h/active2h30
+budgets and final30min closure remain. This is a scoped researcher directive,
+not authorization for other campaigns or proof of a positive result.
+Earlier cost-comparable framing below remains dated provenance.
+
 # Objectif scientifique
 
 **Question de Paper 1, cadrage exploratoire du24 novembre2026 :** l'exploration

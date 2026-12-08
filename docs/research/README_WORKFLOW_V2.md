@@ -1,3 +1,15 @@
+<!-- SGA_RISK_NIGHT_NAV -->
+# Latest completed campaign: SGA and real-risk prediction
+
+[Scientific report](../reference/FPA_SGA_RISK_NIGHT_20261207.md), [French one-page brief](../reference/FPA_SGA_RISK_BRIEF_20261207.md).
+64 new sources/four datasets; FPA alone beats SGA in a predefined secondary
+contrast, primary incremental gain beyond passive controls remains unestablished.
+No intervention-attribution or efficiency claim.567 offline tests pass;456
+compact reproduction checks. [Executive handoff](FPA_HANDOFF.md).
+STOP for researcher review; no automatic follow-up. Previous dated reports
+below preserve historical findings and are not current execution instructions.
+<!-- SGA_RISK_NIGHT_NAV_END -->
+
 <!-- RESULTS_AUDIT_START -->
 # Current completed results audit -7 December2026
 

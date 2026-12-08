@@ -1,3 +1,15 @@
+## 7 December task-risk benchmark
+
+Plain modules analysis/chronos_task_risk.py and chronos_task_risk_review.py
+implement raw task-loss mixtures, independent-block signed variance, passive
+HT/CV and compact ridge calibration. prepare_chronos_task_risk.py freezes
+source-separated contexts; collect_chronos_task_risk.py acquires exact K5
+mixtures and matched natural paths; its costed wrapper measures finalized
+joint windows. analyze/evaluate/export/plot/reproduce_chronos_task_risk.py
+separate locking, target reveal, compact review and offline reproduction.
+The methodological scalar moment fix has a regression and320-window impact
+audit. No package/dependency change. [Report](FPA_SGA_RISK_NIGHT_20261207.md).
+
 ## 7 December result audit
 
 Plain analysis/chronos_gaussian_audit.py computes deterministic Gaussian RMS expectations and exact calibration risk. scripts/viz/audit_chronos_results.py independently checks saved energy/power rows and recomputes real matrices with the corrected kernel. Unit test_gaussian_audit.py and two added translation-shape regressions remain offline. [Full audit](FPA_RESULTS_AUDIT_20261207.md).

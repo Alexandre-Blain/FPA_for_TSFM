@@ -1,3 +1,16 @@
+## SGA / real-risk benchmark validation — 7 December 2026
+
+567 offline tests passed in273.73s,5 Windows atomic-directory retry warnings.
+New task-risk unit/review/integration checks cover exact task losses, signed
+cross-block variance, stable large-offset arithmetic, passive missing-stratum
+HT/CV, raw-risk train-only calibration, target-column invariance, tied curves,
+cost sharing and immutable prediction hashes. The historical methodological
+variance fix has its own regression.13 handout tests separately pass3.50s
+after document-priority maintenance; these overlap, not580 distinct tests.
+456 actual compact-result checks reproduce16 models and all predefined CIs;
+this is an artifact replay, separate from the offline test count.
+[Full report](../docs/reference/FPA_SGA_RISK_NIGHT_20261207.md).
+
 ## Result audit validation -7 December2026
 
 545 offline tests passed156.33s,no warnings. New Gaussian math checks and

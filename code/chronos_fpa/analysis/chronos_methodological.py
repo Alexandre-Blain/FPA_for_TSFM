@@ -30,9 +30,12 @@ def variance_components(blocks, weights):
     m1 = np.array([a.mean() for a, _ in arrays]); m2 = np.array([a.mean() for _, a in arrays])
     pooled = [np.concatenate(pair) for pair in arrays]
     within = sum(v * a.var(ddof=1) for v, a in zip(w, pooled))
-    between = float(w @ (m1*m2) - (w @ m1)*(w @ m2))
+    # Remove arbitrary large origins before products; the covariance is unchanged.
+    d1,d2=m1-m1[0],m2-m2[0]
+    between = float(w @ (d1*d2) - (w @ d1)*(w @ d2))
     naive_means = np.array([a.mean() for a in pooled])
-    naive = float(w @ naive_means**2 - (w @ naive_means)**2)
+    delta=naive_means-naive_means[0]
+    naive = float(w @ delta**2 - (w @ delta)**2)
     bias = float(sum(v*(1-v)*a.var(ddof=1)/len(a) for v, a in zip(w, pooled)))
     return {'between': between, 'within': float(within), 'total': between+float(within),
             'between_plugin': naive, 'between_plugin_corrected': naive-bias}

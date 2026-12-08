@@ -16,6 +16,12 @@ def test_between_within_known_deterministic_groups():
     assert d['total']==pytest.approx(.75)
 
 
+def test_large_common_level_does_not_cancel_between_variance():
+    d=variance_components([([1e8,1e8],[1e8,1e8]),([1e8+1,1e8+1],[1e8+1,1e8+1])],[.5,.5])
+    assert d['between']==.25
+    assert d['between_plugin']==.25
+
+
 def test_cross_block_between_is_unbiased_by_exact_enumeration():
     # Two equal-weight identical Bernoulli laws: true between variance is 0.
     # Enumerate four independent N2 blocks (256 equally probable outcomes).

@@ -1,3 +1,38 @@
+# Completed SGA / real-risk campaign — 7 December 2026
+
+[Full scientific report](../docs/reference/FPA_SGA_RISK_NIGHT_20261207.md),
+[French supervisor note](../docs/reference/FPA_SGA_RISK_BRIEF_20261207.md).
+64 new original-source IDs, four datasets ×16, no technical exclusions;
+80 train/32 validation, common fixed natural-N60 forecast, C512/H32/q50/b0.
+FPA alone AURC0.896540 vs SGA0.977178 (secondary predefined gain8.25%,
+conditional CIΔ[−0.16621;−0.00222], not simultaneous). Primary combo0.861999
+vs validation-selected passive0.935994: gain7.91%, CI[−0.16285;+0.01172],
+only2/4 datasets favorable: incremental value NOT established. Matched7-feature
+700-path FPA/passive Δ−0.000986, CI crosses0: intervention attribution NOT
+established. Natural SD alone0.856106; no new candidate chosen after test.
+No equal-time control: efficiency NOT established. Negative/near-null controls
+are retained; no universal impossibility claim.
+
+Model processes9008.918s (2.50h),230400 new paths, limits5h model/2h30 active/
+8h charged wall/30min closure/2GiB. User usage-limit downtime instruction:
+only1360.945s verified fully idle excluded; background work remains charged.
+Start18:26:51UTC; final timing and preservation receipts in
+result/sga_risk_night_20261207T182651Z/. No installations/downloads/Git writes.
+567 offline tests pass273.73s,5 Windows atomic-publication retry warnings;
+13 overlapping handout tests pass3.50s after priority maintenance.456 compact
+reproduction checks,16 numerical refits, independent metrics/eight bootstrap
+CIs, max error1.06e−16. Stable scalar variance bug fixed;320 historical windows/
+960 positions audited, max B change1.10e−14, historical AURC unchanged.
+Entry clean main e80c95655a51ba2646056ca51bbc0b43c8454f83. New commit SHA
+unknown until researcher commits. Exact working-tree paths/reasons/selective
+staging proposals are in the root GIT_HANDOFF.md. Raw/checkpoints/ZIP ignored.
+
+STOP after delivery. Exactly one proposed next bounded task, NOT launched:
+90min offline residual-risk calibration on historical80/32, zero inference,
+source crossfit and matched passive capacity. Falsifier: validation gain<5%
+or unfavorable majority of predefined source folds. Explicit new researcher
+authorization required. Older task gates below are dated provenance.
+
 <!-- RESULTS_AUDIT_START -->
 # Authorized45min results audit COMPLETE -7 December2026
 
