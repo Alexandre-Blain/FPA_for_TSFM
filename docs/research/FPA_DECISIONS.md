@@ -550,3 +550,32 @@ ceilings remain. Resume clock21:40:54UTC; completed scientific pipeline
 excluded. Original and amended sprint plans, timestamp evidence and receipt
 are retained in result/sga_risk_night_20261207T182651Z/. No approval of a
 scientific conclusion or additional campaign is inferred from this instruction.
+
+
+## 2026-12-08 — researcher authorizes bounded SGA publication audit
+
+The researcher asks whether SGA reproduced the paper's original numbers,
+why Traffic is worse than random locally and better in the preprint, and
+explicitly permits tests and consultation within two hours total. Start
+10:34:09UTC, hard deadline12:34:09UTC,20min delivery reserve. A later
+“continue” resumes this same bounded task; no new downtime extension is
+inferred. Historical artifacts and researcher-only Git ownership persist.
+Root result/sga_paper_audit_20261208T103409Z/. Operational choices, including
+the outcome-blind native H24 local-model bridge and runtime FP32 amendment,
+are agent decisions within these tests, recorded in frozen manifests; they
+are not researcher approvals of their scientific conclusions. No automatic
+follow-up, new dependencies/downloaded model or dataset/cloud/training.
+
+
+## 2026-12-08 — researcher authorizes fast complete-dataset SGA validation
+
+After discussing the missing benchmark check, the researcher says “ok do it
+try to do it fast”. This authorizes the bounded validation, not a promised
+positive result. Operational choices by Codex:60min wall from12:18:43UTC,
+model≤30min, all5already-local AustralianElectricity sources, original
+Chronos/SGA functions, primaryseed455555 plus two frozen sensitivities,
+explicit adapters and no dependency/dataset/weight installation or Git write.
+The researcher subsequently suggests that prepublication results may have
+been selected. This is recorded as a hypothesis, not an established fact or
+authorization to select our own favorable results. Root:
+result/sga_validation_20261208T121843Z/. No next campaign is authorized.

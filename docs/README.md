@@ -1,3 +1,24 @@
+<!-- SGA_VALIDATION_20261208 -->
+# Latest completed validation — full Australian Electricity
+
+[Scientific report](reference/FPA_SGA_VALIDATION_20261208.md).
+Original-source pipeline checked on all5series; primaryNE1.476 versus paper
+1.180±.591, fixed sensitivities1.440/1.167. Primary proximity gate fails;
+no best-seed selection, no full-paper validation claimed.32offline tests pass.
+[Current handoff](research/FPA_HANDOFF.md). Traffic gap remains unresolved.
+STOP for researcher review; dated sections below preserve provenance.
+
+<!-- SGA_PAPER_AUDIT_20261208 -->
+# Latest completed audit — SGA paper reproduction, 8 December 2026
+
+[Full scientific audit](reference/FPA_SGA_PAPER_AUDIT_20261208.md),
+[French supervisor note](reference/FPA_SGA_PAPER_AUDIT_BRIEF_20261208.md).
+No prior full-paper replication; authentic code/replay checks pass, but
+new all861Traffic lastH24 NE1.695 contradicts reported0.706 under an
+approximate environment. Cause remains unresolved; panel16 alone insufficient.
+578offline tests pass. [Current handoff](research/FPA_HANDOFF.md).
+STOP for researcher review; dated results below remain historical provenance.
+
 <!-- SGA_RISK_NIGHT_NAV -->
 # Latest completed campaign: SGA and real-risk prediction
 

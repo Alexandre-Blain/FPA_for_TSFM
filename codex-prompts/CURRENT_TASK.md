@@ -1,3 +1,42 @@
+<!-- SGA_VALIDATION_20261208 -->
+# Completed fast original-source SGA validation — 8 December2026
+
+Researcher said “ok do it try to do it fast” for the missing paper validation.
+Operational60min ceiling,12:18:43–13:18:43UTC, model≤30min; no unbounded run.
+All5AustralianElectricity series, fixed3seeds, originalChronos/SGA functions.
+PrimaryNE1.476309 versus paper1.180±.591; .10proximity gate fails.
+Sensitivity1.439834/1.167142 both reported without selection.32offline checks
+pass; publication error recovered without redraw, regression added.
+[Report](../docs/reference/FPA_SGA_VALIDATION_20261208.md).
+Traffic remains unresolved; no author selection allegation established.
+STOP. Exactly one suggested next task, NOT launched:45min FRED-MD complete,
+model≤15min after feasibility gate, two fixedseeds, |primaryNE−.380|≤.10
+descriptive threshold. Explicit new authorization must cover its dataset
+download, absent locally. Older gates below are dated provenance.
+
+<!-- SGA_PAPER_AUDIT_20261208 -->
+# Completed bounded SGA paper / Traffic audit — 8 December 2026
+
+Matched BF16 precision diagnostic, same16/seed/batch1: NE1.882997 vs FP32
+1.854811; the tested dtype change does not restore better-than-random ranking.
+Independent native metrics reproduce12rows/60cells, max9.992e−15.
+Offline2×2 equation/code definition grid on all861 yields NE1.695–1.852;
+none restores better-than-random performance; all cells retained, no selection.
+
+Researcher-authorized two hours total,10:34:09UTC–12:34:09UTC maximum;
+quota pause included. No next stage automatically authorized.
+[Full audit](../docs/reference/FPA_SGA_PAPER_AUDIT_20261208.md),
+[brief](../docs/reference/FPA_SGA_PAPER_AUDIT_BRIEF_20261208.md).
+578offline tests pass; independent SGA code and authentic-path replay pass.
+No prior benchmark reproduction existed. New861nativeH24 NE1.695276,
+old16intersection1.854811, paper0.706; discrepancy remains unresolved.
+No confirmed SGA bug. All862Traffic source IDs examined and unavailable as
+future fresh-source holdout. Main HEAD23759535e477a993ea1773ad7d0142bd85e17fe7;
+no Git writes. Local raw checkpoints/results/ZIP remain ignored.
+One suggested next task, NOT launched:60min batch/RNG diagnostic on first128
+author-order sources, same FP32, model≤30min after measured feasibility gate;
+fixed median20losses, falsifier batch64NE≥1. Explicit new approval required. Older gates below are dated provenance.
+
 # Completed SGA / real-risk campaign — 7 December 2026
 
 [Full scientific report](../docs/reference/FPA_SGA_RISK_NIGHT_20261207.md),

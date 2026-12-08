@@ -1,70 +1,64 @@
-# Handoff — completed SGA / real-risk sprint, 7 December 2026
+# Handoff — fast complete-dataset SGA validation, 8 December2026
 
-[Full scientific report](../reference/FPA_SGA_RISK_NIGHT_20261207.md) and
-[French supervisor note](../reference/FPA_SGA_RISK_BRIEF_20261207.md).
+[Full report](../reference/FPA_SGA_VALIDATION_20261208.md).
+Researcher requested fast missing paper validation; operational60min cap
+12:18:43–13:18:43UTC, model≤30min, science stop13:03:43UTC. No extension.
 
-**Observed:** 64 new original-source IDs, four datasets ×16, zero technical
-exclusions; development80 train/32 validation, fixed N60 forecast shared by
-all methods, Chronos-T5-mini/q50/C512/H32/b0. Model/protocol and predictions
-hash-locked before observed prospective futures. FPA r_q alone AURC0.896540
-vs SGA0.977178: secondary predefined gain8.25%, conditional ICΔ
-[−0.16621;−0.00222],3/4 datasets favorable, without simultaneous multiplicity
-control. SGA reinforced35 graphs0.970231. Primary combo0.861999 versus
-validation-selected passive0.935994: gain7.91%, CI[−0.16285;+0.01172],2/4
-favorable: incremental benefit **not established**. SD alone0.856106;
-conventional baseline0.861254, neither selected anew after test. Matched
-FPA7/passive7 Δ−0.000986, CI[−0.005666;+0.002578]: intervention attribution
-not established. No equal-time end-to-end control: efficiency not established.
-Negative controls retained; no universal impossibility claim. Context niches
-remain suggested/hypotheses, not validated specialization.
+**Observed:** all5AustralianElectricity sources, C512/H48/N20, BF16CPU,
+onebatch5, original Chronos2.2.2 tokenizer/point-pipeline/model and author
+SGA generation/graph/estimator/NEAURC/bootstrap function bodies. Primaryseed
+455555 NE1.476309 versus paper1.180±.591source-std; sensitivities455556/7
+1.439834/1.167142. Same worse-than-random direction; primary predefined
+|NEdifference|≤.10 criterion FAILS (.296309). Do not select thirdseed to call
+success. Five source-series across three seeds are not15independent series.
+No exact original-environment or full published-benchmark reproduction claim.
 
-Model processes9008.918s (2.50h);230400 new trajectories. Test joint acquisition
-3054.743s,64 windows, until atomic finalization. Per-method measured-component
-reconstructions: SGA3.220s/60 paths, FPA17.926s/700, combo47.631s/1340,
-passive plugin2.039s/60; these are not independently timed deployments.
-Equal cost was not required for predictive success.
+Original/local tokens/masks/scales and numeric decode match exactly on the
+5contexts/300uncertainty trajectories. Independent12metricrows,15graphs,
+14400entropies reproduce to rounding.32targeted offline tests pass;
+8newartifact-contained source/atomicity checks,11existing SGA,13handout.
+Prior full suite578 remains historical and was not rerun. Actual original
+GluonTS finite-data stats are used, with source-bootstrap degenerateNE=0
+and trimming0.05–0.95 preserved. Full processedBF16 logits stored losslessly
+asfloat32; unprocessed logits/activations not captured. EOS support exists
+at some positions but no special token emitted; native/q50 global-law parity
+not claimed. Both author passes actually executed, their tokens coincide.
 
-Confirmed scalar cancellation defect fixed in new estimator and historical
-variance_components; regression added.320 historical windows/960 positions
-audited, B change≤1.10e−14, historical AURC unchanged. Old outputs preserved.
-Development acquisition v1 sources preserved; authoritative stable review v2
-and stronger passive HT/CV amendment frozen before calibration/test. No
-sampling-law or decoder-conditioning defect confirmed. First240s preparation
-timeout and600s legacy audit timeout retained; later checkpointed audit passes.
+600generation-compute paths include coupled repeated pools, not600independent
+draws. First attempt wrote200paths but failed cross-parent atomic publication;
+raw complete snapshot recovered by copying/checking allSHA, no redraw.
+Corrected resume adds only400paths. A regression now checks actual seed
+workspace publication and byte-preserving resume. Versionsv1/v2, analysisv3
+and finalsource snapshot preserved. All attempts kept; total process/wall
+times and bytes are in final ledger and complete.json.
 
-**Validation:**567 offline tests pass273.73s,5 Windows publication-retry warnings.
-13 overlapping handout tests pass3.50s after priority maintenance.14 historical
-metric checks and4 author SGA fixtures reproduce;456 compact reproduction
-checks,16 numerical refits, independent metrics/eight paired-bootstrap CIs,
-max error1.06e−16. One failed test command used wrong path (zero tests), corrected.
+**Suggested:** sampling contributes to variability on this tiny panel.
+**Hypothesis only:** author result selection. Preprint status is not evidence,
+and the paper publishes this dataset's failure against random. No accusation
+or best-seed selection follows. Paper absoluteMASE unavailable; reported
+relative errors do not establish original forecast-quality parity. Remaining
+differences: CPU/current Torch+Transformers, original data/weight revisions
+unknown, config/DTW/serialization adapters and partial GluonTSstats execution.
+No package installed, weight/dataset downloaded, training/cloud or Git write.
 
-Root result/sga_risk_night_20261207T182651Z/ contains authorized_prompt.md,
-manifest.json and original versions, execution_versions.json, source snapshots,
-inventory_receipt.json, cohorts/seed audit, finalized calibration/locked_predictions/
-evaluation/compact_exports/reproduction, raw acquisitions locally, review_assets,
-attempts, REPRODUCE.md, preservation_exit.json and time_ledger.json. Start
-2026-12-07T18:26:51UTC; model5h/active2h30/charged-wall8h/closure30min/2GiB
-ceilings respected per final ledger. User usage-limit instruction excludes only
-1360.945s verified fully idle; all background work charged. Final closure
-timestamp/units/bytes are in complete.json and delivery_verification.json.
-Historical99772-file size/ns-mtime audit and checkpoint SHA checks preserved;
-not a whole-byte rehash of all historical4GB. One checkpoint/policy/horizon,
-fixed calendar anchor, correlated-channel risk and unknown pretraining exposure;
-bootstrap conditions on fixed learned models/selection and fixed datasets.
+Traffic861H24 NE1.695 versus published.706 remains unresolved. Old FPA gain
+is local-protocol evidence, not superiority over a replicated published SGA.
+Prior raw data and scientific reports preserved; all5IDs registered as
+exposed in cohort.json. New root result/sga_validation_20261208T121843Z/
+contains mission/cohort/references/versions, raw finalized collection, target
+lock/evaluation, independent review, tests, attempts, REPRODUCE and receipts.
+[Global handout](../chatgpt-handout.zip). Compact ZIP excludes raw model/data.
 
 **Git:** main, pre-user-commit HEAD
-`e80c95655a51ba2646056ca51bbc0b43c8454f83`; clean entry/index. Codex edits only
-the worktree, never stages/commits/pushes. Exact `git status --short`, every
-changed/new path and reason, selective proposed staging commands and commit
-message are in [GIT_HANDOFF](../../result/sga_risk_night_20261207T182651Z/GIT_HANDOFF.md).
-New commit SHA unknown until researcher commits. Keep result/, raw datasets,
-checkpoints, docs/chatgpt-handout/ and ZIPs ignored; review private material.
-[Global reproducible ZIP](../../result/sga_risk_night_20261207T182651Z/GLOBAL_SGA_RISK_HANDOFF_20261207.zip),
-[official handout ZIP](../chatgpt-handout.zip); hashes/CRC/source checks in
-global_package_receipt.json and delivery_verification.json.
+23759535e477a993ea1773ad7d0142bd85e17fe7.18dirty/new paths inherited;
+index untouched. Exact current status, per-path reasons, inherited versus
+new changes and selective commands in [GIT_HANDOFF](../../result/sga_validation_20261208T121843Z/GIT_HANDOFF.md).
+No staging/commit/push; future commitSHA unknown until researcher commits.
+Keep result/, raw datasets, checkpoints, weights and generated handout/ZIPs
+ignored. Earlier global package and canonical audit report remain intact.
 
-**Exactly one next bounded recommendation, NOT launched:**90min offline on
-historical80/32 only, zero inference, compact FPA residual correction with
-source crossfit and matched passive capacity. Falsifier: validation AURC gain
-<5% or unfavorable majority of predefined source folds. Explicit new researcher
-authorization required. STOP at delivery; no next campaign automatically.
+**Exactly one next bounded recommendation, NOT launched:**45min complete
+FRED-MD replication, model≤15min after measured feasibility. Freeze two seeds
+and descriptive |primaryNE−.380|≤.10 before results; larger discrepancy or
+wrong direction falsifies proximity. Requires explicit new approval including
+the absent dataset's download. No automatic follow-up. STOP at delivery.

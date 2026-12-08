@@ -1,3 +1,28 @@
+<!-- SGA_VALIDATION_20261208 -->
+## Complete-dataset original-source validation
+
+32targeted offline tests pass in10.20s (JUnit suite8.91s):8in the finalized run's
+test_original_pipeline.py,11existing SGA unit tests and13handout tests.
+The8source-reference tests require the archived source text in that run,
+never downloaded weights or network calls. They check tokenizer/decode over
+all4096IDs, missing/zero contexts, known entropy, seed offsets, original
+decoder-start/min-length behavior, masked MASE, degenerate losses and atomic
+seed publication/resume. These tests are separate from the prior578-test full
+suite, which was not rerun here. [Report](../docs/reference/FPA_SGA_VALIDATION_20261208.md).
+
+<!-- SGA_PAPER_AUDIT_20261208 -->
+## SGA publication audit validation — 8 December 2026
+
+578offline tests pass143.76s,1Windows atomic-publication retry warning;
+13overlapping handout tests subsequently pass5.07s. New test_sga_audit.py
+covers literal trapezoid/discrete rank weights, oracle/random normalization,
+ties, seeded permutations/bootstrap and invalid inputs. test_sga_bridge.py
+covers decoder-start alignment, native/strict EOS gate, authentic entropy,
+seeding, missing targets and atomic pilot reuse/cost accounting with fake
+models only. No pretrained downloads or model inference in pytest.
+Actual3840path replay and861source generation are separate run artifacts.
+[Report](../docs/reference/FPA_SGA_PAPER_AUDIT_20261208.md).
+
 ## SGA / real-risk benchmark validation — 7 December 2026
 
 567 offline tests passed in273.73s,5 Windows atomic-directory retry warnings.

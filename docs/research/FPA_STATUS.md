@@ -1,3 +1,52 @@
+<!-- SGA_VALIDATION_20261208 -->
+# Fast complete-dataset SGA validation — 8 December 2026
+
+AustralianElectricity all5series, C512/H48/N20, BF16CPU, onebatch5,
+original Chronos2.2.2/SGA function bodies. Fixed seeds455555/6/7 give
+NE1.476309/1.439834/1.167142 versus published1.180±.591source-std.
+Primary proximity threshold|difference|≤.10 FAILS (.296309); same direction
+relative to random1, but5sources and a favorable secondary seed do not
+establish benchmark reproduction. Original/local tokenizer/decoder parity
+exact;12metricrows/15graphs/14400entropies independently checked.
+32targeted offline tests pass; no complete suite rerun in this iteration.
+600generation-compute paths,200first-stage recovered without redraw after
+publication-parent error,400new in resume. Full runtime/bytes in final ledger.
+No FPA optimization, dataset/weight download, dependency install or Git write.
+Root result/sga_validation_20261208T121843Z/;60min operational wall cap,
+12:18:43–13:18:43UTC, model≤30min. Traffic discrepancy remains unresolved;
+selection/cherry-picking by authors is an unproved hypothesis.
+[Full validation](../reference/FPA_SGA_VALIDATION_20261208.md).
+STOP; older dated sections below are historical provenance.
+
+<!-- SGA_PAPER_AUDIT_20261208 -->
+# Audit SGA / publication / Traffic — 8 December 2026
+
+Matched BF16 precision diagnostic, same16/seed/batch1: NE1.882997 vs FP32
+1.854811; the tested dtype change does not restore better-than-random ranking.
+Independent native metrics reproduce12rows/60cells, max9.992e−15.
+Offline2×2 equation/code definition grid on all861 yields NE1.695–1.852;
+none restores better-than-random performance; all cells retained, no selection.
+
+**Observed:** no prior published-benchmark reproduction; old four fixtures
+were graph checks. Independent author-code audit192realgraphs/64sources,
+586syntheticchecks; max score error5.684e−14. Replay64×60H32paths,
+122880cells: exact entropy/SGA parity, no PAD/EOS support discrepancy.
+578offline tests pass143.76s,1Windows atomic-publication warning;
+13overlapping handout tests pass5.07s. No confirmed SGA implementation bug.
+PaperMini/Traffic NE0.706±0.045std versus old16H32 NE1.960546.
+New native lastH24/N20/median20, all861valid of862local sources:
+NE1.695276, source-bootstrapCI[1.515352;1.853652]; matchedold16 NE1.854811,
+other845 NE1.690472. Panel16 alone is insufficient to explain discrepancy.
+Mean20 NE1.697231, discrete1.698023. Exact publication gap unresolved:
+batch/RNG, dtype/device/libraries and original revisions not harmonized.
+No cross-protocol FPA superiority claim; old local metrics preserved.
+All862Traffic IDs now exposed; standard root cohort prevents freshness reuse.
+Root result/sga_paper_audit_20261208T103409Z/. Strict original2h wall,
+10:34:09–12:34:09UTC maximum, quota pause included. Stop after delivery.
+[Full audit](../reference/FPA_SGA_PAPER_AUDIT_20261208.md),
+[French brief](../reference/FPA_SGA_PAPER_AUDIT_BRIEF_20261208.md).
+Older dated sections below are historical provenance, not run orders.
+
 <!-- SGA_RISK_NIGHT_START -->
 # Completed SGA / real-risk campaign — 7 December 2026
 

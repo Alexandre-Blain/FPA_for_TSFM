@@ -1,3 +1,9 @@
+<!-- SGA_VALIDATION_20261208 -->
+Latest completed fast SGA validation: [full AustralianElectricity](../reference/FPA_SGA_VALIDATION_20261208.md).
+All5series, original function bodies,3fixedseeds, primaryNE1.476 versus1.180;
+proximity gate fails, source/decoder/graph checks pass. No automatic follow-up.
+Older dated sections below are provenance, not current execution instructions.
+
 <!-- SGA_RISK_NIGHT_NAV -->
 # Latest completed campaign: SGA and real-risk prediction
 

@@ -1,3 +1,28 @@
+<!-- SGA_VALIDATION_20261208 -->
+## Complete-dataset SGA validation
+
+scripts/runs/validate_chronos_sga_author.py is a bounded AustralianElectricity
+validator using frozen original Chronos/SGA source bodies supplied by its
+run root. It does not install a package or fetch models/data. Atomic seed
+publication/resume, separately sealed targets, source/hash locks and real
+author metrics are guarded.8artifact-contained offline tests plus11existing
+SGA and13handout checks pass. [Report](FPA_SGA_VALIDATION_20261208.md).
+Source availability does not authorize another campaign.
+
+<!-- SGA_PAPER_AUDIT_20261208 -->
+## 8 December SGA publication / Traffic audit
+
+Plain analysis/chronos_sga_audit.py implements exact ranking-null weights,
+source bootstraps and tied risks. audit_chronos_sga_paper.py reads finalized
+historical paths only. prepare_chronos_sga_traffic_bridge.py freezes lastH24
+inputs separately from targets; replicate_chronos_sga_traffic.py invokes
+native generation with pinned author graph/scoring and atomically saves
+each source. evaluate_chronos_sga_traffic_bridge.py locks finalized prediction
+hashes before scoring; replay_chronos_sga_policy_audit.py checks authentic
+saved prefixes without new draws. Two new unit files remain offline.
+The source files do not authorize a future inference campaign.
+[Report](FPA_SGA_PAPER_AUDIT_20261208.md).
+
 ## 7 December task-risk benchmark
 
 Plain modules analysis/chronos_task_risk.py and chronos_task_risk_review.py
