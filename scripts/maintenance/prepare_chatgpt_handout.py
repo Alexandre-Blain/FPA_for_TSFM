@@ -47,6 +47,9 @@ def collect_documents(root: Path) -> list[str]:
     changed += git(root, "ls-files", "--others", "--exclude-standard", "-z").split("\0")
     priority = {name: i for i, name in enumerate((
         "docs/research/FPA_HANDOFF.md",
+        "docs/reference/SGA_ADVERSARIAL_AUDIT_20261209.md",
+        "docs/reference/SGA_TRAFFIC_FRED_20261208.md",
+        "docs/reference/SGA_PREPARATION_20261208.md",
         "docs/reference/FPA_SGA_VALIDATION_20261208.md",
         "docs/reference/FPA_SGA_PAPER_AUDIT_BRIEF_20261208.md",
         "docs/reference/FPA_SGA_PAPER_AUDIT_20261208.md",

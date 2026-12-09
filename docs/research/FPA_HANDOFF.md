@@ -1,64 +1,89 @@
-# Handoff — fast complete-dataset SGA validation, 8 December2026
+# Handoff - SGA native control complete; adversarial audit complete
 
-[Full report](../reference/FPA_SGA_VALIDATION_20261208.md).
-Researcher requested fast missing paper validation; operational60min cap
-12:18:43–13:18:43UTC, model≤30min, science stop13:03:43UTC. No extension.
+9 December2026. Researcher asked to exclude our errors before criticizing the
+SGA paper. [Full audit](../reference/SGA_ADVERSARIAL_AUDIT_20261209.md).
+All computations in this audit were OFFLINE: zero pretrained inference,
+downloads, dependency changes or external messages. Original campaign PAUSED.
 
-**Observed:** all5AustralianElectricity sources, C512/H48/N20, BF16CPU,
-onebatch5, original Chronos2.2.2 tokenizer/point-pipeline/model and author
-SGA generation/graph/estimator/NEAURC/bootstrap function bodies. Primaryseed
-455555 NE1.476309 versus paper1.180±.591source-std; sensitivities455556/7
-1.439834/1.167142. Same worse-than-random direction; primary predefined
-|NEdifference|≤.10 criterion FAILS (.296309). Do not select thirdseed to call
-success. Five source-series across three seeds are not15independent series.
-No exact original-environment or full published-benchmark reproduction claim.
+Observed: author CLI Traffic/Mini/455555 returns NEAURC1.640621 versus0.706
+published;862 generated,861 finite MASE, unique native exclusionT000181.
+The fresh run stopped at its original budget after27 finalized batches;
+researcher explicitly authorized finishing. Continuation replayed13 native
+fresh multiple batches and generated only the last30series. All original
+completed bytes preserved; complete10:34:31.800UTC/11:34:31Luxembourg.
+Original/continuation model process13497.219s/266.734s; continuation peak
+5381550080bytes; final cross-audit8.688s. These are previous model costs,
+not model work during the current audit.
 
-Original/local tokens/masks/scales and numeric decode match exactly on the
-5contexts/300uncertainty trajectories. Independent12metricrows,15graphs,
-14400entropies reproduce to rounding.32targeted offline tests pass;
-8newartifact-contained source/atomicity checks,11existing SGA,13handout.
-Prior full suite578 remains historical and was not rerun. Actual original
-GluonTS finite-data stats are used, with source-bootstrap degenerateNE=0
-and trimming0.05–0.95 preserved. Full processedBF16 logits stored losslessly
-asfloat32; unprocessed logits/activations not captured. EOS support exists
-at some positions but no special token emitted; native/q50 global-law parity
-not claimed. Both author passes actually executed, their tokens coincide.
+28 finalized batches,34480 computed paths,827520 forecast coordinates.
+Once/multiple seeds coupled, tokens identical: not independent repetitions.
+Fresh tokens/numeric paths/multiple probabilities exactly match our baseline.
+67 author files and frozen scripts/installed model libraries/weights checked.
+Current and historical Traffic Parquet identical; paper's original revision
+unknown. Independent862 full graph topologies exact; matrix SGA max1.14e-13,
+entropy2.67e-15, MASE4.42e-7, literal NEAURC1.6406210394802183.
+Mean20/bootstrap/discrete-AURC/node-weight/DTW variants do not explain0.706;
+inversion1.081963. Native DTW backend C verified despite optional NumPy warning.
 
-600generation-compute paths include coupled repeated pools, not600independent
-draws. First attempt wrote200paths but failed cross-parent atomic publication;
-raw complete snapshot recovered by copying/checking allSHA, no redraw.
-Corrected resume adds only400paths. A regression now checks actual seed
-workspace publication and byte-preserving resume. Versionsv1/v2, analysisv3
-and finalsource snapshot preserved. All attempts kept; total process/wall
-times and bytes are in final ledger and complete.json.
+Limits: Windows/CPU BF16 with18 Chronos-related pins, not paper's4RTX5090;
+external capture wrappers, Windows lock shim and resume adapter; one complete
+Traffic seed. Original experimental code/environment/data/model revisions and
+raw published outputs unknown. Full logits/activations not retained. Observed
+non-reproduction; suggested absence of a local arithmetic cause under tested
+conditions; no established cause, universality claim or evidence of deception.
 
-**Suggested:** sampling contributes to variability on this tiny panel.
-**Hypothesis only:** author result selection. Preprint status is not evidence,
-and the paper publishes this dataset's failure against random. No accusation
-or best-seed selection follows. Paper absoluteMASE unavailable; reported
-relative errors do not establish original forecast-quality parity. Remaining
-differences: CPU/current Torch+Transformers, original data/weight revisions
-unknown, config/DTW/serialization adapters and partial GluonTSstats execution.
-No package installed, weight/dataset downloaded, training/cloud or Git write.
+Tests actually executed: full .venv suite595pass/6skip/1warning,131.83s;
+all6skip missing Chronos, covered by separate40 targeted passes without skip.
+Two extra RNG/manual-metric controls pass;2observer and2poisoned-baseline
+cases pass. First full attempt482pass/2skip/117setup errors from denied Windows
+Temp preserved; fresh workspace temp fixes access. Checks overlap, no addition
+as independent evidence. Final handout validation receipts in audit root.
 
-Traffic861H24 NE1.695 versus published.706 remains unresolved. Old FPA gain
-is local-protocol evidence, not superiority over a replicated published SGA.
-Prior raw data and scientific reports preserved; all5IDs registered as
-exposed in cohort.json. New root result/sga_validation_20261208T121843Z/
-contains mission/cohort/references/versions, raw finalized collection, target
-lock/evaluation, independent review, tests, attempts, REPRODUCE and receipts.
-[Global handout](../chatgpt-handout.zip). Compact ZIP excludes raw model/data.
+Evidence: result/sga_adversarial_audit_20261209/{complete.json,
+scientific_summary.json,REPRODUCE.md,agent_provenance/,agent_metrics/,agent_paper/}.
+Native final: result/sga_native_finish_20261209T102500Z/{state.json,complete.json,
+native_outputs_complete.json,captures/,cross_evaluation/}.
+Original result/sga_native_fresh_20261209T001919Z/ keeps budget_stop provenance
+and continuation pointer; progress.py follows the completed continuation.
+Main campaign:455555 complete;455556384paired + once384;455557/FRED not started.
 
-**Git:** main, pre-user-commit HEAD
-23759535e477a993ea1773ad7d0142bd85e17fe7.18dirty/new paths inherited;
-index untouched. Exact current status, per-path reasons, inherited versus
-new changes and selective commands in [GIT_HANDOFF](../../result/sga_validation_20261208T121843Z/GIT_HANDOFF.md).
-No staging/commit/push; future commitSHA unknown until researcher commits.
-Keep result/, raw datasets, checkpoints, weights and generated handout/ZIPs
-ignored. Earlier global package and canonical audit report remain intact.
+Git branch main; pre-user-commit HEAD8021b88436cd52c0e8fbeb2ed004adf6ca01ad48.
+No staging/commit/remote writes; next SHA unknown until researcher commits.
+Changed this iteration: CURRENT_TASK, docs index, STATUS, DECISIONS, HANDOFF,
+workflow, Traffic/FRED report, new adversarial report and handout priority.
+Other pending source/config/test paths inherited; no deletions.
+Exact status/reasons/selective staging proposal: audit-root/GIT_HANDOFF.md.
 
-**Exactly one next bounded recommendation, NOT launched:**45min complete
-FRED-MD replication, model≤15min after measured feasibility. Freeze two seeds
-and descriptive |primaryNE−.380|≤.10 before results; larger discrepancy or
-wrong direction falsifies proximity. Requires explicit new approval including
-the absent dataset's download. No automatic follow-up. STOP at delivery.
+```text
+ M codex-prompts/CURRENT_TASK.md
+ M docs/README.md
+ M docs/research/FPA_DECISIONS.md
+ M docs/research/FPA_HANDOFF.md
+ M docs/research/FPA_STATUS.md
+ M docs/research/README_WORKFLOW_V2.md
+ M scripts/maintenance/prepare_chatgpt_handout.py
+?? code/chronos_fpa/pipeline/chronos_sga_reproduction.py
+?? configs/sga_reproduction/
+?? docs/reference/SGA_ADVERSARIAL_AUDIT_20261209.md
+?? docs/reference/SGA_NATIVE_PILOT_20261208.md
+?? docs/reference/SGA_PREPARATION_20261208.md
+?? docs/reference/SGA_REPRODUCTION_READINESS_20261208.md
+?? docs/reference/SGA_SOURCES_20261208.md
+?? docs/reference/SGA_TRAFFIC_FRED_20261208.md
+?? scripts/runs/prepare_chronos_sga_reproduction.py
+?? scripts/runs/run_chronos_sga_reproduction.py
+?? scripts/viz/audit_chronos_sga_reproduction.py
+?? scripts/viz/summarize_chronos_sga_preparation.py
+?? tests/chronos_fpa/unit/test_sga_reproduction.py
+```
+
+Keep result/, raw datasets, environments, model weights, captures/checkpoints,
+handout copies and ZIP ignored. Canonical documents edited; generated handout
+refreshed separately. Historical evidence preserved.
+
+Exactly one next bounded recommendation: request original Traffic/Mini artifacts
+through the researcher using local AUTHOR_QUERY_DRAFT.txt;30min offline review
+plus external wait, zero model compute. Falsifier: author0.706 outputs under
+truly matching conditions expose a first difference in our data/draws/scoring.
+No message sent. Contact by Codex or any new inference needs explicit approval.
+STOP; no automatic continuation of this audit or of the paused campaign.

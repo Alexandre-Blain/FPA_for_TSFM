@@ -1,3 +1,93 @@
+<!-- SGA_ADVERSARIAL_AUDIT_20261209 -->
+## Dernière mission — audit contradictoire SGA, hors modèle
+
+Le chercheur demande d'exclure d'abord nos propres erreurs avant toute critique
+publique. Audit de provenance, données/environnement, capture/reprise, graphes,
+MASE, NEAURC, tests historiques et divergences texte/code ; aucune nouvelle
+inférence, installation ou donnée. La campagne Traffic/FRED reste suspendue.
+
+Contrôle natif neuf terminé10:34:31,800UTC le9décembre, après continuation
+explicitement autorisée du dernier lot :862 séries/861 MASE finies,
+NEAURC1,640621, contre0,706 publié. Les28lots et tous les calculs indépendants
+concordent. Variantes hors modèle sans explication de l'écart. Windows/CPU,
+hooks externes et reprise documentés ; environnement de production du papier
+non établi ; aucune intention trompeuse démontrée.
+[Rapport](../docs/reference/SGA_ADVERSARIAL_AUDIT_20261209.md),
+[handoff](../docs/research/FPA_HANDOFF.md).
+
+STOP à la livraison. Une seule recommandation suivante : préparer/revoir un
+dossier neutre à transmettre par le chercheur aux auteurs,30min sans modèle,
+demander leurs paramètres effectifs et sorties Traffic/Mini par série.
+Falsificateur : première divergence localisée avec des sorties auteur0,706
+sous conditions réellement identiques. Aucun envoi externe par Codex ni nouveau
+calcul modèle sans instruction explicite. Les missions ci-dessous sont historiques.
+
+<!-- SGA_TRAFFIC_FRED_20261208 -->
+## Priorité du 9 décembre — pause campagne, contrôle natif neuf autorisé
+
+Le chercheur demande la pause réelle de notre campagne et une génération neuve
+via le `run.py` auteur, Traffic complet/Mini/455555, puis le passage de leurs
+nouvelles trajectoires dans nos calculs. Pause atteinte après b384/once de la
+graine455556 ; tous les checkpoints préservés, aucune reprise automatique.
+Contrôle natif démarré00:29:02UTC, plafonds4h murales depuis00:19:19UTC,
+3h45 processus modèle/12Gio/512Mio. Échéance04:19:19UTC le9décembre.
+Racine result/sga_native_fresh_20261209T001919Z/ ; sources et paramètres figés,
+répertoire vide, génération forcée. Captures atomiques et comparaisons par lot ;
+audit croisé hors modèle automatique après la génération. Pas encore de score.
+[Rapport](../docs/reference/SGA_TRAFFIC_FRED_20261208.md).
+Gate unique : revue30min hors modèle, zéro inférence, des sorties et écarts.
+Tout tirage diagnostique ou reprise de la campagne attend une instruction.
+Les états ci-dessous sont historiques et ne réactivent pas la campagne suspendue.
+
+# En cours — Traffic puis FRED complets, trois graines
+
+Le chercheur demande une pause de Codex pendant le calcul : arrêter les
+vérifications interactives, laisser superviseur/worker locaux continuer.
+Dernier état20:10UTC : Traffic primaire128/862appariées,5passes finalisées.
+Revue au retour du chercheur ; budgets et arrêt après FRED inchangés.
+
+Autorisation explicite reçue :24h murales/20h worker/2Gio/12Gio, réutilisation
+du pilote, arrêt après FRED même si gate passant. Départ8décembre19:40:59UTC.
+23tests hors ligne réussis avant lancement19:44:42,626UTC. Premier lot déjà
+sauvé conservé ; nouvelles générations natives sur le lot suivant Traffic.
+[Rapport](../docs/reference/SGA_TRAFFIC_FRED_20261208.md).
+Arrêt scientifique après FRED ou non-conformité/ressources ; aucun des12autres
+datasets ne sera lancé dans cette étape. Les états d'attente ci-dessous sont historiques.
+
+<!-- SGA_PILOT_SCORING_20261208 -->
+Score hors modèle du lot figé calculé à la demande du chercheur :
+NEAURC1,382386 sur64séries Traffic/graine455555, bootstrap source std0,256300.
+Ce n'est pas encore la ligne complète862séries. Aucune nouvelle génération.
+Budget explicite Traffic+FRED complets/trois graines demandé ; STOP en attente.
+[Rapport](../docs/reference/SGA_NATIVE_PILOT_20261208.md).
+
+<!-- SGA_NATIVE_PILOT_20261208 -->
+# Pilote natif Traffic64 — autorisé, campagne non autorisée
+
+Le chercheur répond « ok go » au seul pilote proposé : premier lot Traffic64,
+graine455555, deux N20, cibles non décodées, aucun NEAURC. Plafonds :20min
+murales/15min processus modèle/2Gio ; job limité à12Gio.
+[Rapport du pilote](../docs/reference/SGA_NATIVE_PILOT_20261208.md).
+Le bilan de préparation ci-dessous reste historique et conserve son zéro
+inférence. Arrêt après le pilote et sa revue ; toute extension attend un budget.
+Pilote terminé :789,515s worker, pic9,442Gio, captures/entropies conformes.
+STOP ; prochaine proposition Traffic+FRED trois graines NON approuvée,
+24h murales/20h worker/2Gio, arrêt humain après FRED à implémenter avant calcul.
+
+<!-- SGA_PREPARATION_20261208 -->
+# Préparation SGA 14 datasets — gate budget
+
+Le chercheur a demandé l'implémentation du plan : 14 datasets complets,
+SGA Mini seule, trois graines, diagnostic des écarts à la publication.
+Autorisation bornée : 60min de préparation/chiffrage, téléchargements et
+environnement séparé autorisés, ZÉRO inférence. Livraison :
+[rapport](../docs/reference/SGA_PREPARATION_20261208.md) et
+[handoff](../docs/research/FPA_HANDOFF.md).
+Le lanceur et les propositions de budget ne valent pas autorisation de modèle.
+Une seule suite proposée : premier lot Traffic64, 20min murales/15min modèle,
+2Gio, sans cibles, approbation explicite requise. STOP.
+Les recommandations et autorisations datées ci-dessous ne sont pas réactivées.
+
 <!-- SGA_VALIDATION_20261208 -->
 # Completed fast original-source SGA validation — 8 December2026
 

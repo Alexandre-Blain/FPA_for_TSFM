@@ -1,3 +1,42 @@
+<!-- SGA_ADVERSARIAL_AUDIT_20261209 -->
+État actuel : [audit contradictoire SGA/Traffic terminé](reference/SGA_ADVERSARIAL_AUDIT_20261209.md).
+CLI auteur1,640621 contre0,706 publié ; nouvelles trajectoires et nos calculs
+concordants. Limites environnement/publication et variance explicites.
+Zéro nouvelle inférence pendant l'audit ; campagne principale suspendue.
+[Handoff](research/FPA_HANDOFF.md). Les états suivants sont historiques.
+
+<!-- SGA_TRAFFIC_FRED_20261208 -->
+Étape active autorisée : [Traffic puis FRED complets, trois graines](reference/SGA_TRAFFIC_FRED_20261208.md),
+24h murales/20h worker/2Gio/12Gio ; arrêt après FRED. Calcul en cours, les
+résultats de datasets complets seront distingués du pilote64ci-dessous.
+
+<!-- SGA_PILOT_SCORING_20261208 -->
+Dernier résultat : NEAURC1,382386 sur le lot Traffic64/graine455555, calculée
+hors modèle ; bootstrap source std0,256300. Cohorte partielle, pas la ligne
+complète du tableau. [Rapport](reference/SGA_NATIVE_PILOT_20261208.md).
+STOP avant nouvelle inférence ; budget Traffic+FRED complet en attente.
+
+<!-- SGA_NATIVE_PILOT_20261208 -->
+# Pilote courant — Traffic64, SGA Mini
+
+[Rapport du pilote natif](reference/SGA_NATIVE_PILOT_20261208.md).
+Autorisation limitée au premier batch64, graine455555, deux N20, sans
+consultation numérique des cibles ;20min murales/15min modèle/2Gio.
+[Handoff](research/FPA_HANDOFF.md). Aucun élargissement automatique.
+La préparation sans inférence ci-dessous est une phase historique distincte.
+Pilote terminé et vérifié :789,515s worker,9,442Gio engagés. STOP avant extension.
+
+<!-- SGA_PREPARATION_20261208 -->
+# Préparation courante — SGA Mini, 14 datasets
+
+[Rapport et coûts](reference/SGA_PREPARATION_20261208.md),
+[configuration et commandes](../configs/sga_reproduction/README.md).
+32 624 séries préparées, environnement isolé, zéro nouvelle inférence.
+Audit des anciens chemins Traffic : code/métriques concordants, écart publié
+non résolu. STOP pour validation du budget ; aucun lancement automatique.
+[Handoff courant](research/FPA_HANDOFF.md). Les sections datées ci-dessous
+restent la provenance des expériences antérieures.
+
 <!-- SGA_VALIDATION_20261208 -->
 # Latest completed validation — full Australian Electricity
 

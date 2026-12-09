@@ -1,3 +1,192 @@
+<!-- SGA_ADVERSARIAL_AUDIT_20261209 -->
+## État actuel — contrôle natif terminé, audit contradictoire hors modèle
+
+**9 décembre2026 : observed.** Traffic/Mini/455555 complet par CLI auteur :
+NEAURC **1,640621**, contre0,706 publié ;862 séries générées,861 MASE finies,
+unique exclusion techniqueT000181. Contrôle neuf interrompu au budget puis
+terminé sur instruction :27 lots préservés, dernier lot30 séries généré
+nativement ; fin10:34:31,800UTC. Captures/JSONL/tokens/trajectoires/probabilités
+concordants avec notre baseline sur28lots. Ce n'est pas un run ininterrompu
+ni l'environnement exact du papier : Windows/CPU BF16, captures et reprise
+externes documentées ; checkout auteur inchangé.
+
+Audit actuel sans nouvelle inférence :67 sources auteur et scripts vérifiés ;
+données Traffic actuelles/historiques identiques ;862 graphes entièrement
+reconstruits indépendamment, toutes arêtes exactes ; second calcul matriciel
+SGA max1,14e-13 ; MASE max4,42e-7 ; NEAURC littérale1,6406210394802183.
+Moyenne20, bootstrap, AURC discrète, poids entropie et seuil DTW alternatifs
+testés sans rejoindre0,706. Inversion complète1,081963. Variance entre graines
+Traffic complet non mesurée ; aucun mensonge ni cause de l'écart établi.
+
+Suite complète relancée hors ligne :595pass/6skips/1warning en131,83s,
+après une tentative conservée avec117 erreurs de setup d'accès au Temp Windows.
+Suite SGA ciblée dans l'environnement séparé :40pass,0skip ; contrôles factices
+complémentaires capture/RNG/baseline fausse passants. Les reçus se recouvrent.
+[Rapport contradictoire](../reference/SGA_ADVERSARIAL_AUDIT_20261209.md).
+Preuves : result/sga_adversarial_audit_20261209/ et
+result/sga_native_finish_20261209T102500Z/. Campagne principale toujours
+suspendue :455556384 séries appariées + once384 ;455557/FRED non commencés.
+STOP. Une seule suite proposée : dossier neutre aux auteurs,30min hors modèle,
+aucun envoi par Codex sans autorisation. Les états suivants sont historiques.
+
+<!-- SGA_TRAFFIC_FRED_20261208 -->
+## Priorité actuelle — campagne suspendue, génération native neuve en cours
+
+**9 décembre 2026, décision chercheur :** pause réelle de notre campagne,
+génération neuve Traffic/Mini/455555 par `run.py` auteur, puis calcul croisé de
+ses nouvelles trajectoires dans nos routines. Pause atteinte après finalisation
+de Traffic455556/b384/once, aucune passe interrompue, aucun pending brut ni
+checkpoint modifié. Traffic primaire complet ; sensibilité455556 : 384 séries
+appariées et 13 passes ; autres graines/FRED non commencés. L'ancien code1
+est l'arrêt de contrôle volontaire, documenté par `pause_complete.json`.
+
+**Observed :** superviseur natif démarré à 00:29:02 UTC (01:29 Luxembourg),
+premier appel generate natif à 00:29:23 ; pas de nouveau score complet.
+Racine `result/sga_native_fresh_20261209T001919Z/`, protocole et sources figés,
+répertoire vide et génération forcée, capture externe transparente. Plafonds
+4 h murales depuis00:19:19 UTC, 3 h45 processus modèle,12 Gio/512 Mio ; arrêt
+au plus tard04:19:19 UTC, puis aucun nouveau tirage. Captures/écarts par lot,
+puis audit croisé automatique hors modèle. Deux cas de capture factice et
+configuration CLI sans modèle passent ; replay croisé861sources concordant,
+maxSGA5,684e-14/MASE4,419e-7. Pas de pytest général relancé. État de lancement,
+pas reproduction terminée. [Rapport](../reference/SGA_TRAFFIC_FRED_20261208.md).
+Prochain gate : revue30min hors modèle des sorties, sans nouvelle inférence.
+Les sections suivantes conservent les états antérieurs comme provenance.
+
+## Contrôle natif et données — 9 décembre 2026
+
+**Observed :** Traffic complet/455555 terminé : 862 séries, 861 MASE finies,
+NEAURC 1,6406210395. Le `run.py` auteur est réellement exécuté en mode cache,
+avec les prévisions sauvegardées : code 0, 27,703 s, NEAURC 1,640621,
+AURC 1,172131, bootstrap auteur 0,069463. Graphes/métriques recalculés ;
+zéro nouvelle génération. Adaptation externe du verrou TSV Windows seulement ;
+sans adaptation, l'import `fcntl` échoue. Checkout auteur inchangé.
+Le chargeur Traffic réel retrouve le même Parquet que nos fichiers historiques
+(SHA c2ef1656…), 862 IDs/ordre/valeurs/horodatages conformes, C512/H24/h,
+contextes et cibles float32 identiques, échelles saisonnières identiques.
+Révision des données du papier non vérifiée ; génération par le point d'entrée
+complet non refaite. Preuves : result/sga_cli_traffic_audit_20261209/.
+Pas de suite pytest relancée. État ponctuel 00:09:25 UTC : deuxième graine
+Traffic 320/862 appariées, campagne toujours en cours ; surveillance continue
+non redémarrée. Le contrôle final dure 96,656 s hors tentatives antérieures.
+Une seule suite proposée : contrôle de génération natif séparé après cette
+campagne, environ 3,24 h extrapolées, budget supplémentaire et capture à figer
+avant lancement. [Détails, plafonds et limites](../reference/SGA_TRAFFIC_FRED_20261208.md).
+
+# Traffic et FRED complets — calcul autorisé en cours
+
+**Point provisoire 8 décembre, 22:15 UTC :** Traffic graine 455555,
+640 séries appariées, 639 évaluables (T000181 exclue pour MASE non finie).
+NEAURC 1,719959 ; AURC 1,201557 ; MASE moyenne 0,850846. Inversion exploratoire
+du même classement : NEAURC 0,986249, proche du repère aléatoire 1, au-dessus
+du 0,706 publié. Préfixe incomplet, aucune conclusion intergraines ni gate.
+Scoring auteur hors modèle et contrôle indépendant concordants ; zéro nouvelle
+inférence, aucun changement de protocole. Preuves :
+result/sga_traffic_prefix640_20261208T221410Z/. Ce point actualise le snapshot
+128 séries ci-dessous ; surveillance continue toujours en pause.
+
+**Diagnostic ponctuel demandé pendant la pause :** sur les captures déjà
+sauvées, inverser le classement donne NE1,382386→0,867550 sur64séries et
+1,695276→1,045909 sur l'ancien861FP32/batch1. Diagnostic exploratoire,
+0appel modèle ; aucune modification du signe dans la campagne principale.
+De grosses erreurs sont classées très tôt ; inversion insuffisante pour
+retrouver0,706 sur861. Cause de l'écart au papier non établie. Preuves dans
+result/sga_inversion_diagnostic_20261208T201534Z/. Surveillance continue
+toujours en pause ; worker local inchangé. [Analyse](../reference/SGA_TRAFFIC_FRED_20261208.md).
+
+**Mise à jour :** le chercheur demande une pause des vérifications Codex
+pendant l'exécution. Surveillance interactive arrêtée ; superviseur et worker
+locaux continuent avec les plafonds et l'arrêt après FRED. Dernier état
+observé20:10UTC : Traffic primaire128/862séries avec deux passes finalisées,
+cinquième passe finalisée ; aucun nouveau score de dataset complet disponible.
+La revue scientifique attend le retour du chercheur. Pas de notification
+automatique promise. Cette pause ne modifie pas le budget mural.
+
+Le chercheur a confirmé24h murales/20h worker/2Gio/12Gio, trois graines,
+Traffic862 puis FRED107, arrêt après FRED. Départ mural19:40:59UTC le8décembre,
+échéance9décembre19:40:59UTC ; superviseur démarré19:44:42,626UTC.
+**Observed :** pilote relu intact, prochain lot Traffic primaire commencé.
+Pas encore de nouveau score de dataset complet.23tests hors ligne réussis,
+dont arrêt après FRED même si gate passant et reprise byte-identique.
+Sources auteur/env/données/paramètres inchangés ; lanceur et tests de contrôle
+figés sous un nouveau manifeste, gel initial préservé. Aucun Git write.
+[Rapport](../reference/SGA_TRAFFIC_FRED_20261208.md).
+Mission result/sga_traffic_fred_20261208T194059Z/ ; captures sous
+result/sga_preparation_20261208T170915Z/execution/. Pas d'élargissement aux12autres.
+Les états d'attente et scores partiels ci-dessous sont historiques.
+
+<!-- SGA_PILOT_SCORING_20261208 -->
+# Score du lot Traffic64 — 8 décembre 2026
+
+**Observed :** à la demande du chercheur, les captures natives sont scorées
+hors modèle : NEAURC1,3823863111, AURC0,7468223424, MASE moyenne0,6265482851,
+bootstrap source std0,2562996322 (1000rééchantillonnages/graine0).64séries,
+graine455555, aucune exclusion. Ce sous-ensemble ne reproduit pas encore la
+ligne Traffic862du tableau (référence0,706). Aucune mesure intergraines ni
+gate moyen évalué. Nouveaux appels modèle :0. Graphes+SGA0,141s ; processus
+initial10,313s. NEAURC indépendante maxΔ1,333e−15 ; MASE maxΔ1,806e−7.
+Reprise vérifiée code Python0, fichiers finalisés byte-identiques. Cibles
+numériques utilisées dans cette nouvelle phase ; captures initiales intactes.
+[Rapport et addendum](../reference/SGA_NATIVE_PILOT_20261208.md).
+Preuves : result/sga_pilot_scoring_20261208T193534Z/evaluation/complete.json.
+Budget Traffic+FRED trois graines24h/20h/2Gio/12Gio demandé, non confirmé.
+STOP avant nouvelle inférence. Les phases datées ci-dessous sont historiques.
+
+<!-- SGA_NATIVE_PILOT_20261208 -->
+# Pilote natif Traffic64 terminé — 8 décembre 2026
+
+**Observed :** pilote explicitement approuvé (« ok go »), graine455555,
+64séries complètes du premier lot, deux passes N20. Processus789,515s,
+génération722,875s, pic mémoire engagée9,442Gio, sorties3 659 376octets.
+Plafonds20min murales/15min processus/2Gio/12Gio respectés. Deux checkpoints
+atomiques intacts ; aucun état partiel. Les2560chemins calculés ont des tokens
+identiques entre passes : au plus1280chemins distincts, couplage RNG conservé.
+Décodage/médiane natifs vérifiés ;30 720entropies recalculées, maxΔ2,665e−15.
+Cibles non décodées, aucune nouvelle métrique/NEAURC ni estimation intergraines.
+Code/env/données/poids gelés inchangés ; contrôle final hors modèle réussi.
+[Rapport](../reference/SGA_NATIVE_PILOT_20261208.md).
+
+**Suggested :** extrapolation restante Traffic+FRED trois graines8,42h de
+génération, hors graphes/bootstrap/chargement. Total14datasets125,24h extrapolées,
+dont M4Yearly54,12h ; aucune validation mémoire H30/H48/H56. Une seule suite
+proposée : Traffic+FRED trois graines, arrêt explicite après FRED à ajouter
+et tester avant inférence ; plafonds24h murales/20h worker/2Gio/12Gio.
+Proposition NON approuvée. Gate FRED abs(moyenne−0,380)>0,10 inchangé.
+STOP ; [handoff](FPA_HANDOFF.md). Phase préparatoire ci-dessous historique.
+
+# Préparation SGA 14 datasets — 8 décembre 2026
+
+**Observed :** préparation sans inférence, environnement auteur isolé, 14 datasets
+complets et 32 624 séries éligibles, graines futures 455555/6/7. Fenêtres,
+cibles, échelles et ordre reconstruits exactement ; références Mini vérifiées.
+Le panel est prêt pour revue de budget, pas une reproduction modèle terminée.
+[Rapport complet](../reference/SGA_PREPARATION_20261208.md).
+
+Sur les ensembles sauvegardés de861séries Traffic, l'environnement auteur épinglé
+retrouve NEAURC1,695276 ; entropies/graphes/métriques concordent à l'arrondi.
+Le recalcul des échelles/MASE ne résout pas l'écart au 0,706 publié.
+Génération native BF16/batch64 et révisions historiques restent à vérifier.
+Prévisions nouvelles : zéro. Aucun gain FPA revendiqué ; FPA exclue.
+
+Suite FPA : 593 réussis/4 ignorés, 3 avertissements, 140,97s. Les 4 tests
+propres aux dépendances auteur sont couverts dans les 20 tests ciblés de
+l'environnement séparé (recouvrement ; pas de total additionné), génération
+factice uniquement. XML et tentatives conservés dans
+result/sga_preparation_20261208T170915Z/. Capture et reprise par passe,
+budget lié au gel, pilote sans cible et arrêt sur moyenne des graines testés.
+Un cas final supplémentaire vérifie les copies raw possédées hors du cache,
+sans masquer une corruption du cache. La suite complète précède cet ajout.
+
+Extrapolation CPU trois graines : 16,54–104,73h, scénario majoré158,26h,
+sans mesure du nouvel environnement. Une seule suite proposée : premier batch
+Traffic64/graine455555, 20min murales/15min processus modèle/2Gio, sans cibles.
+Budget proposé non approuvé. STOP pour approbation explicite ; aucun lancement.
+La règle de campagne reste abs(moyenne des 3NEAURC−référence)>0,10 pour tout
+dataset non-Traffic. [Handoff](FPA_HANDOFF.md).
+
+Les cadrages antérieurs de cette conversation ont été remplacés par le panel
+14/SGA seule approuvé ; les rapports datés suivants restent historiques.
+
 <!-- SGA_VALIDATION_20261208 -->
 # Fast complete-dataset SGA validation — 8 December 2026
 

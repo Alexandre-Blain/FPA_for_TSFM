@@ -1,3 +1,37 @@
+<!-- SGA_ADVERSARIAL_AUDIT_20261209 -->
+État actuel : [audit contradictoire SGA/Traffic](../reference/SGA_ADVERSARIAL_AUDIT_20261209.md),
+contrôle natif terminé puis vérification hors modèle. NEAURC1,640621 contre
+0,706 publié ; code/données actuels et nos calculs concordants, environnement
+exact du papier et variance intergraines non établis. Campagne suspendue.
+STOP pour revue chercheur ; aucun nouveau modèle/dataset/grainage lancé.
+Les états suivants conservent leur portée historique.
+
+<!-- SGA_TRAFFIC_FRED_20261208 -->
+Étape active : [Traffic puis FRED complets/trois graines](../reference/SGA_TRAFFIC_FRED_20261208.md),
+explicitement approuvée24h murales/20h worker/2Gio/12Gio. Génération en cours ;
+arrêt après FRED même si seuil passant. Les états d'attente ci-dessous sont historiques.
+
+<!-- SGA_PILOT_SCORING_20261208 -->
+Score natif du lot sauvegardé : NEAURC1,382386 sur Traffic64/graine455555,
+bootstrap source std0,256300 ; zéro nouvelle génération. Réplication complète
+non réalisée. [Addendum](../reference/SGA_NATIVE_PILOT_20261208.md).
+Budget Traffic+FRED complets/trois graines demandé ; STOP avant nouvelle inférence.
+
+<!-- SGA_NATIVE_PILOT_20261208 -->
+Étape courante : [pilote natif Traffic64](../reference/SGA_NATIVE_PILOT_20261208.md),
+graine455555/deux N20, cibles non décodées ;20min murales/15min modèle/2Gio.
+Autorisation « ok go » limitée à ce pilote. Revue puis arrêt avant extension.
+La préparation zéro inférence ci-dessous conserve sa portée historique.
+Pilote terminé :789,515s worker/9,442Gio engagés ; revue hors modèle conforme.
+STOP pour budget Traffic+FRED trois graines, avec arrêt humain après FRED à ajouter.
+
+<!-- SGA_PREPARATION_20261208 -->
+Préparation courante : [SGA Mini / 14 datasets](../reference/SGA_PREPARATION_20261208.md),
+[configuration](../../configs/sga_reproduction/README.md),
+[handoff](FPA_HANDOFF.md). Données/env prêts pour revue de budget,
+aucune nouvelle inférence. STOP avant lancement ; les sections datées
+suivantes préservent les expériences antérieures.
+
 <!-- SGA_VALIDATION_20261208 -->
 Latest completed fast SGA validation: [full AustralianElectricity](../reference/FPA_SGA_VALIDATION_20261208.md).
 All5series, original function bodies,3fixedseeds, primaryNE1.476 versus1.180;

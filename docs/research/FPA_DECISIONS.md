@@ -579,3 +579,166 @@ The researcher subsequently suggests that prepublication results may have
 been selected. This is recorded as a hypothesis, not an established fact or
 authorization to select our own favorable results. Root:
 result/sga_validation_20261208T121843Z/. No next campaign is authorized.
+
+
+## 2026-12-08 — reprise du contexte et récupération des sources SGA
+
+Le chercheur demande de reprendre le contexte du projet et de récupérer/cloner
+le GitHub SGA et son papier. Après clarification de la règle de propriété Git,
+il répond « Oui, exception limitée au clone SGA » : exception explicite pour
+le dépôt externe placé dans un dossier ignoré, sans opération Git d'écriture
+sur FPA_for_TSFM. La demande ne lance aucune nouvelle expérience, installation,
+collecte de données/poids ou étape scientifique recommandée antérieurement.
+Sources récupérées sous result/sga_sources_20261208/ ;
+[rapport](../reference/SGA_SOURCES_20261208.md).
+
+## 2026-12-08 — objectif initial de reproduction du tableau Mini / SGA
+
+Le chercheur fixe l'objectif de reproduire le tableau du modèle dit « Kronos
+Mini », ensuite confirmé comme Chronos-T5-Mini, avec les datasets et SGA,
+puis potentiellement sa méthode FPA. Il demande les questions nécessaires.
+Six questions ont été envoyées ; leur affichage ne valait aucune approbation.
+L'inventaire initial couvrait 27 configurations ; il est supersédé pour
+l'exécution par la sélection de 14 ci-dessous.
+[Inventaire initial](../reference/SGA_REPRODUCTION_READINESS_20261208.md).
+
+## 2026-12-08 — chercheur approuve la préparation SGA sur 14 datasets
+
+Le chercheur choisit d'abord Chronos-T5-Mini, la colonne SGA, le calcul sur
+cette machine, la préparation/chiffrage avant validation du budget, et autorise
+les datasets/poids nécessaires et un environnement distinct. Il exclut FPA de
+cette campagne. Il réduit ensuite à 14 datasets diversifiés, accepte trois
+graines partout et précise que l'audit doit expliquer l'écart à la publication,
+pas principalement estimer une variance SGA.
+
+Il accepte que Traffic seul reste discordant ; un autre dataset discordant
+doit déclencher une recherche de cause commune. Il demande le seuil sur la
+moyenne des graines : abs(moyenne NEAURC−référence)>0,10. Le plan proposé
+fixe Traffic puis FRED-MD (référence0,380), les 12 autres datasets, les graines
+455555/455556/455557 et les règles de suspension. Son message
+« PLEASE IMPLEMENT THIS PLAN » approuve la préparation et le chiffrage sur
+60min maximum, zéro inférence, téléchargements/environnement séparé autorisés,
+puis arrêt pour validation explicite du budget. Début17:09:15UTC,
+plafond18:09:15UTC ; aucune déduction d'autorisation de calcul modèle.
+
+Racine result/sga_preparation_20261208T170915Z/.
+[Livraison et limites](../reference/SGA_PREPARATION_20261208.md).
+Le chargement AST du bootstrap évitant l'import TSV Unix, la capture et les
+scénarios de coût sont des choix d'implémentation documentés, pas de nouvelles
+décisions scientifiques attribuées au chercheur. Les deux entrées précédentes
+de cette conversation ont été restaurées en UTF-8 après un défaut d'encodage ;
+les décisions historiques versionnées ne sont pas modifiées.
+
+## 2026-12-08 — chercheur approuve le pilote natif Traffic64
+
+Après la livraison de préparation, le chercheur répond « ok go » à la
+recommandation unique : premier lot de 64 séries Traffic, graine455555,
+deux passes auteur N20, sans ouvrir les cibles ni calculer NEAURC.
+Plafonds approuvés : 20min murales, 15min de processus modèle, 2Gio de
+sorties ; limite mémoire du lanceur12Gio. Aucun élargissement de campagne
+n'est autorisé par cette réponse. Le code et le gel préparés sont conservés.
+Le superviseur démarre le 8décembre à19:15:50UTC ; précontrôle inclus dans
+la limite murale, dont le départ exact est enregistré dans son budget_state.
+Budget approuvé :
+result/sga_preparation_20261208T170915Z/pilot_budget_APPROVED_20261208T1915Z.json.
+Revue et clôture séparées de la préparation historique sans inférence :
+result/sga_pilot_20261208T191550Z/.
+
+## 2026-12-08 — chercheur exige les scores de reproduction
+
+Le chercheur précise : « mais du coup le but etant de reproduire le tableau
+faut les scores ». Les64séries du pilote déjà figé sont donc scorées hors
+modèle, en utilisant désormais leurs cibles, sans nouvelle génération.
+Les sorties sont distinctes : result/sga_pilot_scoring_20261208T193534Z/.
+Cette clarification ne fixe pas de nouveau plafond d'inférence. La validation
+du budget24h murales/20h worker/2Gio/12Gio pour Traffic puis FRED complets,
+trois graines et arrêt après FRED, est demandée explicitement ; à cette
+clôture elle n'est pas encore reçue. Aucun accord n'est inventé.
+
+## 2026-12-08 — chercheur approuve Traffic et FRED complets, trois graines
+
+Réponse explicite : « Oui, exécuter Traffic puis FRED avec ces plafonds » à
+la question précisant862séries Traffic puis107FRED, trois graines, réutilisation
+du pilote, arrêt après FRED,24h murales/20h worker/2Gio de sorties/12Gio mémoire.
+Cette autorisation remplace les états « budget en attente » datés ci-dessus.
+Les12autres datasets ne sont pas autorisés à cette étape. La règle sur la
+moyenne FRED et l'arrêt sur non-conformité restent ceux du plan initial.
+Le départ mural est fixé à19:40:59UTC, préparation incluse. Le code de contrôle
+d'arrêt et le nouveau manifeste sont figés avant le lancement ; données,
+paramètres scientifiques et code auteur sont conservés. Le choix technique
+d'un manifeste versionné préservant le gel initial n'est pas une nouvelle
+décision scientifique attribuée au chercheur.
+Racine de mission result/sga_traffic_fred_20261208T194059Z/ ;
+[rapport courant](../reference/SGA_TRAFFIC_FRED_20261208.md).
+
+## 2026-12-08 — pause des vérifications interactives pendant le calcul
+
+Le chercheur demande « tu peux te mettre en pause le temps que ca tourne non ? ».
+Codex suspend donc ses vérifications interactives et arrête sa boucle de
+surveillance, sans interrompre le superviseur ni le worker locaux déjà
+autorisés. Les plafonds et l'arrêt après FRED restent actifs. Aucune reprise
+automatique de conversation ou notification future n'est promise ; les
+résultats finalisés restent disponibles pour revue au retour du chercheur.
+
+## 2026-12-09 — pause de notre campagne et génération native neuve
+
+Le chercheur demande explicitement : « mettre sur pause [...] de notre côté
+et faire une génération neuve de leur côté », puis de comprendre tout écart.
+Il ajoute : « faire passer leur trajectoire dans nos trucs de calcul ».
+Cela autorise un nouveau contrôle Traffic complet/Chronos-T5-Mini/graine455555
+via le CLI auteur, à la place de la poursuite immédiate de notre campagne,
+et un audit croisé hors modèle sur les mêmes nouvelles trajectoires.
+
+Les plafonds retenus sont ceux du contrôle proposé précédemment : 4 h murales,
+3 h45 de processus modèle,12 Gio,512 Mio. Ces nombres sont les limites
+conservatrices reprises de la proposition, pas une nouvelle citation chiffrée
+du chercheur. Départ mural00:19:19UTC, limite04:19:19UTC le9décembre.
+La pause est demandée pour la campagne de calcul elle-même, distincte de la
+pause de surveillance du8décembre. Pas de reprise automatique, d'autre modèle,
+graine ou dataset autorisé. Aucun changement de graine/paramètre selon les scores.
+Le superviseur natif lance le `run.py` inchangé dans un répertoire neuf,
+avec la capture externe et le verrou TSV Windows documentés. Les ajustements
+de collecte sont des choix techniques contrôlés, pas des changements de méthode
+attribués au chercheur. Racine result/sga_native_fresh_20261209T001919Z/.
+
+## 2026-12-09 — chercheur autorise la fin après épuisement du budget natif
+
+Le chercheur constate l'arrêt au budget et demande : « the run stop because
+of budget :/// finish it ». Cette instruction autorise la continuation du
+contrôle natif et de son audit croisé déjà demandés, sans élargir le panel.
+Le premier processus s'est arrêté à 13 497,219 s sur le plafond modèle ;
+27 lots sur 28 sont finalisés. Le dernier lot multiple, 30 séries au départ832,
+n'a sauvegardé aucun token retourné : seulement son appel et son état RNG.
+
+La continuation conserve les 27 checkpoints, archive l'interruption et ne
+recalcule que ces 30 séries, même graine455555+832 et mêmes paramètres.
+Un adaptateur de reprise externe réinjecte les réponses des 13 lots multiple
+finalisés dans la boucle CLI auteur ; le point forecast déjà terminé est relu.
+Le dernier lot utilise la fonction native de génération. Le scoring auteur et
+l'audit indépendant suivent sur les mêmes trajectoires complètes.
+
+Plafonds opérationnels complémentaires retenus par Codex pour cette clôture :
+60 min murales depuis10:25UTC et45min de processus modèle,12Gio/512Mio.
+Ce sont des limites conservatrices d'exécution de la demande « finish it »,
+pas des nombres cités par le chercheur. L'instruction remplace l'interdiction
+de reprise automatique uniquement pour cette continuation explicitement demandée.
+Pas de nouvelle graine, de nouveau dataset, de réglage selon les résultats,
+ni de reprise de notre campagne Traffic/FRED suspendue.
+Racine result/sga_native_finish_20261209T102500Z/.
+
+## 2026-12-09 — chercheur demande un audit contradictoire avant critique publique
+
+Le chercheur constate la fin du contrôle natif, puis demande « un audit des
+tests [...] pour être certains » et précise qu'avant de critiquer les auteurs,
+« il faut être certain que l'erreur ne vient pas de nous ». La priorité réelle
+est donc de rechercher nos propres erreurs possibles et de distinguer la
+non-reproduction du tableau d'une accusation sur l'intention des auteurs.
+
+Cela autorise l'audit hors modèle des tests et preuves déjà disponibles,
+des données/environnements, de la capture et de la reprise, puis des calculs
+indépendants et sensibilités directement motivées par le texte. Cette demande
+ne relance pas notre campagne suspendue, n'ajoute pas de nouvelle graine ou
+inférence et n'autorise aucun contact externe par Codex. Aucun accord sur une
+cause de l'écart, un mensonge ou une critique publique n'est attribué au chercheur
+comme conclusion scientifique. Rapport :
+[audit contradictoire](../reference/SGA_ADVERSARIAL_AUDIT_20261209.md).
