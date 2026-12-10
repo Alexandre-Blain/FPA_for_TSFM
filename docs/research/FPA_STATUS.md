@@ -1,22 +1,21 @@
 <!-- CONTEXT_PANEL_20261210 -->
-## Terminé : extension bornée du pilote D0:8, 10 décembre 2026
+## Terminé : analyse finale du panel D0:8, 10 décembre 2026
 
-London T002788 (64/64) réutilisé ; Electricity Hourly T000091 (58/64) et
-Traffic T000289 (24/64) arrêtés proprement au plafond de temps. Total :
-146 paires extérieures, 2 336 suffixes conditionnels et 58 400 positions.
-Les D observés sont positifs ; les RSE descriptives sont 16,85 %, 20,98 % et
-42,54 %, sans IC calibré ni inférence de population. Parités réelles, audit
-des entrées/seeds et revue indépendante des deux premières unités par contexte
-passent. Analyse sans nouveaux appels modèle.
+London T002788 (pilote réutilisé), Electricity T000091 et Traffic T000289 :
+**64/64 paires chacun**, soit 192 paires extérieures, 384 préfixes naturels,
+3 072 suffixes conditionnels et 76 800 positions. D/RSE descriptifs :
+London 0,021696/16,85 % ; Electricity 3,165126/20,77 % ; Traffic
+0,008867/30,02 %. Aucune comparaison de risque entre séries, IC calibré,
+généralisation ou validation d'utilité prédictive.
 
-Temps modèle cumulé avec le pilote : 1 793,03/1 800 s ; stockage conservateur
-dernier reçu : 27 492 584 octets/64 Mio. **18 tests ciblés hors ligne passent
-en 5,83 s ; 13 tests handout passent en 2,89 s.** L'audit Markdown couvre
-105 fichiers/647 liens, sans lien cassé. Résultats, décompositions, reçus et
-limites dans le [rapport](../reference/FPA_SEQUENTIAL_CONTEXT_PANEL_20261210.md) et
-`result/sequential_context_panel_20261210T101322Z/`.
-Résultats partiels préservés ; aucun retry, quatrième contexte ou nouveau run
-n'est autorisé. STOP pour revue du chercheur.
+Continuation séparée autorisée, racine initiale préservée. Analyse hors modèle
+terminée à 11:48:35 UTC, zéro nouvel appel modèle et zéro nouveau tirage.
+Consommation modèle cumulée du panel : 2 398,98 s, continuation comprise.
+Rapport et reçus : [analyse complète](../reference/FPA_SEQUENTIAL_CONTEXT_PANEL_20261210.md),
+`result/sequential_context_panel_continuation_recovery_20261210T112534Z/`.
+Les 18 tests ciblés et 13 handout tests antérieurs restent les derniers tests
+exécutés ; pytest n'a pas été relancé pour cette analyse. Aucun benchmark de
+méthodes prédictives n'a été exécuté sur ce panel. STOP pour revue chercheur.
 <!-- CONTEXT_PANEL_END -->
 
 <!-- SEQUENTIAL_REAL_PILOT_20261210 -->

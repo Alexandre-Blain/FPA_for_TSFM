@@ -1,61 +1,73 @@
-# Handoff final — extension bornée du pilote D0:8
+# Handoff final — panel D0:8, 10 décembre 2026
 
-10 décembre 2026. La collecte et l'analyse hors modèle du panel sont terminées.
-Le [rapport complet](../reference/FPA_SEQUENTIAL_CONTEXT_PANEL_20261210.md)
-documente les estimands, décompositions, audits et limites.
+## Résultat
 
-## Résultats
+Les trois contextes sont complets à 64/64 : London T002788 (réutilisé),
+Electricity T000091 et Traffic T000289. Total : **192 paires extérieures,
+384 préfixes, 3 072 suffixes conditionnels et 76 800 positions**.
+L'analyse descriptive finale donne D/RSE : London 0,021696/16,85 % ;
+Electricity 3,165126/20,77 % ; Traffic 0,008867/30,02 %. Les RSE sont des
+estimations descriptives, pas des IC calibrés. Les D ne sont pas comparés entre
+séries ; aucune évaluation contre les futurs observés, inférence de population
+ou comparaison de méthodes prédictives n'a été effectuée.
 
-London Smart Meters T002788 (réutilisé, 64/64), Electricity Hourly T000091
-(58/64) et Traffic T000289 (24/64) : **146 paires extérieures, 2 336 suffixes
-conditionnels et 58 400 positions**. Les deux collectes nouvelles se sont
-arrêtées normalement au budget, et non à une erreur de protocole ; aucun retry
-n'a été lancé. Le D cross-product est respectivement 0,0216964, 3,1476337 et
-0,0114007 ; les RSE Monte Carlo descriptives sont 16,85 %, 20,98 % et 42,54 %.
-Les échelles/lois diffèrent : ne pas comparer les D comme des scores de risque.
-Les composantes du D, les RSE et les calculs ANOVA corrélés sont descriptifs,
-sans IC calibré.
+**Observed :** D positif dans les trois contextes observés, parité modèle
+réussie. **Suggested :** précision et décomposition descriptives varient selon
+le contexte. **Hypothesis :** D0:8 peut informer le risque d'erreur réel ;
+non testé ici. **Refuted :** aucune hypothèse générale ; aucune preuve
+d'utilité prédictive.
 
-**Observed :** D positif dans les trois contextes disponibles ; parité réelle
-modèle réussie. **Suggested :** l'hétérogénéité et la précision varient selon
-le contexte. **Hypothesis :** D0:8 pourrait apporter de l'information sur
-l'erreur réelle ; non testé ici, car Z compare la trajectoire au forecast fixé,
-pas au futur observé. **Refuted :** aucune hypothèse générale n'est réfutée ;
-l'utilité prédictive n'est ni confirmée ni testée par ce panel historique de
-convenance.
+## Exécution et vérifications
 
-## Budget, contrôles et tests
+Continuation autorisée de deux heures : 605,95 s de temps modèle, dont 58,29 s
+pour un démarrage échoué avant tout nouveau tirage ; cumul panel 2 398,98 s.
+Les collecteurs réussis ont tourné de 11:26:10 à 11:35:19 UTC (9 min 09 s
+murales). L'analyse hors modèle est terminée à 11:48:35 UTC : zéro nouvel appel
+modèle et zéro tirage. La collecte initiale partielle et ses résultats sont préservés.
+Données et reçus finaux :
+`result/sequential_context_panel_continuation_recovery_20261210T112534Z/`.
+Rapport détaillé :
+[FPA_SEQUENTIAL_CONTEXT_PANEL_20261210.md](../reference/FPA_SEQUENTIAL_CONTEXT_PANEL_20261210.md).
 
-Fin superviseur : 10:42:40 UTC ; durée du panel depuis le départ conservateur :
-29 min 18 s. Calcul modèle cumulé avec le pilote : **1 793,03/1 800 s**.
-Le dernier reçu conservateur rapporte 27 492 584 octets et le pic Job est
-1 068 576 768 octets (plafond 12 Gio). Entrées et forecast provenance revérifiés,
-3 456 graines sans alias sur 63 bits ou sur les 32 bits effectifs ; parité
-q50/replay du décodeur réussie. Une revue indépendante des deux premières
-unités de chaque nouveau contexte passe. L'analyse n'a fait aucun appel modèle
-ni nouveau tirage.
+Derniers tests exécutés : 18 tests panel/pilote/estimateur (5,83 s), 13 tests
+handout (2,89 s), et audit Markdown (105 fichiers/647 liens, aucun lien cassé).
+Ils précèdent cette actualisation ; pytest n'a pas été relancé. L'analyse a
+produit son reçu `complete`. Pas de code modifié.
 
-Tests exécutés :
-
-- 18 tests panel/pilote/estimateur hors ligne : `5,83 s`.
-- 13 tests handout : `2,89 s`.
-- Audit des liens Markdown : 105 fichiers, 647 liens locaux, zéro lien cassé.
-
-## Git et préservation
+## Git et fichiers
 
 Branche `main`, HEAD pré-commit chercheur
-`85aff35900bee25f64de1810ab8e7c1301eaacad`. Aucun staging, commit ou push par
-Codex ; le nouveau SHA reste inconnu jusqu'au commit du chercheur. Le worktree
-contient aussi des changements antérieurs non commités. Le statut exact, les
-chemins de cette itération, les fichiers à garder hors Git et les commandes
-sélectives proposées sont dans
-`result/sequential_context_panel_20261210T101322Z/GIT_HANDOFF.md`.
-Ne jamais ajouter les sorties, captures, checkpoints, caches ou handout/ZIP.
+`90bb1c74af195fc77ec9cc816ee98f23d70b21b0`. Aucun staging/commit/push par
+Codex ; le nouveau SHA est inconnu jusqu'au commit du chercheur. Statut
+`git status --short` :
+
+```text
+ M codex-prompts/CURRENT_TASK.md
+ M docs/reference/FPA_SEQUENTIAL_CONTEXT_PANEL_20261210.md
+ M docs/research/FPA_DECISIONS.md
+ M docs/research/FPA_HANDOFF.md
+ M docs/research/FPA_STATUS.md
+```
+
+Raisons : le rapport remplace les résultats partiels par l'analyse finale ;
+`CURRENT_TASK` et `FPA_STATUS` résument l'état actuel ; `FPA_HANDOFF` transmet
+résultats, limites et prochaine gate ; `FPA_DECISIONS` append uniquement
+l'autorisation réelle d'analyse/handoff. Aucun autre fichier suivi n'est
+modifié. Les reçus/résultats sous `result/`, les copies générées du handout et
+son ZIP doivent rester hors Git ; aucun fichier non-suivi n'est à ajouter.
+
+Ajout sélectif proposé après revue :
+
+```powershell
+git add docs/reference/FPA_SEQUENTIAL_CONTEXT_PANEL_20261210.md docs/research/FPA_STATUS.md docs/research/FPA_HANDOFF.md docs/research/FPA_DECISIONS.md codex-prompts/CURRENT_TASK.md
+```
+
+Message proposé : `docs: hand off completed sequential context panel`.
 
 ## Prochaine gate
 
-**Recommandation unique, coût 0 :** revue chercheur du rapport et des reçus,
-sans nouvelle collecte. Falsificateur : divergence de hash/parité ou désaccord
-entre les pertes recalculées depuis les chemins et les reçus indépendants ;
-aucune n'est observée dans le périmètre audité. Toute nouvelle source exige une
-autorisation explicite et un protocole prospectif distinct. STOP.
+Recommandation unique, coût **0** : revue chercheur du rapport et des reçus,
+sans nouvelle collecte ni benchmark. Falsificateur : divergence entre hashes,
+parité ou pertes recomputées ; aucune n'est observée dans les contrôles consignés.
+Toute analyse de méthodes sur ce panel nécessite une autorisation distincte.
+STOP.

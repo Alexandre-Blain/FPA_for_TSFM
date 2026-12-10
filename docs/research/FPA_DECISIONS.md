@@ -822,3 +822,13 @@ zéro. Le collecteur Electricity déjà actif n'est pas relancé. Traffic peut �
 admis uniquement après Electricity et dans le solde supervisé. Aucun contexte
 supplémentaire, nouvelle répétition, téléchargement ou écriture Git n'est
 autorisé par cette confirmation.
+
+## 2026-12-10 — analyse hors modèle et handoff des collectes finales
+
+Le chercheur autorise « lancer cette analyse sur les nouvelles collectes » et
+préparer le handoff GPT, en demandant de ne pas suranalyser. L'autorisation
+couvre l'analyse descriptive existante des checkpoints finalisés et la mise à
+jour des documents/handoff ; elle n'autorise ni nouvelle inférence, ni nouveau
+tirage, ni benchmark de méthodes prédictives sur ce panel. Les résultats
+complets et leurs limites sont consignés dans
+`docs/reference/FPA_SEQUENTIAL_CONTEXT_PANEL_20261210.md`.

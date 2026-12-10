@@ -1,11 +1,10 @@
 # Extension du pilote naturel D0:8 à trois contextes
 
 <!-- CONTEXT_PANEL_STATE -->
-**État : collecte et revue terminées le 10 décembre 2026.** Les deux nouveaux
-contextes se sont arrêtés au plafond de calcul, sans reprise : Electricity
-58/64 paires et Traffic 24/64. Le pilote London reste scellé et réutilisé.
-L'analyse hors modèle et les contrôles ciblés passent ; aucun nouveau tirage
-n'est autorisé par cette étape.
+**État : collecte et analyse terminées le 10 décembre 2026.** London reste
+scellé et réutilisé ; Electricity et Traffic sont maintenant à 64/64 après une
+continuation explicitement autorisée. L'analyse finale est descriptive, hors
+modèle, sans nouveau tirage ni comparaison de méthodes prédictives.
 <!-- CONTEXT_PANEL_STATE_END -->
 
 Le chercheur demande « test sur un peu plus de contexte pour avoir une meilleur
@@ -21,6 +20,16 @@ Début conservateur : **10:13:22 UTC**, plafond interne 90 min, fin **11:43:22 U
 réserve de clôture 30 min ; fin de travail modèle **11:13:22 UTC**. L'échéance
 initiale des quatre heures, **13:09:47 UTC**, reste également applicable.
 Ce bornage ne remet pas à zéro les budgets du pilote.
+
+Après cette exécution initiale partielle, le chercheur a autorisé une
+continuation distincte, plafonnée à deux heures supplémentaires. Le dossier
+initial est resté inchangé. La continuation a finalisé les 6 paires manquantes
+d'Electricity et les 40 de Traffic dans
+`result/sequential_context_panel_continuation_recovery_20261210T112534Z/`.
+Un premier démarrage a échoué avant tout nouveau tirage à cause d'une empreinte
+de portée incompatible ; ses 58,29 secondes sont conservées et imputées au
+plafond. Les deux collecteurs ont ensuite terminé à **11:35:19 UTC**. L'analyse
+finale des checkpoints atomiques est terminée à **11:48:35 UTC**.
 
 ## Panel gelé et question
 
@@ -56,23 +65,25 @@ Z=mean(abs(Y−f))/a compare la trajectoire modèle au forecast fixé, **pas au
 futur observé**. Ce n'est pas une intervention greedy ni une évaluation SGA.
 Traffic est ici H32 ; le tableau SGA Traffic/H24 est un autre protocole.
 
-La grille visait au maximum deux contextes complets : **128 paires, 256
-préfixes, 2 048 suffixes et 51 200 nouvelles positions**, soit 76 800 positions
-en comptant le pilote réutilisé. Ce sont des maxima planifiés, pas les comptes
-obtenus (voir résultats ci-dessous). Les suffixes conditionnels ne sont pas
-des paires extérieures indépendantes. Les trois sources ne forment pas un
-échantillon aléatoire de datasets et sont historiques/déjà révélées.
+Au gel initial, la grille visait au maximum deux contextes complets :
+**128 paires, 256 préfixes, 2 048 suffixes et 51 200 nouvelles positions**,
+soit 76 800 positions avec le pilote réutilisé. Après la continuation autorisée,
+ces comptes planifiés ont tous été atteints (voir résultats). Les suffixes
+conditionnels ne sont pas des paires extérieures indépendantes. Les trois
+sources ne forment pas un échantillon aléatoire de datasets et sont
+historiques/déjà révélées.
 
 ## Budget et invariants
 
-Plafonds conservés **en cumul avec le pilote** : 30 min de processus modèle,
-64 Mio de sorties persistantes ; 12 Gio engagés par Job. Le premier pilote
-a consommé 553,6746578 s ; il reste au plus **1 246,3253422 s** de processus.
-Ce solde est partagé entre les contextes restant à exécuter ; du temps inutilisé
-peut être transmis au contexte prévu suivant. Un contexte interrompu reste
-partiel, sans augmentation de R/n ni relance automatique pour le compléter.
-L'estimation issue du pilote, environ 9 min 14 par contexte, n'est pas un
-benchmark des deux nouveaux contextes.
+Pour l'exécution initiale, les plafonds gelés en cumul avec le pilote étaient
+30 min de processus modèle, 64 Mio de sorties persistantes et 12 Gio engagés par
+Job. Le pilote avait consommé 553,6746578 s ; le solde de 1 246,3253422 s était
+partagé entre les deux contextes. Un contexte interrompu restait partiel, sans
+augmentation de R/n ni reprise automatique. Après l'arrêt partiel, une
+continuation distincte a été autorisée avec un plafond supplémentaire de deux
+heures ; elle a finalisé les unités manquantes, sans changer le nombre de
+paires planifié. L'estimation du pilote, environ 9 min 14 par contexte, n'est
+pas un benchmark des deux nouveaux contextes.
 
 Préflight ressources avant chaque admission ; mémoire engagée Job mesurée,
 pic de RAM physique non mesuré. Plafond de phase d'exécution 45 min, borné
@@ -113,24 +124,24 @@ supériorité FPA/SGA ou validation d'utilité prédictive n'est déduite de ce 
 <!-- CONTEXT_PANEL_RESULTS -->
 ### Résultats effectivement obtenus
 
-Le superviseur termine à **10:42:40 UTC**. Chaque contexte additionnel atteint
-sa limite prospective et se termine `budget_stop`; les unités déjà finalisées
-restent intactes. Le marqueur `execution_complete.json` signifie que la grille
-fixée a fini d'être exécutée, pas que chaque série a 64/64 unités.
+L'exécution initiale s'est terminée à **10:42:40 UTC** avec des contextes
+partiels. La continuation séparée a ensuite finalisé les unités manquantes ;
+les marqueurs de collecte des deux contextes indiquent maintenant `complete`.
 
 | Contexte | Paires finales / 64 | Préfixes naturels | Suffixes conditionnels | Positions | D | SE MC descriptive | RSE | État |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
 | London Smart Meters T002788 (réutilisé) | 64 | 128 | 1 024 | 25 600 | 0,0216964 | 0,0036554 | 16,85 % | complet |
-| Electricity Hourly T000091 | 58 | 116 | 928 | 23 200 | 3,1476337 | 0,6603117 | 20,98 % | partiel |
-| Traffic T000289 | 24 | 48 | 384 | 9 600 | 0,0114007 | 0,0048503 | 42,54 % | partiel |
+| Electricity Hourly T000091 | 64 | 128 | 1 024 | 25 600 | 3,1651264 | 0,6573974 | 20,77 % | complet |
+| Traffic T000289 | 64 | 128 | 1 024 | 25 600 | 0,0088674 | 0,0026621 | 30,02 % | complet |
 
-Au total : **146 paires extérieures**, 292 préfixes, 2 336 suffixes
-conditionnels et 58 400 positions échantillonnées, dont 82 paires et 32 800
-positions nouvelles. Les suffixes conditionnels ne sont pas des unités
-extérieures indépendantes. Les deux D nouveaux sont positifs ; leurs RSE
-descriptives observées sont sous le seuil pratique préfixé de 50 %. Cela ne
-transforme pas les collectes partielles en R64 complet, ne fournit pas d'IC
-calibré et n'est pas un test statistique.
+Au total : **192 paires extérieures**, 384 préfixes, 3 072 suffixes
+conditionnels et 76 800 positions échantillonnées. Les suffixes conditionnels
+ne sont pas des unités extérieures indépendantes. Les deux D nouveaux sont
+positifs ; leurs RSE descriptives restent sous le seuil pratique préfixé de
+50 %. Cela ne fournit pas d'IC calibré et n'est pas un test statistique.
+Les estimations intermédiaires calculées sur 58/64 et 24/64 sont conservées
+dans les sorties de la première racine ; elles sont remplacées ici par l'analyse
+des 64 unités finalisées dans chaque contexte.
 
 Les valeurs D ont les mêmes définitions, mais dépendent de la série, du forecast
 et de son échelle MASE ; **ne pas comparer leur amplitude comme un classement
@@ -139,8 +150,8 @@ de risque entre séries**.
 | Contexte | D préfixe 0:8 | D suffixe strict 8:32 | 2 × covariance | D moyen du suffixe restant* |
 |---|---:|---:|---:|---:|
 | London | 0,0036930 | 0,0092803 | 0,0087231 | 0,0164984 |
-| Electricity | 0,4126643 | 1,3247875 | 1,4101819 | 2,3551778 |
-| Traffic | 0,0018504 | 0,0044313 | 0,0051190 | 0,0078779 |
+| Electricity | 0,4099365 | 1,3401298 | 1,4150601 | 2,3824531 |
+| Traffic | 0,0019014 | 0,0028388 | 0,0041271 | 0,0050468 |
 
 Les trois premières composantes utilisent le même dénominateur 32a et
 reconstruisent D ; le terme de covariance est conservé. *La moyenne sur les
@@ -169,40 +180,42 @@ Traffic ici est H32 ; ce n'est pas la reproduction SGA Traffic H24.
 - L'audit indépendant des sources, forecasts et échelles passe. Les deux
   premières unités de chaque nouveau contexte ont été revues indépendamment :
   décodage, graines, alignement préfixe/suffixe et pertes concordent exactement.
-  L'analyse a relu les marqueurs/hashes de toutes les unités finalisées ; elle
+  L'analyse finale a relu les marqueurs/hashes des 192 unités finalisées ; elle
   n'a fait aucun appel modèle ou nouveau tirage.
-- Temps modèle cumulé, pilote compris : **1 793,03 s / 1 800 s**. L'extension
-  a duré 29 min 18 s, du début conservateur à la fin du superviseur. Pic Job
-  mesuré : 1 068 576 768 octets, sous le plafond de 12 Gio. Le dernier reçu
-  conservateur de stockage rapporte 27 492 584 octets avant la clôture
-  documentaire, sous le plafond de 64 Mio. Aucun téléchargement, installation,
-  coût externe, entraînement, Git write ou nouvelle inférence en analyse.
+- Temps modèle cumulé, pilote compris : **2 398,98 s**. La continuation a
+  consommé **605,95 s** au total, incluant les 58,29 s du démarrage échoué, sur
+  les deux heures supplémentaires autorisées. Le pic Job mesuré est d'environ
+  0,95 Gio, sous le plafond de 12 Gio. Aucun téléchargement, installation,
+  coût externe, entraînement ou Git write.
 - **18 tests ciblés hors ligne passent en 5,83 s** :
   `tests/chronos_fpa/integration/test_sequential_context_panel.py`,
   `tests/chronos_fpa/integration/test_sequential_chronos_pilot.py` et
   `tests/chronos_fpa/unit/test_sequential_pilot_analysis.py`.
 - Les **13 tests handout passent en 2,89 s** ; l'audit Markdown couvre
   105 fichiers et 647 liens locaux, sans lien cassé.
+- Cette actualisation n'a pas relancé pytest. Le script d'analyse a produit un
+  reçu `complete` à 11:48:35 UTC, avec zéro nouvel appel modèle et zéro nouveau
+  tirage ; son temps mural n'est pas journalisé par le script.
 
-Racine complète : `result/sequential_context_panel_20261210T101322Z/`.
-Résultats : `panel_analysis/context_comparison.csv`,
-`panel_analysis/context_comparison.png` et `panel_analysis/summary.json`.
-Les reçus d'exécution, préflight, parité, provenance, seeds et revue indépendante
-sont dans cette racine et `audit_independent/`. Les unités partielles sont
-préservées ; aucun retry pour atteindre 64/64, quatrième contexte ou relance
-n'est autorisé. STOP pour revue du chercheur.
+La racine initiale, ses estimations intermédiaires et ses reçus restent
+préservés dans `result/sequential_context_panel_20261210T101322Z/`. Analyse
+finale et reçus : `result/sequential_context_panel_continuation_recovery_20261210T112534Z/panel_analysis/`.
+Aucune comparaison de méthodes de prévision, AURC/NEAURC, évaluation contre le
+futur observé ou inférence de population n'a été faite. Aucun nouveau contexte,
+tirage ou benchmark n'est autorisé par cette analyse.
 <!-- CONTEXT_PANEL_RESULTS_END -->
 
 ## Suivi et provenance
 
 ```powershell
-$panelRoot = 'result/sequential_context_panel_20261210T101322Z'
+$panelRoot = 'result/sequential_context_panel_continuation_recovery_20261210T112534Z'
 .\.venv\Scripts\python.exe scripts/runs/run_chronos_sequential_context_panel.py --root $panelRoot --progress
 .\.venv\Scripts\python.exe scripts/viz/analyze_chronos_sequential_context_panel.py --root $panelRoot --progress
 ```
 
-La préparation/collecte utilise le superviseur de panel et conserve inchangés
-les seize fichiers de mesure gelés du pilote.
-Branche initiale main, HEAD pré-commit chercheur
-`85aff35900bee25f64de1810ab8e7c1301eaacad`. Aucun staging, commit ou push par Codex.
+La première commande confirme 64/64 pour les deux collectes ; la seconde confirme
+les analyses par contexte finalisées. Le pilote London et les données de la
+première racine n'ont pas été modifiés.
+Branche main, HEAD pré-commit chercheur au handoff
+`90bb1c74af195fc77ec9cc816ee98f23d70b21b0`. Aucun staging, commit ou push par Codex.
 STOP après analyse/revue/livraison ; aucune quatrième source automatiquement ajoutée.

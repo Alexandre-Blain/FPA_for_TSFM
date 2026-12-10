@@ -1,20 +1,21 @@
 <!-- CONTEXT_PANEL_20261210 -->
-## Terminé : extension bornée du pilote D0:8, 10 décembre 2026
+## Terminé : analyse finale du panel D0:8, 10 décembre 2026
 
-London T002788 (64/64) réutilisé ; Electricity Hourly T000091 (58/64) et
-Traffic T000289 (24/64) arrêtés proprement au plafond de temps. Total :
-146 paires extérieures, 2 336 suffixes conditionnels et 58 400 positions.
-Les D observés sont positifs ; les RSE descriptives sont 16,85 %, 20,98 % et
-42,54 %, sans IC calibré ni inférence de population. Parités réelles, audit
-des entrées/seeds et revue indépendante des deux premières unités par contexte
-passent. Analyse sans nouveaux appels modèle.
+London T002788, Electricity T000091 et Traffic T000289 : **64/64 chacun**,
+192 paires extérieures, 3 072 suffixes conditionnels et 76 800 positions.
+L'analyse descriptive finale donne D/RSE : London 0,021696/16,85 % ;
+Electricity 3,165126/20,77 % ; Traffic 0,008867/30,02 %. Erreurs Monte Carlo
+descriptives, sans IC calibré, comparaison de risque inter-série ni évaluation
+contre les futurs observés.
 
-Temps modèle cumulé avec le pilote : 1 793,03/1 800 s. **18 tests ciblés hors
-ligne passent en 5,83 s.** Résultats, décompositions, reçus et limites dans le
-[rapport](../docs/reference/FPA_SEQUENTIAL_CONTEXT_PANEL_20261210.md) et
-`result/sequential_context_panel_20261210T101322Z/`.
-Résultats partiels préservés ; aucun retry, quatrième contexte ou nouveau run
-n'est autorisé. STOP pour revue du chercheur.
+La continuation autorisée a préservé la racine initiale et ses résultats
+intermédiaires. Analyse hors modèle terminée à 11:48:35 UTC, zéro nouvel appel
+modèle/tirage. **Aucun benchmark de méthodes prédictives n'a été exécuté sur
+ce panel.** Rapport, CSV, figure et reçus :
+[rapport](../docs/reference/FPA_SEQUENTIAL_CONTEXT_PANEL_20261210.md),
+`result/sequential_context_panel_continuation_recovery_20261210T112534Z/`.
+STOP pour revue du chercheur ; toute nouvelle méthode ou collecte requiert une
+autorisation distincte.
 <!-- CONTEXT_PANEL_END -->
 
 <!-- SEQUENTIAL_REAL_PILOT_20261210 -->
