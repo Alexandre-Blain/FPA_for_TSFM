@@ -1,0 +1,25 @@
+{
+  "schema": "sequential_context_panel_v1",
+  "source_protocol": "result/sequential_validation_night_20261209T223952Z/C_protocol.json",
+  "baseline_root": "result/sequential_chronos_pilot_20261210T090947Z",
+  "base_config": "configs/chronos_sequential/pilot_real_v1.json",
+  "source_ranks": [1, 2],
+  "source_windows": [
+    "edfd93743b1c84d256c99acf5ca95e82fdbfdaaa0c07ba2af3c95a50871e9246",
+    "8c892985499bde5ea68da0f334954efb45de6f0470d4bf21b76a643945467131"
+  ],
+  "master_seed": 20261210101322,
+  "seed_namespace": "chronos_sequential_D0_8_context_panel_v1",
+  "extension_seconds_ceiling": 5400,
+  "global_hard_deadline_utc": "2026-12-10T13:09:47+00:00",
+  "closure_reserved_seconds": 1800,
+  "cumulative_model_seconds_ceiling": 1800,
+  "prior_conservative_artifact_bytes": 23722520,
+  "artifact_bytes_ceiling": 67108864,
+  "closure_output_reserve_bytes": 6291456,
+  "job_memory_bytes_ceiling": 12884901888,
+  "model_allocation": "remaining cumulative wall divided equally over unattempted fixed contexts; unused time carries forward",
+  "adaptive_expansion_allowed": false,
+  "downloads_allowed": false,
+  "external_cost": 0
+}

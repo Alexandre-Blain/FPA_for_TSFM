@@ -1,3 +1,97 @@
+<!-- CONTEXT_PANEL_20261210 -->
+## Terminé : extension bornée du pilote D0:8, 10 décembre 2026
+
+London T002788 (64/64) réutilisé ; Electricity Hourly T000091 (58/64) et
+Traffic T000289 (24/64) arrêtés proprement au plafond de temps. Total :
+146 paires extérieures, 2 336 suffixes conditionnels et 58 400 positions.
+Les D observés sont positifs ; les RSE descriptives sont 16,85 %, 20,98 % et
+42,54 %, sans IC calibré ni inférence de population. Parités réelles, audit
+des entrées/seeds et revue indépendante des deux premières unités par contexte
+passent. Analyse sans nouveaux appels modèle.
+
+Temps modèle cumulé avec le pilote : 1 793,03/1 800 s ; stockage conservateur
+dernier reçu : 27 492 584 octets/64 Mio. **18 tests ciblés hors ligne passent
+en 5,83 s ; 13 tests handout passent en 2,89 s.** L'audit Markdown couvre
+105 fichiers/647 liens, sans lien cassé. Résultats, décompositions, reçus et
+limites dans le [rapport](../reference/FPA_SEQUENTIAL_CONTEXT_PANEL_20261210.md) et
+`result/sequential_context_panel_20261210T101322Z/`.
+Résultats partiels préservés ; aucun retry, quatrième contexte ou nouveau run
+n'est autorisé. STOP pour revue du chercheur.
+<!-- CONTEXT_PANEL_END -->
+
+<!-- SEQUENTIAL_REAL_PILOT_20261210 -->
+## Terminé : pilote naturel D0:8 — 10 décembre 2026
+
+**Observed** : 64/64 paires, 128 préfixes et 1 024 suffixes conditionnels ;
+25 600 nouvelles positions, un contexte London Smart Meters T002788, H32.
+D = 0.021696397, SE Monte Carlo descriptive =
+0.0036553772. Parité réelle et audits passent dans leur
+périmètre ; aucun gain de risque réel ni généralisation déduit d'un contexte.
+658 tests pass/6 skip ; 22 ciblés finaux et 13 handout pass, avec recouvrement.
+Budget autorisé 4 h depuis 09:09:47 UTC ; consommation et limites au [rapport](../reference/FPA_SEQUENTIAL_REAL_PILOT_20261210.md).
+Racine `result/sequential_chronos_pilot_20261210T090947Z/`.
+**STOP après livraison.** Aucun élargissement, nouvelle inférence ou reprise SGA.
+Les anciens états ci-dessous sont historiques ; seule cette autorisation bornée
+a supersédé leur STOP. La prochaine étape exige une décision du chercheur.
+<!-- SEQUENTIAL_REAL_PILOT_END -->
+
+<!-- SEQUENTIAL_NIGHT_20261209 -->
+## Terminé : validation séquentielle hors modèle, 9–10 décembre 2026
+
+**Observed** : A–D terminés, zéro nouvelle inférence préentraînée,
+téléchargement, installation ou opération Git d'écriture. Grille de
+585 cellules / 599040 réplications, plus contrôles optionnels et
+acquisition temporelle. Identités et reprise passent ; faibles effets souvent
+imprécis ; IC normaux non certifiés. Les alertes HT rare restent déclarées.
+176 sources historiques de développement, huit familles : gain incrémental
+FPA b0 non établi ; signal Haar exploratoire, meilleur passif conservé.
+48 pools natifs / 3 024 variantes SGA : ordre sensible, rangs relativement
+stables ; chemins non observés nombreux mais faible poids GC. La cause de
+l'écart Traffic à la publication reste inconnue.
+Suite : 622 pass / 6 skip ; 41 tests ciblés finaux passants, avec recouvrement.
+[Rapport](../reference/FPA_SEQUENTIAL_VALIDATION_20261209.md), racine
+`result/sequential_validation_night_20261209T223952Z/`. Anciens runs intacts.
+STOP. Le pilote réel d'un contexte est seulement proposé, pas autorisé.
+
+Complément exact final : 32 décompositions coordonnée/futur, 18 cellules nulles
+et 15 biais ANOVA ; aucun nouveau tirage. Bilan global actualisé et seal sous
+`result/sequential_coordinate_addendum_20261210T0219Z/`. Première livraison
+scellée intacte ; même plafond, aucune nouvelle autorisation ni inférence.
+
+<!-- SEQUENTIAL_NIGHT_END -->
+
+<!-- SGA_NATIVE_PAIR_20261209 -->
+## En cours - deux tests directs du CLI auteur, 9 decembre2026
+
+Le chercheur autorise Traffic/Mini sur une autre graine, puis FRED-MD/Mini,
+sans contrainte de budget, et demande le retour des que le script tourne.
+Grille figee avant nouveaux resultats : Traffic862/H24/455556, puis
+FRED-MD107/H12/455555. Depart effectif 2026-12-09T11:19:47.917779+00:00 ;
+superviseur PID4144, premier CLI natif PID10540.
+Observed : processus demarre ; aucun nouveau score complet a ce handoff.
+
+Sources auteur et versions existantes conservees. Dossiers vides, generation
+once/multiple et graphes forces. Aucun native_observer/sitecustomize/hook
+modele, sauvegarde de forecasts personnelle ni adaptateur de reprise.
+Seul verrou TSV fcntl adapte a Windows. Sauvegardes natives uniquement ;
+tokens bruts/logits/activations non captures dans ce controle d'isolation.
+FRED Arrow natif prepare ; deux chargeurs et configurations passes sans modele.
+4tests offline du lanceur/suivi passent ; pas de suite generale relancee.
+
+Racine result/sga_native_pair_20261209T111028Z/, protocol.json, preflight.json,
+launch_receipt.json, state.json, REPRODUCE.md ; progression via progress.py.
+Pas de plafond mural/modele, pas de relance ou extension automatique.
+Jobs successifs pour limiter la memoire ; RAM libre observee environ2,6Go,
+fichier d'echange disponible. References publiees Traffic0,706 etFRED0,380.
+L'ancienne campagne instrumentee reste suspendue, ses checkpoints intacts.
+
+STOP assistant apres lancement. Gate suivant unique : revue30min hors modele
+des deux sorties natives finalisees, zero nouvelle inference. Un ecart
+persistant sans nos hooks refute leur necessite pour produire cet ecart.
+Toute inference supplementaire attend une instruction. Les etats suivants
+sont historiques ; aucun resultat nouveau ni variance intergraines etabli.
+
+
 <!-- SGA_ADVERSARIAL_AUDIT_20261209 -->
 ## État actuel — contrôle natif terminé, audit contradictoire hors modèle
 

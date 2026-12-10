@@ -742,3 +742,83 @@ inférence et n'autorise aucun contact externe par Codex. Aucun accord sur une
 cause de l'écart, un mensonge ou une critique publique n'est attribué au chercheur
 comme conclusion scientifique. Rapport :
 [audit contradictoire](../reference/SGA_ADVERSARIAL_AUDIT_20261209.md).
+
+## 2026-12-09 - chercheur autorise deux tests natifs sans plafond de budget
+
+Le chercheur demande une autre graine Traffic et FRED-MD via le code auteur,
+precise : « Pas de contrainte de budget, dans tous les cas faut le faire »,
+puis demande a Codex de s'arreter des que le script tourne et de fournir la
+commande de progression. Cela autorise exactement deux nouveaux jobs locaux,
+sans ancien plafond mural/modele, et pas une reprise de la campagne14datasets.
+Traffic455556 puis FRED455555 reprennent les graines deja fixees ; ces nombres
+sont le choix technique explicite avant resultats, pas une citation chiffree
+du chercheur. Les deux tests sont complets et repartent de dossiers vides.
+
+Pour isoler la sauvegarde commune suspectee, le controle passe directement par
+run.py auteur sans notre observateur ni adaptateur de reprise. Sauvegardes
+JSONL/graphes/TSV natives, tokens bruts/logits/activations non captures pour
+ce controle ; seul le verrou Windows est adapte. La limite d'artefacts est
+documentee avant lancement. Aucune preuve absolue d'innocuite de sauvegarde
+n'est inventee. Pas de choix de parametres selon les futurs scores, ni
+d'elargissement automatique. Racine result/sga_native_pair_20261209T111028Z/.
+
+
+## 2026-12-09 — autorisation explicite de la nuit hors modèle
+
+Le chercheur demande « realise ce prompt » en joignant
+`FPA_prompt_codex_nuit_validation_complet.md`. Ses sections 0–7 autorisent au
+maximum 8 h murales, réserve de clôture 30 min, sorties scientifiques 128 Mio,
+implémentation, simulation et tests A–D, réemploi des captures locales et
+actualisation documentaire/handout. Le contrôle 90 min est indicatif, pas un
+arrêt imposé. Zéro nouvelle inférence préentraînée, installation, téléchargement,
+coût externe, Git d'écriture ou reprise de la campagne SGA. L'annexe antérieure
+reste contexte et ses restrictions de lecture seule sont supersédées pour cette
+mission seulement. Départ conservateur 22:39:52 UTC, échéance 06:39:52 UTC.
+Aucun gain, seuil de résultat favorable ni campagne prospective n'est approuvé
+par cette autorisation. Racine `result/sequential_validation_night_20261209T223952Z/`.
+
+## 2026-12-10 — autorisation explicite du pilote naturel d'un contexte
+
+Le chercheur demande « lance t'as 4h de budget pour le pilote » après livraison
+de la proposition D0:8/R64/n4. Cela autorise sa préparation, ses contrôles et
+sa collecte locale, puis la revue, dans 4 h murales totales à compter du
+10 décembre 09:09:47 UTC (fin 13:09:47 UTC). Les autres limites proposées sont
+conservées : 2 h de préparation, 45 min d'exécution dont 30 min de processus
+modèle, 64 Mio/12 Gio, zéro téléchargement/installation/coût externe/Git write.
+Un contexte existant, forecast H32 fixé, politique q50 ; aucun nouveau dataset,
+nouveau modèle ou lancement SGA. La graine et les flux sont des choix techniques
+figés avant inférence, pas des nombres cités par le chercheur. Pas d'extension
+automatique selon la précision ou le résultat. Cette décision n'approuve aucun
+gain scientifique ni campagne prospective. Racine
+`result/sequential_chronos_pilot_20261210T090947Z/`.
+
+
+## 2026-12-10 — demande explicite d'élargissement borné du pilote
+
+Après le pilote London scellé, le chercheur demande « test sur un peu plus de
+contexte pour avoir une meilleur vue d'ensemble ». Cela autorise une extension
+du test ; l'agent la borne aux deux contextes suivants de l'ordre gelé,
+Electricity Hourly T000091 puis Traffic T000289, mêmes H32/t8/R64/n4.
+Ces deux IDs et ce nombre sont des choix techniques avant leurs nouveaux
+résultats, pas une citation chiffrée du chercheur. Pas de sélection de score.
+L'agent conserve les plafonds antérieurs : quatre heures jusqu'à 13:09:47 UTC,
+30 min de processus modèle et 64 Mio cumulés avec le pilote, 12 Gio/Job,
+local sans téléchargement, installation, coût externe ni Git write.
+Il ajoute une limite interne de 90 min depuis 10:13:22 UTC, fin 11:43:22 UTC,
+réserve 30 min ; pas de remise à zéro du budget. Les deux contextes sont fixés
+avant inférence, le pilote initial réutilisé sans modification. Une faible
+précision est rapportée, pas corrigée par extension adaptative. Aucun gain de
+risque réel ni campagne suivante approuvé. Racine
+`result/sequential_context_panel_20261210T101322Z/`.
+
+## 2026-12-10 — confirmation de reprise et autorisation Traffic
+
+En réponse à la demande de clarification, le chercheur confirme vouloir
+continuer la tâche de l'agent précédent et autorise explicitement le contexte
+Traffic T000289 au protocole et dans les plafonds existants. Il conserve les
+limites déjà consignées : 30 min de calcul modèle cumulé avec le pilote, 64 Mio
+de sorties, 12 Gio/Job et les échéances du panel ; aucun budget n'est remis à
+zéro. Le collecteur Electricity déjà actif n'est pas relancé. Traffic peut être
+admis uniquement après Electricity et dans le solde supervisé. Aucun contexte
+supplémentaire, nouvelle répétition, téléchargement ou écriture Git n'est
+autorisé par cette confirmation.

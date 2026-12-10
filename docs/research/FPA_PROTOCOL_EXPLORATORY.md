@@ -1,3 +1,50 @@
+<!-- CONTEXT_PANEL_20261210 -->
+## Terminé : extension bornée du pilote D0:8, 10 décembre 2026
+
+London T002788 (64/64) réutilisé ; Electricity Hourly T000091 (58/64) et
+Traffic T000289 (24/64) arrêtés proprement au plafond de temps. Total :
+146 paires extérieures, 2 336 suffixes conditionnels et 58 400 positions.
+Les D observés sont positifs ; les RSE descriptives sont 16,85 %, 20,98 % et
+42,54 %, sans IC calibré ni inférence de population. Parités réelles, audit
+des entrées/seeds et revue indépendante des deux premières unités par contexte
+passent. Analyse sans nouveaux appels modèle.
+
+Temps modèle cumulé avec le pilote : 1 793,03/1 800 s. **18 tests ciblés hors
+ligne passent en 5,83 s.** Résultats, décompositions, reçus et limites dans le
+[rapport](../reference/FPA_SEQUENTIAL_CONTEXT_PANEL_20261210.md) et
+`result/sequential_context_panel_20261210T101322Z/`.
+Résultats partiels préservés ; aucun retry, quatrième contexte ou nouveau run
+n'est autorisé. STOP pour revue du chercheur.
+<!-- CONTEXT_PANEL_END -->
+
+<!-- SEQUENTIAL_REAL_PILOT_20261210 -->
+## Terminé : pilote naturel D0:8 — 10 décembre 2026
+
+**Observed** : 64/64 paires, 128 préfixes et 1 024 suffixes conditionnels ;
+25 600 nouvelles positions, un contexte London Smart Meters T002788, H32.
+D = 0.021696397, SE Monte Carlo descriptive =
+0.0036553772. Parité réelle et audits passent dans leur
+périmètre ; aucun gain de risque réel ni généralisation déduit d'un contexte.
+658 tests pass/6 skip ; 22 ciblés finaux et 13 handout pass, avec recouvrement.
+Budget autorisé 4 h depuis 09:09:47 UTC ; consommation et limites au [rapport](../reference/FPA_SEQUENTIAL_REAL_PILOT_20261210.md).
+Racine `result/sequential_chronos_pilot_20261210T090947Z/`.
+**STOP après livraison.** Aucun élargissement, nouvelle inférence ou reprise SGA.
+Les anciens états ci-dessous sont historiques ; seule cette autorisation bornée
+a supersédé leur STOP. La prochaine étape exige une décision du chercheur.
+<!-- SEQUENTIAL_REAL_PILOT_END -->
+
+<!-- SEQUENTIAL_NIGHT_20261209 -->
+## Variante autorisée : validation synthétique du 9–10 décembre 2026
+
+La mission hors modèle distingue préfixes naturels intégrés, préfixes greedy
+historiques, cible fixe sur tout l'horizon et propagation stricte. Définitions,
+indépendances et facteurs dans l'[annexe](../reference/FPA_SEQUENTIAL_MATH_20261209.md).
+La grille figée, achevée, est sous
+`result/sequential_validation_night_20261209T223952Z/`.
+Ces définitions ne constituent pas une autorisation d'inférence Chronos.
+
+<!-- SEQUENTIAL_NIGHT_END -->
+
 ## Dated result-audit clarification -7 December2026
 
 Confirmed Gram cancellation repaired by direct differences for ambiguous

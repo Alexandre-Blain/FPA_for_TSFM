@@ -391,3 +391,44 @@ modèle plus attente externe, avec brouillon local ; aucun message envoyé.
 Falsificateur : première divergence localisée sous conditions réellement
 identiques avec leurs sorties0,706. Contact par Codex ou inférence nouvelle
 demande une autorisation explicite. STOP ; les gates antérieurs sont historiques.
+
+## Deux nouveaux tests directs, sans notre capture - 9 decembre2026
+
+Le chercheur autorise Traffic/Mini sur une autre graine, puis FRED-MD/Mini,
+sans contrainte de budget, et demande le retour des que le script tourne.
+Grille figee avant nouveaux resultats : Traffic862/H24/455556, puis
+FRED-MD107/H12/455555. Depart effectif 2026-12-09T11:19:47.917779+00:00 ;
+superviseur PID4144, premier CLI natif PID10540.
+Observed : processus demarre ; aucun nouveau score complet a ce handoff.
+
+Sources auteur et versions existantes conservees. Dossiers vides, generation
+once/multiple et graphes forces. Aucun native_observer/sitecustomize/hook
+modele, sauvegarde de forecasts personnelle ni adaptateur de reprise.
+Seul verrou TSV fcntl adapte a Windows. Sauvegardes natives uniquement ;
+tokens bruts/logits/activations non captures dans ce controle d'isolation.
+FRED Arrow natif prepare ; deux chargeurs et configurations passes sans modele.
+4tests offline du lanceur/suivi passent ; pas de suite generale relancee.
+
+Racine result/sga_native_pair_20261209T111028Z/, protocol.json, preflight.json,
+launch_receipt.json, state.json, REPRODUCE.md ; progression via progress.py.
+Pas de plafond mural/modele, pas de relance ou extension automatique.
+Jobs successifs pour limiter la memoire ; RAM libre observee environ2,6Go,
+fichier d'echange disponible. References publiees Traffic0,706 etFRED0,380.
+L'ancienne campagne instrumentee reste suspendue, ses checkpoints intacts.
+
+STOP assistant apres lancement. Gate suivant unique : revue30min hors modele
+des deux sorties natives finalisees, zero nouvelle inference. Un ecart
+persistant sans nos hooks refute leur necessite pour produire cet ecart.
+Toute inference supplementaire attend une instruction. Les etats suivants
+sont historiques ; aucun resultat nouveau ni variance intergraines etabli.
+
+La commande PowerShell de lancement unique est run.ps1 dans cette racine.
+Les commandes exactes run.py sont dans REPRODUCE.md et dans state.json.
+Le suivi standard-library lit uniquement les messages tqdm des logs natifs,
+jamais les previsions partiellement ecrites. Total1938series-passes,32lots de
+generation et38760chemins calcules prevus ;878880coordonnees. Ces comptes ne
+representent pas des tirages independants, les deux passes restant couplees.
+Les sorties d'un job ne sont scellees qu'apres fermeture du CLI auteur.
+Pas de checkpoint par lot personnalise : une interruption peut perdre la
+passe native non terminee ; fichiers partiels conserves, aucune reprise automatique.
+Les contraintes de temps precedentes sont levees pour cette paire seulement.
